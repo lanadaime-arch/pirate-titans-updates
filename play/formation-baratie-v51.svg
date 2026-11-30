@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650" preserveAspectRatio="none" role="img" aria-label="Baratie, balcons extérieurs de deux coques et consoles d'outriggers; centre du duel libre">
+<defs>
+ <linearGradient id="marine" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#93c9c0"/><stop offset=".55" stop-color="#5b939b"/><stop offset="1" stop-color="#31576d"/></linearGradient>
+ <linearGradient id="oak" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#e6bd85"/><stop offset=".5" stop-color="#a57560"/><stop offset="1" stop-color="#514d5a"/></linearGradient>
+ <linearGradient id="deep" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#607f83"/><stop offset="1" stop-color="#293d59"/></linearGradient>
+</defs>
+<!-- PT_BARATIE_OUTRIGGERS_V51 : volumes latéraux sculptés, non huit étagères longues. Milieu x=300..670 vide. -->
+<g data-baratie-support="port">
+ <path d="M-25 119Q45 120 99 149L159 207 169 301 196 375 179 471 204 558 150 671H-25Z" fill="url(#marine)" stroke="#39556a" stroke-width="9"/>
+ <path d="M-20 180Q64 178 123 229L136 310Q148 349 170 383L152 471 177 561 132 650H-20Z" fill="url(#deep)" opacity=".53"/>
+ <path d="M-12 107Q51 95 119 144L173 200 149 220Q92 157-14 155Z" fill="url(#oak)" stroke="#5a5860" stroke-width="7"/>
+ <path d="M-16 210Q43 184 107 236M-13 338Q65 307 135 365M-16 480Q69 450 151 507" fill="none" stroke="#d2ae7f" stroke-width="9" opacity=".62"/>
+ <path d="M10 154l98 156-96 112 130 148M105 221L13 368l125 118M20 524l100-150" stroke="#604c51" stroke-width="11" fill="none" opacity=".87"/>
+ <path d="M10 154l98 156-96 112 130 148M105 221L13 368l125 118" stroke="#e0bc89" stroke-width="3.5" fill="none" opacity=".65"/>
+ <path d="M15 168q13 16 45 12m-28 151q40-2 65 23M16 481q57-18 98 9" fill="none" stroke="#e9d7ae" stroke-width="4" opacity=".62"/>
+ <circle cx="67" cy="246" r="14" fill="#335b6a" stroke="#d6a775" stroke-width="6"/><circle cx="86" cy="431" r="16" fill="#335b6a" stroke="#d6a775" stroke-width="6"/>
+ <path d="M164 200q24 7 57-7l-23 39-31 12M179 465q19-17 45-8l-35 39-19 3" fill="#c29b73" stroke="#68565a" stroke-width="5"/>
+
+ <!-- PT_BARATIE_KNEES_V52 : quatre consoles courbes isolées, pas de planchers continus. -->
+ <g data-baratie-knees="port" stroke-linejoin="round">
+  <path data-baratie-knee="4" d="M135 181Q179 151 229 164L225 179Q190 177 177 203L160 226Q169 193 135 181Z" fill="url(#oak)" stroke="#574f5d" stroke-width="5"/>
+  <path data-baratie-knee="3" d="M132 293Q176 276 215 286L211 300Q174 295 170 326L148 346Q164 308 132 293Z" fill="url(#oak)" stroke="#574f5d" stroke-width="5"/>
+  <path data-baratie-knee="2" d="M148 413Q174 400 237 405L232 421Q190 414 182 445L166 465Q172 433 148 413Z" fill="url(#oak)" stroke="#574f5d" stroke-width="5"/>
+  <path data-baratie-knee="1" d="M138 530Q186 500 218 512L213 527Q182 527 179 548L159 579Q170 547 138 530Z" fill="url(#oak)" stroke="#574f5d" stroke-width="5"/>
+  <path d="M157 183Q192 169 219 169M149 295Q186 286 205 291M162 416Q200 407 227 411M153 529Q192 514 208 518" fill="none" stroke="#f4d9a7" stroke-width="3.2" opacity=".75"/>
+  <path d="M141 207L176 190M141 322L173 306M157 441L190 419M150 553L183 523" fill="none" stroke="#574a51" stroke-width="5.3" opacity=".76"/>
+  <g fill="#d1b17b" stroke="#5d5564" stroke-width="3"><circle cx="219" cy="172" r="5"/><circle cx="204" cy="294" r="5"/><circle cx="226" cy="416" r="5"/><circle cx="209" cy="522" r="5"/></g>
+ </g>
+</g>
+<g data-baratie-support="starboard">
+ <path d="M920 103Q844 111 802 164L749 242 746 336 714 406 737 511 692 589 748 665H920Z" fill="url(#marine)" stroke="#385768" stroke-width="9"/>
+ <path d="M916 173Q850 164 816 222L774 310Q790 365 758 417L777 507 724 580 759 650H916Z" fill="url(#deep)" opacity=".48"/>
+ <path d="M922 110Q852 101 799 154L754 222 774 236Q827 165 922 159Z" fill="url(#oak)" stroke="#5b5561" stroke-width="7"/>
+ <path d="M922 209Q860 198 809 247M921 344Q843 315 770 380M922 484Q845 464 769 521" fill="none" stroke="#d4b288" stroke-width="9" opacity=".68"/>
+ <path d="M892 156l-100 164 98 112-116 130m-87-322 110 148-129 111m104 60-106-151" fill="none" stroke="#604b54" stroke-width="11"/>
+ <path d="M892 156l-100 164 98 112-116 130m-87-322 110 148-129 111" fill="none" stroke="#e0bc8f" stroke-width="3.4" opacity=".64"/>
+ <path d="M898 190q-35 4-58-8m53 166q-37-7-64 16m72 145q-38-21-91-7" stroke="#f0d9aa" fill="none" stroke-width="4" opacity=".53"/>
+ <circle cx="841" cy="259" r="14" fill="#31576a" stroke="#d7b280" stroke-width="6"/><circle cx="823" cy="444" r="17" fill="#31576a" stroke="#d7b280" stroke-width="6"/>
+ <path d="M746 237q-20 2-46-15l21 45 28 13m-20 210q-20-17-48-6l31 41 23 5" fill="#c09d72" stroke="#665664" stroke-width="5"/>
+
+ <!-- Consoles tribord asymétriques ; milieu du duel laissé transparent. -->
+ <g data-baratie-knees="starboard" stroke-linejoin="round">
+  <path data-baratie-knee="4" d="M768 183Q728 147 680 164L684 179Q722 177 735 206L747 229Q738 195 768 183Z" fill="url(#oak)" stroke="#554d5c" stroke-width="5"/>
+  <path data-baratie-knee="3" d="M769 292Q729 273 687 291L692 306Q724 297 732 330L752 352Q739 309 769 292Z" fill="url(#oak)" stroke="#554d5c" stroke-width="5"/>
+  <path data-baratie-knee="2" d="M761 422Q719 394 676 412L682 430Q719 413 724 455L743 472Q729 435 761 422Z" fill="url(#oak)" stroke="#554d5c" stroke-width="5"/>
+  <path data-baratie-knee="1" d="M765 548Q722 512 693 523L700 538Q730 534 730 568L749 584Q738 557 765 548Z" fill="url(#oak)" stroke="#554d5c" stroke-width="5"/>
+  <path d="M749 185Q710 167 691 170M749 293Q719 284 697 298M747 421Q710 408 686 421M748 547Q719 528 704 531" fill="none" stroke="#f1d2a2" stroke-width="3.2" opacity=".7"/>
+  <path d="M752 210L719 188M754 327L723 302M748 451L715 420M754 568L721 536" fill="none" stroke="#594d59" stroke-width="5.3" opacity=".76"/>
+  <g fill="#d3ac77" stroke="#605563" stroke-width="3"><circle cx="691" cy="173" r="5"/><circle cx="700" cy="300" r="5"/><circle cx="685" cy="425" r="5"/><circle cx="706" cy="534" r="5"/></g>
+ </g>
+</g>
+</svg>

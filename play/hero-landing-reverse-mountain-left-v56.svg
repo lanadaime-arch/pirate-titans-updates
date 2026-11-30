@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="60 0 240 344" preserveAspectRatio="none" role="img" aria-label="Reverse Mountain, quatre terrasses de roche rouge distinctes, rive gauche">
+<defs><linearGradient id="surface" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#e8b68d"/><stop offset=".56" stop-color="#bd7e75"/><stop offset="1" stop-color="#726173"/></linearGradient><linearGradient id="edge" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#bf8175"/><stop offset="1" stop-color="#594b62"/></linearGradient><clipPath id="cell"><rect width="360" height="86"/></clipPath></defs>
+<!-- PT_REVERSE_MOUNTAIN_LANDINGS_V56 : quatre empreintes et hauteurs dissymétriques, aucune étagère continue. -->
+<g data-reverse-landing="left-4" transform="translate(0 0)"><g clip-path="url(#cell)">
+<path d="M73 68Q131 58 180 65L234 67 222 84 112 78 84 82Z" fill="url(#edge)" stroke="#6b5668" stroke-width="4"/>
+<path d="M71 49L112 30 155 35 234 54 218 60 139 50 64 60Z" fill="url(#surface)" stroke="#735367" stroke-width="5"/>
+<path d="M81 49L111 35 154 40 226 55" stroke="#ffcfaa" stroke-width="3.8" fill="none"/>
+<path d="M89 60l27-6m23 9 22-3m20 6 17 0m-73-1-12 17" fill="none" stroke="#865a68" stroke-width="3.5"/>
+<path d="M81 63l-12 13m145 -11 7 13" stroke="#e5a68a" stroke-width="5" fill="none"/>
+<path d="M83 52q-12-17 1-23m-5 14-13-5m26 11 12-13" fill="none" stroke="#818665" stroke-width="4.5"/>
+</g></g>
+<g data-reverse-landing="left-3" transform="translate(0 86)"><g clip-path="url(#cell)">
+<path d="M81 68Q146 58 195 65L249 67 237 84 127 78 92 82Z" fill="url(#edge)" stroke="#6b5668" stroke-width="4"/>
+<path d="M79 55L127 36 170 41 249 60 233 66 154 56 72 66Z" fill="url(#surface)" stroke="#735367" stroke-width="5"/>
+<path d="M89 55L126 41 169 46 241 61" stroke="#ffcfaa" stroke-width="3.8" fill="none"/>
+<path d="M97 66l27-6m23 9 22-3m20 6 17 0m-73-1-12 17" fill="none" stroke="#865a68" stroke-width="3.5"/>
+<path d="M89 63l-12 13m160 -11 7 13" stroke="#e5a68a" stroke-width="5" fill="none"/>
+<path d="M91 58q-12-17 1-23m-5 14-13-5m26 11 12-13" fill="none" stroke="#818665" stroke-width="4.5"/>
+</g></g>
+<g data-reverse-landing="left-2" transform="translate(0 172)"><g clip-path="url(#cell)">
+<path d="M66 68Q123 58 166 65L220 67 208 84 104 78 77 82Z" fill="url(#edge)" stroke="#6b5668" stroke-width="4"/>
+<path d="M64 48L104 29 147 34 220 53 204 59 131 49 57 59Z" fill="url(#surface)" stroke="#735367" stroke-width="5"/>
+<path d="M74 48L103 34 146 39 212 54" stroke="#ffcfaa" stroke-width="3.8" fill="none"/>
+<path d="M82 59l27-6m23 9 22-3m20 6 17 0m-73-1-12 17" fill="none" stroke="#865a68" stroke-width="3.5"/>
+<path d="M74 63l-12 13m137 -11 7 13" stroke="#e5a68a" stroke-width="5" fill="none"/>
+<path d="M76 51q-12-17 1-23m-5 14-13-5m26 11 12-13" fill="none" stroke="#818665" stroke-width="4.5"/>
+</g></g>
+<g data-reverse-landing="left-1" transform="translate(0 258)"><g clip-path="url(#cell)">
+<path d="M85 68Q153 58 189 65L243 67 231 84 134 78 96 82Z" fill="url(#edge)" stroke="#6b5668" stroke-width="4"/>
+<path d="M83 53L134 34 177 39 243 58 227 64 161 54 76 64Z" fill="url(#surface)" stroke="#735367" stroke-width="5"/>
+<path d="M93 53L133 39 176 44 235 59" stroke="#ffcfaa" stroke-width="3.8" fill="none"/>
+<path d="M101 64l27-6m23 9 22-3m20 6 17 0m-73-1-12 17" fill="none" stroke="#865a68" stroke-width="3.5"/>
+<path d="M93 63l-12 13m167 -11 7 13" stroke="#e5a68a" stroke-width="5" fill="none"/>
+<path d="M95 56q-12-17 1-23m-5 14-13-5m26 11 12-13" fill="none" stroke="#818665" stroke-width="4.5"/>
+</g></g>
+</svg>

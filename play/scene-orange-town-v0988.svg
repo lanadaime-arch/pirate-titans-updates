@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 580" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Orange Town : place portuaire endommagée et fête pirate au loin, illustration originale Pirate Titans">
+<defs>
+ <linearGradient id="sky" x1=".2" y1="0" x2=".8" y2="1"><stop stop-color="#365574"/><stop offset=".45" stop-color="#7d9ca4"/><stop offset="1" stop-color="#e6b993"/></linearGradient>
+ <radialGradient id="light"><stop stop-color="#ffe5b8" stop-opacity=".8"/><stop offset=".65" stop-color="#f3bb95" stop-opacity=".16"/><stop offset="1" stop-color="#f3bb95" stop-opacity="0"/></radialGradient>
+ <linearGradient id="square" x1="0" y1="0" x2=".2" y2="1"><stop stop-color="#b3a695"/><stop offset=".45" stop-color="#8f9187"/><stop offset="1" stop-color="#57656b"/></linearGradient>
+ <linearGradient id="stucco" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#ecd5a9"/><stop offset=".57" stop-color="#c6a88f"/><stop offset="1" stop-color="#8b7c7b"/></linearGradient>
+ <linearGradient id="brick" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#d3a481"/><stop offset=".5" stop-color="#a06e69"/><stop offset="1" stop-color="#6f6370"/></linearGradient>
+ <linearGradient id="tile" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#ecb171"/><stop offset=".5" stop-color="#ba6756"/><stop offset="1" stop-color="#684b58"/></linearGradient>
+ <linearGradient id="tent" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#edc696"/><stop offset=".53" stop-color="#cb7a63"/><stop offset="1" stop-color="#794c62"/></linearGradient>
+ <pattern id="cobbles" width="69" height="35" patternUnits="userSpaceOnUse"><path d="M0 4H69M0 33H69M18 4V18M43 18V33M0 18H69" fill="none" stroke="#465e68" stroke-width="2" opacity=".26"/><path d="M7 25l13-2m31-14 10-1" stroke="#f2d8b5" stroke-width="1.6" opacity=".35"/></pattern>
+ <pattern id="plasterMarks" width="57" height="47" patternUnits="userSpaceOnUse"><path d="M7 15l20-6m-7 21 11-4m14 14 8-5" stroke="#675e63" stroke-width="2" opacity=".2" fill="none"/></pattern>
+ <pattern id="roofTiles" width="36" height="18" patternUnits="userSpaceOnUse"><path d="M0 8q9-6 18 0t18 0M0 17q9-6 18 0t18 0" stroke="#593e4b" stroke-width="2.1" opacity=".3" fill="none"/></pattern>
+</defs>
+<!-- PT_ORANGE_TOWN_V32 : premier décor original du deuxième arc ; centre laissé libre pour le duel. -->
+<path d="M0 0H900V580H0Z" fill="url(#sky)"/>
+<ellipse cx="732" cy="119" rx="233" ry="188" fill="url(#light)"/>
+<circle cx="736" cy="109" r="43" fill="#ffe3b2" opacity=".66"/>
+<path d="M0 148q49-26 96-10q21-21 52-12q28-27 58-14q41-4 65 28q26-8 47 12q-89 13-318 10Z" fill="#f0dfc7" opacity=".28"/>
+<path d="M530 146q41-21 84-12q25-21 55-11q23-15 53 12q41-8 79 23q-119 11-271-12Z" fill="#e5d7c5" opacity=".29"/>
+<path d="M0 302Q110 257 216 306Q288 266 365 292Q470 258 567 299Q665 251 773 296Q841 272 900 290V428H0Z" fill="#577d83" opacity=".76"/>
+<path d="M0 340Q76 306 166 331Q262 291 353 334Q486 290 577 327Q677 289 776 319Q850 299 900 311V418H0Z" fill="#446c72" opacity=".75"/>
+<path d="M0 402q138-18 267-6t272-9t361 13V580H0Z" fill="url(#square)"/>
+<path d="M0 411H900V580H0Z" fill="url(#cobbles)" opacity=".77"/>
+<path d="M0 403q199-20 387-4t513-3" stroke="#f4dab4" stroke-width="4" fill="none" opacity=".35"/>
+<!-- Remparts et silhouettes de ville basse, avec une vraie rue ouverte au centre -->
+<path d="M0 360l64-9 33-38 52 16 42-16 42 31 37 0 35 33v55H0Z" fill="#6c8181" stroke="#516772" stroke-width="5"/>
+<path d="M585 377l42-27 40 5 42-42 60 15 33-33 64 25 34 27v94H585Z" fill="#6e7e7e" stroke="#4a6570" stroke-width="5"/>
+<path d="M2 379l36-6 41 5 24-13 54 9 36-5 58 18M590 400l49-11 43 4 34-26 62 9 55-22 60 8" fill="none" stroke="#d6bea2" stroke-width="3" opacity=".3"/>
+<!-- Grande halle abîmée de gauche : toit cassé, échafaudage et enseigne -->
+<g data-orange-town="left-ruined-hall">
+ <path d="M-24 310L42 236L124 248L191 302L184 466L0 468Z" fill="url(#stucco)" stroke="#5b626c" stroke-width="7"/>
+ <path d="M-30 316L39 227L118 245L164 275L137 294L82 268L27 282Z" fill="url(#tile)" stroke="#634853" stroke-width="8"/>
+ <path d="M-8 303L37 247L84 267M95 248l27 16m12 8 23 13" stroke="#f2c38f" stroke-width="5" fill="none"/>
+ <path d="M-19 336L66 343L120 324L166 350" stroke="#71515c" stroke-width="6" fill="none"/>
+ <path d="M25 356L87 350L87 412L24 411Z" fill="#536875" stroke="#f0cf9f" stroke-width="7"/>
+ <path d="M40 358V412M60 355V411" stroke="#c7bdac" stroke-width="4"/>
+ <path d="M117 355L151 361L149 428L119 426Z" fill="#455f6a" stroke="#ead1ab" stroke-width="5"/>
+ <path d="M0 436l43 0 15 25L0 471M100 446l35-18 36 25-13 22-72-10Z" fill="#82736d" stroke="#4a5d62" stroke-width="4"/>
+ <path d="M12 318l30-18M74 313l22 16m31-38 9 15" fill="none" stroke="#5a5d62" stroke-width="4"/>
+ <path d="M57 316l-11 42 18 8-8 30" fill="none" stroke="#735f5d" stroke-width="4"/>
+ <path d="M8 456l20-8m102 10 28-4" stroke="#dbc3a0" stroke-width="3" fill="none"/>
+ <path d="M-24 310L42 236L124 248L191 302L184 466L0 468Z" fill="url(#plasterMarks)" opacity=".45"/>
+</g>
+<!-- Drapeaux de chapiteau portuaire à gauche, assez loin du duel -->
+<g data-orange-town="festival-canvas" transform="translate(114 -10)">
+ <path d="M168 404L211 293L255 406Z" fill="#7f5262" stroke="#504b58" stroke-width="5"/>
+ <path d="M186 406L212 303L234 407Z" fill="url(#tent)" stroke="#725662" stroke-width="4"/>
+ <path d="M170 409Q211 391 254 407L248 436L176 438Z" fill="#6c5361" stroke="#524b57" stroke-width="5"/>
+ <path d="M211 293V250" stroke="#5f545b" stroke-width="6"/>
+ <path d="M212 250l35 12-35 12Z" fill="#eebc7b" stroke="#765763" stroke-width="3"/>
+ <path d="M184 410L181 446M236 411l3 36" stroke="#4d4d59" stroke-width="5"/>
+ <path d="M163 444q45-10 102 4" fill="none" stroke="#c6a88d" stroke-width="4"/>
+ <path d="M195 409l3-58m30 57-3-57" fill="none" stroke="#f4d1a1" stroke-width="3" opacity=".6"/>
+ <circle cx="212" cy="287" r="6" fill="#f7d696" stroke="#715563" stroke-width="3"/>
+</g>
+<!-- PT_ORANGE_TOWN_VISIBLE_MARKET_V34 : boutiques et fête visibles entre les maisons de premier plan,
+     hors de la bande centrale de combat. Aucun héros, ennemi ni appui dessiné ici. -->
+<!-- PT_ORANGE_TOWN_AWNING_OPENING_V35 : auvent reculé de la façade, centré sur une trouée latérale, hors de Luffy. -->
+<g data-orange-town="right-market-awning" transform="translate(-55 -65)">
+ <path d="M564 397L590 360L646 369L671 401L658 418L579 413Z" fill="#765969" stroke="#4c5663" stroke-width="5" stroke-linejoin="round"/>
+ <path d="M579 397L593 365L613 368L608 411L582 412Z" fill="#dfad83"/>
+ <path d="M608 371L628 368L632 414L607 413Z" fill="#b66e68"/>
+ <path d="M630 369L646 373L659 414L632 414Z" fill="#e2b789"/>
+ <path d="M567 407Q614 427 672 404" fill="none" stroke="#e8c89e" stroke-width="4" opacity=".75"/>
+ <path d="M582 418L582 459M656 417L652 462" stroke="#584c53" stroke-width="7" stroke-linecap="round"/>
+ <path d="M578 449L592 436L645 441L660 457L646 469L581 465Z" fill="#7f716c" stroke="#4d5960" stroke-width="5"/>
+ <path d="M586 448l26 9 23-10m-36 14 34 3" fill="none" stroke="#d9bc9d" stroke-width="3" opacity=".65"/>
+ <path d="M567 460l-16 11 17 9 19-13m57 0 22 9 16-10-19-11" fill="#a48f7c" stroke="#53616a" stroke-width="4"/>
+</g>
+<!-- Maison de ville à droite : tour d'angle, balcon brisé, volets -->
+<g data-orange-town="right-clockhouse">
+ <path d="M676 340L744 268L842 279L903 323V483H674Z" fill="url(#stucco)" stroke="#59636a" stroke-width="7"/>
+ <path d="M665 343L742 250L847 267L915 330L881 337L825 295L756 287L710 351Z" fill="url(#tile)" stroke="#584a57" stroke-width="9"/>
+ <path d="M674 341l80-88 92 17 67 64" fill="none" stroke="#f0bd81" stroke-width="6"/>
+ <path d="M695 361l61-16 4 55-67 10Z" fill="#556e73" stroke="#edcda5" stroke-width="7"/>
+ <path d="M719 353v50m19-54v51" stroke="#c6c4a9" stroke-width="4"/>
+ <path d="M810 358l50 4v53l-52-4Z" fill="#425b66" stroke="#e8c89e" stroke-width="7"/>
+ <path d="M831 361v51M813 382h45" stroke="#d6c5a6" stroke-width="4"/>
+ <path d="M774 434q35-27 70 5v47h-70Z" fill="#526069" stroke="#e4c59f" stroke-width="7"/>
+ <path d="M790 451h38M810 439v45" stroke="#957f78" stroke-width="4"/>
+ <path d="M668 421l50-12 18 15m-53 13 70-2" stroke="#5a535c" stroke-width="6" fill="none"/>
+ <path d="M695 437l16-7 14 25-24 5Z" fill="#b48370" stroke="#695760" stroke-width="4"/>
+ <path d="M713 478l29-12 16 16-30 10Z" fill="#a99d8d" stroke="#576267" stroke-width="4"/>
+ <path d="M676 340L744 268L842 279L903 323V483H674Z" fill="url(#plasterMarks)" opacity=".6"/>
+ <path d="M778 305l23-15m9 27 25 3m-96 110 16 8" stroke="#7e665f" stroke-width="4" fill="none"/>
+</g>
+<!-- Les éléments de destruction restent au bord de la composition -->
+<g data-orange-town="debris" stroke-linejoin="round">
+ <path d="M0 509l45-24 22 14-23 21Z" fill="#8b817a" stroke="#5f6267" stroke-width="5"/>
+ <path d="M74 527l26-18 26 9-15 21Z" fill="#b3a18c" stroke="#6b6a6c" stroke-width="4"/>
+ <path d="M130 497l23-12 16 18-24 12Z" fill="#9f8b7d" stroke="#64646b" stroke-width="4"/>
+ <path d="M823 514l34-21 32 16-22 26Z" fill="#a89785" stroke="#5b676b" stroke-width="5"/>
+ <path d="M761 547l18-14 31 7-18 15Z" fill="#8e8580" stroke="#576269" stroke-width="4"/>
+ <path d="M868 470l16-13 16 17-22 18Z" fill="#bc9f82" stroke="#70656a" stroke-width="4"/>
+ <path d="M10 528l37 2m54 22 39-6m640-56 44 4m46 58 28-6" stroke="#ead4b1" stroke-width="3" fill="none" opacity=".54"/>
+</g>
+<!-- Lignes convergentes du sol, mais l'axe central reste libre d'objets -->
+<g stroke="#dbc9ac" stroke-width="2.4" fill="none" opacity=".22">
+ <path d="M-20 565Q184 507 374 464M920 561Q720 508 529 465"/>
+ <path d="M0 489Q255 453 449 442Q676 454 900 490"/>
+ <path d="M0 545Q248 487 450 484Q694 493 900 546"/>
+ <path d="M14 577Q253 514 450 518Q695 521 888 578"/>
+</g>
+<path d="M292 423q66-7 113 2m104-2q55-9 96 1" fill="none" stroke="#f9e4c0" stroke-width="3" opacity=".29"/>
+</svg>

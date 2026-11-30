@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="60 0 240 344" preserveAspectRatio="none" role="img" aria-label="Île des chèvres : quatre petites plateformes en bois de cale">
+<defs><linearGradient id="top"><stop stop-color="#eac58e"/><stop offset=".52" stop-color="#bd926b"/><stop offset="1" stop-color="#866550"/></linearGradient>
+<linearGradient id="base"><stop stop-color="#937052"/><stop offset="1" stop-color="#514343"/></linearGradient><clipPath id="cell"><rect width="360" height="86"/></clipPath></defs>
+<!-- PT_GOAT_ISLAND_LANDINGS_V62 : atlas 4 cellules -->
+
+<g data-goat-landing="right-4" transform="translate(0 0)"><g clip-path="url(#cell)">
+<path d="M63 68Q145 76 242 67l-18 19H86Z" fill="url(#base)" stroke="#645044" stroke-width="5"/>
+<path d="M60 58l34-15q69-11 204 5l42 8-18 16Q157 63 51 73Z" fill="url(#top)" stroke="#775a49" stroke-width="5"/>
+<path d="M73 60l32-11q67-7 108 6l20 6" stroke="#f7e4ba" fill="none" stroke-width="5"/>
+<path d="M81 75l12 9m75-12 9 12m31-13-4 10" stroke="#536b66" fill="none" stroke-width="4"/>
+<path d="M109 55l17-4m25 7 16-5m21 8 14-5" stroke="#966f57" fill="none" stroke-width="4"/>
+<path d="M82 63q20-11 42-4m24-9q21-7 37-2" stroke="#e3be8e" fill="none" stroke-width="3"/>
+<path d="M97 69l15 4 20-6m44 0 17 6 12-5" stroke="#85604f" fill="none" stroke-width="3"/>
+<circle cx="90" cy="67" r="3" fill="#44676b"/><circle cx="196" cy="66" r="3" fill="#44676b"/>
+</g></g>
+<g data-goat-landing="right-3" transform="translate(0 86)"><g clip-path="url(#cell)">
+<path d="M80 68Q145 76 255 67l-18 19H103Z" fill="url(#base)" stroke="#645044" stroke-width="5"/>
+<path d="M77 58l34-15q69-11 217 5l42 8-18 16Q157 63 68 73Z" fill="url(#top)" stroke="#775a49" stroke-width="5"/>
+<path d="M90 60l32-11q67-7 108 6l20 6" stroke="#f7e4ba" fill="none" stroke-width="5"/>
+<path d="M98 75l12 9m75-12 9 12m31-13-4 10" stroke="#536b66" fill="none" stroke-width="4"/>
+<path d="M126 55l17-4m25 7 16-5m21 8 14-5" stroke="#966f57" fill="none" stroke-width="4"/>
+<path d="M99 63q20-11 42-4m24-9q21-7 37-2" stroke="#e3be8e" fill="none" stroke-width="3"/>
+<path d="M114 69l15 4 20-6m44 0 17 6 12-5" stroke="#85604f" fill="none" stroke-width="3"/>
+<circle cx="107" cy="67" r="3" fill="#44676b"/><circle cx="213" cy="66" r="3" fill="#44676b"/>
+</g></g>
+<g data-goat-landing="right-2" transform="translate(0 172)"><g clip-path="url(#cell)">
+<path d="M69 68Q145 76 248 67l-18 19H92Z" fill="url(#base)" stroke="#645044" stroke-width="5"/>
+<path d="M66 58l34-15q69-11 210 5l42 8-18 16Q157 63 57 73Z" fill="url(#top)" stroke="#775a49" stroke-width="5"/>
+<path d="M79 60l32-11q67-7 108 6l20 6" stroke="#f7e4ba" fill="none" stroke-width="5"/>
+<path d="M87 75l12 9m75-12 9 12m31-13-4 10" stroke="#536b66" fill="none" stroke-width="4"/>
+<path d="M115 55l17-4m25 7 16-5m21 8 14-5" stroke="#966f57" fill="none" stroke-width="4"/>
+<path d="M88 63q20-11 42-4m24-9q21-7 37-2" stroke="#e3be8e" fill="none" stroke-width="3"/>
+<path d="M103 69l15 4 20-6m44 0 17 6 12-5" stroke="#85604f" fill="none" stroke-width="3"/>
+<circle cx="96" cy="67" r="3" fill="#44676b"/><circle cx="202" cy="66" r="3" fill="#44676b"/>
+</g></g>
+<g data-goat-landing="right-1" transform="translate(0 258)"><g clip-path="url(#cell)">
+<path d="M83 68Q145 76 263 67l-18 19H106Z" fill="url(#base)" stroke="#645044" stroke-width="5"/>
+<path d="M80 58l34-15q69-11 225 5l42 8-18 16Q157 63 71 73Z" fill="url(#top)" stroke="#775a49" stroke-width="5"/>
+<path d="M93 60l32-11q67-7 108 6l20 6" stroke="#f7e4ba" fill="none" stroke-width="5"/>
+<path d="M101 75l12 9m75-12 9 12m31-13-4 10" stroke="#536b66" fill="none" stroke-width="4"/>
+<path d="M129 55l17-4m25 7 16-5m21 8 14-5" stroke="#966f57" fill="none" stroke-width="4"/>
+<path d="M102 63q20-11 42-4m24-9q21-7 37-2" stroke="#e3be8e" fill="none" stroke-width="3"/>
+<path d="M117 69l15 4 20-6m44 0 17 6 12-5" stroke="#85604f" fill="none" stroke-width="3"/>
+<circle cx="110" cy="67" r="3" fill="#44676b"/><circle cx="216" cy="66" r="3" fill="#44676b"/>
+</g></g>
+</svg>

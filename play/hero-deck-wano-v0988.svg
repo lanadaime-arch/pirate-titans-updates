@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 86" preserveAspectRatio="none" role="img" aria-label="poutre laquée et consoles japonaises">
+<defs>
+ <linearGradient id="top" x1="0" y1="0" x2=".1" y2="1"><stop stop-color="#fff1b8"/><stop offset=".32" stop-color="#f3d8a0"/><stop offset=".77" stop-color="#a96858"/><stop offset="1" stop-color="#663a48"/></linearGradient>
+ <linearGradient id="side" x1=".12" y1="0" x2=".2" y2="1"><stop stop-color="#663a48"/><stop offset=".62" stop-color="#302c43"/><stop offset="1" stop-color="#302c43"/></linearGradient>
+ <linearGradient id="bracket" x1="0" y1="0" x2=".9" y2=".95"><stop stop-color="#fff1b8"/><stop offset=".3" stop-color="#a96858"/><stop offset=".8" stop-color="#663a48"/><stop offset="1" stop-color="#302c43"/></linearGradient>
+</defs>
+<g data-material="wano">
+<path d="M12 48L348 35L344 74L9 83Z" fill="#0e162c" opacity=".23"/>
+<g fill="url(#bracket)" stroke="#302c43" stroke-width="3" stroke-linejoin="round">
+ <path d="M35 43L48 42L43 84L26 84Z"/><path d="M318 33L333 32L342 80L325 79Z"/>
+ <path d="M37 72L105 39L113 44L39 82Z"/><path d="M327 71L247 34L242 42L333 83Z"/>
+</g>
+<path d="M5 24L349 11L356 39L10 54Z" fill="url(#top)" stroke="#302c43" stroke-width="4.5" stroke-linejoin="round"/>
+<path d="M10 54L356 39L352 66Q186 83 13 76Z" fill="url(#side)" stroke="#302c43" stroke-width="4" stroke-linejoin="round"/>
+<path d="M8 24L349 11" stroke="#fff1b8" stroke-width="3" fill="none"/>
+<path d="M15 53Q180 44 352 38" stroke="#fff1b8" stroke-opacity=".35" stroke-width="2" fill="none"/>
+<path d="M6 26L353 13M10 41L352 29" stroke="#4a253b" stroke-width="6" fill="none"/><path d="M8 22L352 10M13 37L350 26" stroke="#e6b47e" stroke-width="3.7" fill="none"/><path d="M20 48l29-22l18 12l32-16l19 12l29-15l19 11l30-14l18 12l30-15l21 11l31-14l18 12l26-14l15 9" fill="none" stroke="#623748" stroke-width="5"/><g stroke="#f9d69b" stroke-width="2.5" fill="none"><circle cx="56" cy="34" r="6"/><circle cx="139" cy="31" r="6"/><circle cx="223" cy="27" r="6"/><circle cx="310" cy="23" r="6"/></g><path d="M12 58Q59 70 104 54T194 53T280 49T350 44" stroke="#b77f62" stroke-width="3.5" fill="none"/><path d="M34 54l11 12m75-15l12 11m73-13l12 9m72-14l11 10" stroke="#4d3142" stroke-width="3"/>
+<path d="M18 69Q111 70 192 62T349 54" stroke="#fff1b8" stroke-width="2" fill="none" opacity=".3"/>
+</g>
+</svg>

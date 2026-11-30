@@ -6,9 +6,9 @@
 <meta name="theme-color" content="#19243f"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="manifest" href="./manifest.webmanifest">
 <!-- Precharger et decoder les planches AVANT les changements de rang (evite
      un frame blanc au passage de la forme normale a l'Eveil 1). -->
-<meta name="description" content="Pirate Titans 0.9.87 : bande du tiroir plus fine, fiche Vivi remontée et stage préservé en mode agrandi.">
+<meta name="description" content="Pirate Titans 0.9.88 : version de test du chantier graphique, décors, plateformes et interface.">
 
-<title>Pirate Titans — Grand Line v0.9.87</title>
+<title>Pirate Titans — Grand Line v0.9.88</title>
 <style>
 :root{--ink:#122332;--deep:#112634;--panel:#213746;--panel2:#304554;--line:#68808a;--warm:#fceac0;--gold:#ffce68;--cyan:#58dfee;--mint:#5bdeb8;--red:#f4705e;--paper:#f3ebd7;--h:100dvh}
 *{box-sizing:border-box}html,body{margin:0;height:100%;width:100%;overflow:hidden;font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color:var(--paper);background:#08141c;touch-action:manipulation}button{font:inherit;cursor:pointer;color:inherit;-webkit-tap-highlight-color:transparent}button:disabled{cursor:default}button:focus-visible{outline:2px solid #fff2b5;outline-offset:2px}[hidden]{display:none!important}
@@ -398,6 +398,10 @@
 .puppet-rig .rig-arm-right{clip-path:polygon(55% 26%,102% 26%,102% 79%,54% 79%);transform-origin:66% 42%;animation:rig-arm-b 1.9s ease-in-out infinite alternate}
 .puppet-rig .rig-head{clip-path:polygon(5% -2%,95% -2%,94% 48%,6% 48%);transform-origin:50% 40%;animation:rig-head 2.3s ease-in-out infinite alternate}
 .crew-slot.right .puppet-rig{animation-delay:-.4s}.crew-slot.tier-3 .rig-piece{animation-delay:-.6s}.crew-slot.tier-2 .rig-piece{animation-delay:-1.4s}.crew-slot.tier-1 .rig-piece{animation-delay:-.2s}
+.enemy .enemy-art-pair-v110 .rig-piece{clip-path:none;}
+.enemy .enemy-art-pair-v110 .rig-arm-left{transform-origin:29% 46%}
+.enemy .enemy-art-pair-v110 .rig-arm-right{transform-origin:72% 46%}
+.enemy .enemy-art-pair-v110 .rig-head{transform-origin:50% 39%}
 .enemy .puppet-rig{animation-duration:2.25s}.enemy .rig-head{animation-duration:2.0s}.enemy .rig-arm-left{animation-duration:2.7s}
 .hero .puppet-rig{animation-duration:2s}
 /* Attack triggers override the idle timelines and return smoothly to rest */
@@ -444,6 +448,12 @@
 .float-num.crit{color:#ff6d74;-webkit-text-stroke:1px #4b182d}
 .float-num.coin{color:#ffdd69}
 .banner{top:43%;font-size:clamp(13px,4vw,18px);max-width:74%;line-height:1.18;text-shadow:0 2px 3px #45292b,0 0 8px #e8a84a}
+/* PT_BOSS_ENTRY_CLEAR_DUEL_V111: badge confined to the clear space between HUD and opponent. */
+.banner.boss-entry{top:var(--boss-entry-y,20%);width:max-content;max-width:62%;padding:3px 8px;border:1px solid #e6b96b;border-radius:9px;background:#3a2936ed;color:#fff0c7;font-size:clamp(10px,3vw,13px);line-height:1.1;-webkit-text-stroke:0;text-shadow:0 1px 2px #261a20;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;box-shadow:0 2px 5px #241b3555}
+.banner.boss-entry.show{animation:bossEntryInV111 1.7s ease-out forwards}
+.banner.boss-entry.no-clear-slot{visibility:hidden}
+@keyframes bossEntryInV111{0%{opacity:0;transform:translate(-50%,-50%) scale(.95)}15%,65%{opacity:1;transform:translate(-50%,-50%)}100%{opacity:0;transform:translate(-50%,-50%)}}
+
 .battle-fx.impact{width:55px;height:55px;margin:-27px 0 0 -27px}
 .actionbar{background:linear-gradient(#172d55,#0f1d3d);border-top:3px solid #f7cb76;padding:5px 6px 6px}
 .spell{box-shadow:0 2px 6px #040e2ba3;border:2px solid #eadbb6}
@@ -1925,6 +1935,8 @@
 .app.expanded.max-drawer .v08-formation .hero{
  width:21%!important;height:27%!important;left:39.5%!important;bottom:-1%!important;
 }
+/* PT_LUFFY_REAR_V112: transparent 7/288 cell margin compensated; preserve original ground anchor. */
+.app .v08-formation .hero.motion-luffy .hero-motion-sprite{bottom:-2.43%;}
 /* Butin posé près du capitaine sur la ligne du sol, non dans un coin de l'arène. */
 .app .frame .loot-pile{left:27%!important;bottom:37%!important;min-width:61px;min-height:42px}
 @media(max-width:360px){.app .frame .loot-pile{left:25%!important;min-width:54px}}
@@ -2118,12 +2130,77 @@
  top:auto!important;bottom:calc(var(--nav-h) + 14px)!important;
  max-width:90%!important;
 }
+/* PT_BOSS_REWARD_TOAST_V168 / V169: reserve the narrow strip above the resource pulse. */
+.app:not(.expanded) .toast.boss-reward{
+ top:auto;bottom:calc(var(--nav-h) + var(--actions-h) + var(--summary-h) + var(--drawer-h) + 20px + clamp(19px,2.9dvh,23px));
+ box-sizing:border-box;height:16px;max-width:90%;padding:1px 6px;border-width:1px;
+ font-size:10px;line-height:12px;white-space:nowrap;border-radius:6px;
+ transform:translateX(-50%);
+}
+.app.expanded .toast.boss-reward{
+ top:auto!important;bottom:calc(var(--nav-h) + 14px)!important;
+}
+@media(orientation:portrait) and (max-height:650px){
+ .app:not(.expanded) .toast.boss-reward{bottom:calc(var(--nav-h) + var(--actions-h) + var(--summary-h) + var(--drawer-h) + 37px)}
+}
 @media(prefers-reduced-motion:reduce){.app.expanded .sheet{transition:none!important}}
 </style>
 <link rel="preload" as="image" href="./vivi-alvida-base-16f-224.webp" type="image/webp">
 <link rel="stylesheet" href="./alvida-rig.css">
 <link rel="stylesheet" href="./alvida-v2.css">
 <link rel="stylesheet" href="./vivi-motion-clean.css">
+<link rel="preload" as="image" href="./scene-romance-dawn-v0988.svg">
+<link rel="preload" as="image" href="./scene-orange-town-v0988.svg">
+<link rel="preload" as="image" href="./scene-village-de-sirop-v0988.svg">
+<link rel="preload" as="image" href="./scene-baratie-v0988.svg">
+<link rel="preload" as="image" href="./scene-arlong-park-v0988.svg">
+<link rel="preload" as="image" href="./scene-loguetown-v0988.svg">
+<link rel="preload" as="image" href="./scene-ile-du-navire-de-guerre-v0988.svg">
+<link rel="preload" as="image" href="./scene-reverse-mountain-v0988.svg">
+<link rel="preload" as="image" href="./scene-whisky-peak-v0988.svg">
+<link rel="preload" as="image" href="./scene-little-garden-v0988.svg">
+<link rel="preload" as="image" href="./scene-royaume-de-drum-v0988.svg">
+<link rel="preload" as="image" href="./scene-alabasta-v0988.svg">
+<link rel="preload" as="image" href="./scene-post-alabasta-v0988.svg">
+<link rel="preload" as="image" href="./scene-ile-des-chevres-v0988.svg">
+<link rel="preload" as="image" href="./scene-ile-de-ruruka-v0988.svg">
+<link rel="preload" as="image" href="./scene-jaya-v0988.svg">
+<link rel="preload" as="image" href="./scene-skypiea-v0988.svg">
+<link rel="preload" as="image" href="./scene-g-8-v0988.svg">
+<link rel="preload" as="image" href="./scene-long-ring-long-land-v0988.svg">
+<link rel="preload" as="image" href="./scene-oceans-dream-v0988.svg">
+<link rel="preload" as="image" href="./scene-retour-de-foxy-v0988.svg">
+<link rel="preload" as="image" href="./scene-water-seven-v0988.svg">
+<link rel="preload" as="image" href="./scene-enies-lobby-v0988.svg">
+<link rel="preload" as="image" href="./scene-post-enies-lobby-v0988.svg">
+<link rel="preload" as="image" href="./scene-lovely-land-v0988.svg">
+<link rel="preload" as="image" href="./scene-thriller-bark-v0988.svg">
+<link rel="preload" as="image" href="./scene-spa-island-v0988.svg">
+<link rel="preload" as="image" href="./scene-archipel-des-sabaody-v0988.svg">
+<link rel="preload" as="image" href="./scene-amazon-lily-v0988.svg">
+<link rel="preload" as="image" href="./scene-impel-down-v0988.svg">
+<link rel="preload" as="image" href="./scene-little-east-blue-v0988.svg">
+<link rel="preload" as="image" href="./scene-marineford-v0988.svg">
+<link rel="preload" as="image" href="./scene-post-marineford-v0988.svg">
+<link rel="preload" as="image" href="./scene-retour-a-sabaody-v0988.svg">
+<link rel="preload" as="image" href="./scene-ile-des-hommes-poissons-v0988.svg">
+<link rel="preload" as="image" href="./scene-ambition-de-z-v0988.svg">
+<link rel="preload" as="image" href="./scene-punk-hazard-v0988.svg">
+<link rel="preload" as="image" href="./scene-recuperation-de-cesar-v0988.svg">
+<link rel="preload" as="image" href="./scene-dressrosa-v0988.svg">
+<link rel="preload" as="image" href="./scene-silver-mine-v0988.svg">
+<link rel="preload" as="image" href="./scene-zou-v0988.svg">
+<link rel="preload" as="image" href="./scene-releve-de-la-marine-v0988.svg">
+<link rel="preload" as="image" href="./scene-whole-cake-island-v0988.svg">
+<link rel="preload" as="image" href="./scene-reverie-v0988.svg">
+<link rel="preload" as="image" href="./scene-pays-des-wa-v0988.svg">
+<link rel="preload" as="image" href="./scene-guilde-de-cidre-v0988.svg">
+<link rel="preload" as="image" href="./scene-passe-uta-v0988.svg">
+<link rel="preload" as="image" href="./scene-egghead-v0988.svg">
+<link rel="preload" as="image" href="./scene-elbaf-v0988.svg">
+<link rel="preload" as="image" href="./luffy-rear-eastblue-v1.webp">
+<script src="./anime-arc-cycle-v0988.js"></script>
+<link rel="stylesheet" href="./art-direction-v0988.css">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black">
 <meta name="theme-color" content="#000000">
@@ -2145,7 +2222,7 @@
 </svg><i class="patchnotes-unread" id="patchNotesUnread" aria-hidden="true"></i></button><button class="tiny-btn" id="settings" aria-label="Aide et réglages"><svg viewBox="0 0 24 24" aria-hidden="true" width="23" height="23" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9.8 2.4h4.4l.7 2.7 2.1.9 2.4-1.5 3.1 3.1-1.5 2.4.9 2.1 2.7.7v4.4l-2.7.7-.9 2.1 1.5 2.4-3.1 3.1-2.4-1.5-2.1.9-.7 2.7H9.8l-.7-2.7-2.1-.9-2.4 1.5-3.1-3.1L3 17.9l-.9-2.1-2.7-.7v-4.4L2.1 10 3 7.9 1.5 5.5l3.1-3.1L7 3.9l2.1-.9z" transform="translate(1.4 1.4) scale(.88)"/><circle cx="12" cy="12" r="3.35"/></svg></button></div><div class="stage-strip"><span class="stage-mark" id="stagePrev">1</span><span class="stage-line"></span><span class="stage-mark current" id="stageNow">1</span><span class="stage-line"></span><span class="stage-mark" id="stageNext">2</span></div><button class="flag" id="bossToggle">⚔ AUTO</button></div>
       <div class="boss-hp"><div class="boss-top"><span class="boss-title" id="enemyName">Pirate</span><span id="hpText">12/12 PV</span></div><div class="hp-track"><div class="hp-fill" id="hpFill"></div></div><div class="timer-wrap" id="timerWrap" hidden><span>⏱ BOSS</span><span class="timer-bar"><span id="timerFill"></span></span><span id="timerText">30s</span></div><div class="boss-tactic" id="bossTactic" hidden aria-live="polite"><span id="bossTacticText">⚠️ ATTAQUE EN PRÉPARATION</span><div class="boss-tactic-track"><i id="bossTacticFill"></i></div></div><div class="boss-rage" id="bossRage" hidden>🔥 ENRAGÉ</div></div>
       <div class="stage-name" id="zone">EAST BLUE · STAGE 1 · 1/5</div><div class="voyage-track" id="voyageTrack" aria-label="Progression du stage"><i></i><i></i><i></i><i></i><i></i></div>
-      <div class="resource" id="resourceStrip"><button class="resource-chip gold gold-toggle" id="resourceToggle" aria-label="Afficher les autres ressources" aria-expanded="false">🪙 <em id="gold">20</em> <small>▾</small></button><div class="resource-chip">⚔ <em id="dps">0 DPS</em></div><div class="resource-chip relic">✦ <em id="relics">0</em></div><div class="resource-chip pearl">💎 <em id="pearlsHud">0</em></div></div>
+      <div class="resource" id="resourceStrip"><button class="resource-chip gold gold-toggle" id="resourceToggle" aria-label="Afficher les autres ressources" aria-expanded="false"><span class="berry-coin" aria-hidden="true"></span> <em id="gold">20</em> <small>▾</small></button><div class="resource-chip">⚔ <em id="dps">0 DPS</em></div><div class="resource-chip relic">✦ <em id="relics">0</em></div><div class="resource-chip pearl">💎 <em id="pearlsHud">0</em></div></div>
     </div>
     <div class="battle-atmosphere" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
     <div class="characters v08-formation" id="formation">
@@ -2164,8 +2241,8 @@
   </div>
   <button type="button" class="underground-milestone" id="undergroundMilestone" aria-label="Afficher les récompenses et le départ après prestige"><div class="milestone-heading"><span>🗺️ JALONS</span><b id="milestoneStage">STAGE 10</b></div><div class="milestone-goal" id="milestoneGoal">Atteindre le stage 10</div><div class="milestone-track"><span id="milestoneFill"></span></div><div class="milestone-footer"><span id="milestoneProgress">1 / 10</span><span id="milestoneReward">💎 2 · 🎁 1</span></div></button>
   <div class="combat-loot" id="combatLoot" aria-label="Prime du prochain boss et dernières récompenses" aria-live="off">
-    <div class="combat-loot-title" id="combatLootTitle">🪙 PRIME DU BOSS</div>
-    <div class="combat-loot-amount" id="combatLootAmount">🪙 +0 berrys</div>
+    <div class="combat-loot-title" id="combatLootTitle">PRIME DU BOSS</div>
+    <div class="combat-loot-amount" id="combatLootAmount">+0 berrys</div>
     <div class="combat-loot-note" id="combatLootNote">Victoire à la vague 5</div>
   </div>
   <div class="underworld-pulse" id="underworldPulse" aria-label="Progression du combat et ressources">
@@ -2834,7 +2911,19 @@ function collectGroundLoot(maxItems=Infinity){
  const message='<div class="loot-reveal"><p>🧰 '+limit+' équipements récupérés · '+kept.length+' conservés · '+recycled.length+' vendus.</p>'+skip+(rows||'<p>Aucun équipement conservé dans ce lot.</p>')+gems+(S.chests?'<p class="fine">Encore '+fmt(S.chests)+' équipements au sol.</p>':'')+'</div>';
  renderAll();save();modal('🎁 BUTIN RÉCUPÉRÉ',message,()=>{},'FERMER');
 }
-function announce(t){const el=$('banner');el.textContent=t;el.classList.remove('show');void el.offsetWidth;el.classList.add('show');setTimeout(()=>el.classList.remove('show'),1750)}
+// PT_BOSS_BANNER_LIFETIME_V109 : un ancien délai ne doit pas masquer une nouvelle annonce.
+let announceTimer=null;
+function placeBossEntryV111(){
+ const el=$('banner');if(!el.classList.contains('boss-entry'))return;
+ const app=document.querySelector('.app').getBoundingClientRect(),hud=document.querySelector('.hud').getBoundingClientRect(),enemy=$('enemy').getBoundingClientRect();
+ const top=hud.bottom+4,bottom=enemy.top-6,height=el.offsetHeight;
+ el.style.setProperty('--boss-entry-y',((top+bottom)/2-app.top)+'px');
+ el.classList.toggle('no-clear-slot',bottom-top<height+4);
+}
+window.addEventListener('resize',placeBossEntryV111);
+if(typeof ResizeObserver==='function'){const bossEntryObserver=new ResizeObserver(placeBossEntryV111);bossEntryObserver.observe(document.querySelector('.frame'));bossEntryObserver.observe(document.querySelector('.hud'));}
+function announce(t){const el=$('banner');clearTimeout(announceTimer);el.textContent=t;el.classList.remove('show');el.classList.toggle('boss-entry',t.startsWith('👑 BOSS · '));el.classList.remove('no-clear-slot');placeBossEntryV111();void el.offsetWidth;el.classList.add('show');announceTimer=setTimeout(()=>{el.classList.remove('show');announceTimer=null;},1750)}
+function clearBossEntryAnnouncement(){const el=$('banner');if(!el.textContent.startsWith('👑 BOSS · '))return;clearTimeout(announceTimer);announceTimer=null;el.classList.remove('show','boss-entry','no-clear-slot');el.textContent='';}
 /* Les achats MAX sont exacts mais les devis memorises par heros/niveau :
    l'UI ne recalcule plus 10 000 prix a chaque rerendu du panneau. */
 function quote(price,level,key='master',levelCap=Infinity){
@@ -2862,19 +2951,33 @@ function quote(price,level,key='master',levelCap=Infinity){
  return {n:lo,cost:lo?totals[lo]:(entry.nextPrice||price(level))};
 }
 function zoneInfo(stage=S.stage){
- if(stage<=50)return {name:'East Blue',style:'',emoji:'🌴',props:['🌴','⛵']};
- if(stage<=100)return {name:'Alabasta',style:'desert',emoji:'🏜️',props:['🌵','🏛️']};
- if(stage<=150)return {name:'Water Seven',style:'city',emoji:'🏛️',props:['🏰','🌊']};
- if(stage<=200)return {name:'Marineford',style:'war',emoji:'⚓',props:['⚓','🏴‍☠️']};
- if(stage<=250)return {name:'Dressrosa',style:'rose',emoji:'🌹',props:['🌹','🏟️']};
- if(stage<=300)return {name:'Whole Cake',style:'cake',emoji:'🍰',props:['🍭','🎂']};
- return {name:'Wano',style:'wano',emoji:'⛩️',props:['⛩️','🌸']};
+ // Rotation narrative V2026 : 49 arcs de l'anime, changement à chaque
+ // centaine de STAGES. Un prestige change S.stage, jamais le catalogue.
+ return PirateAnimeArcCycle.zoneInfo(stage);
 }
 function foeInfo(){
  if(farm)return {name:'Pirate errant',kind:'pirate',color:'#9abf80'};
  if(S.wave===5){
-  const bosses={50:['ARLONG · HOMME-POISSON','arlong','#60bdba'],100:['CROCODILE · SABLE','crocodile','#d9a87b'],150:['ROB LUCCI · CP9','lucci','#a8adc9'],200:['AKAINU · AMIRAL','akainu','#df7770'],250:['DOFLAMINGO · JOKER','doflamingo','#eaa3cb'],300:['BIG MOM · EMPEREUR','bigmom','#e3a2c2'],350:['KAIDO · EMPEREUR','kaido','#9b9fe9']};
-  if(bosses[S.stage]){const [name,kind,color]=bosses[S.stage];return {name,kind,color};}
+  /* PT_ARC_BOSS_CASTING_WORKSHOP_2026_11_21 :
+   * CANDIDATS pour les six premiers arcs seulement, non animés / non finalisés.
+   * Ne pas réintroduire Crocodile, Ener, Akainu, Doflamingo, Big Mom, Kaido...
+   * Ils appartiennent au casting VALIDE des 37 héros. Le vrai casting des
+   * 49 arcs sera produit séparément et vérifié avant publication.
+   * Les listes génériques ci-dessous restent TEMPORAIRES en atelier uniquement.
+   */
+  const arcBossDraft={
+   'romance-dawn':['ALVIDA · PIRATE','captain','#c78280'],
+   'orange-town':['BUGGY · PIRATE','captain','#c47880'],
+   'village-de-sirop':['KURO · CHAT NOIR','captain','#9595a4'],
+   'baratie':['DON KRIEG · ARMURE','captain','#a5a968'],
+   'arlong-park':['ARLONG · HOMME-POISSON','fish','#60bdba'],
+   'loguetown':['BUGGY · RETOUR','captain','#c47880']
+  };
+  const arc=zoneInfo(S.stage);
+  if(arcBossDraft[arc.arcId]){
+   const [name,kind,color]=arcBossDraft[arc.arcId];
+   return {name,kind,color};
+  }
   const arr=[{name:'CAPITAINE PIRATE',kind:'captain',color:'#ca7d68'},{name:'COMMANDANT MARINE',kind:'marine',color:'#8dacd3'},{name:'HOMME-POISSON GÉANT',kind:'fish',color:'#70c7be'}];return arr[Math.floor(S.stage/5)%arr.length];
  }
  const list=[{name:'Pirate du port',kind:'pirate'},{name:'Soldat de la Marine',kind:'marine'},{name:'Bandit des mers',kind:'bandit'},{name:'Homme-poisson',kind:'fish'},{name:'Chasseur de primes',kind:'hunter'}];return list[(S.stage+S.wave)%list.length];
@@ -3005,7 +3108,16 @@ function viviMotionPuppet(){
  // Silhouette intégrale, même atlas que le moteur 2D commun.
  return '<div class="hero-motion-actor" aria-hidden="true"><div class="hero-motion-sprite"></div></div>';
 }
+// PT_ENEMY_ART_PAIR_V110: six original individual parts, no duplicated full-body image.
+// Only the generic Marine and pirate captain use this candidate; all other sprites unchanged.
+const ENEMY_ART_PAIR_V110={"marine":{"leg-left":"<path d=\"M43 120L71 123 66 146 59 177 38 180 34 166Z\" fill=\"#24465c\" stroke=\"#233b49\" stroke-width=\"2.3\"/><path d=\"M44 132L51 164 59 161 64 133Z\" fill=\"#527d91\"/><path d=\"M35 169L57 166 64 183 59 191 26 191 23 186Z\" fill=\"#263740\"/><path d=\"M29 181L55 177 60 184 30 188Z\" fill=\"#55717a\"/>","leg-right":"<path d=\"M71 123L93 119 105 165 98 181 79 180 68 146Z\" fill=\"#2b5269\" stroke=\"#233b49\" stroke-width=\"2.3\"/><path d=\"M78 130L86 160 96 165 92 133Z\" fill=\"#60899a\"/><path d=\"M80 168L102 169 115 183 112 191 80 191 75 185Z\" fill=\"#263740\"/><path d=\"M86 176L104 177 112 184 85 184Z\" fill=\"#52717b\"/>","torso":"<path d=\"M43 76Q69 69 96 77L103 122 88 138 48 135 37 121Z\" fill=\"#cfdfd9\" stroke=\"#314b59\" stroke-width=\"2.5\"/><path d=\"M49 78L70 93 93 76 92 115 76 124 52 114Z\" fill=\"#f6f4df\"/><path d=\"M37 94L48 93 54 121 45 135 37 121Z M92 93L103 101 103 122 87 138 84 125Z\" fill=\"#95b7bb\"/><path d=\"M48 78L64 100 70 93 59 76Z M93 77L76 100 70 93 83 76Z\" fill=\"#3a6889\"/><path d=\"M70 96L77 116 70 124 65 116Z\" fill=\"#c66b45\"/><path d=\"M40 124Q70 132 99 123L100 132Q70 142 43 132Z\" fill=\"#37494f\"/><path d=\"M65 126H78V135H65Z\" fill=\"#c7a15a\"/><path d=\"M50 113H61M83 112H94\" stroke=\"#7196a4\" stroke-width=\"2\"/>","arm-left":"<path d=\"M45 79Q26 75 19 90L14 114 22 124 35 117 46 96Z\" fill=\"#dce6df\" stroke=\"#324c5b\" stroke-width=\"2.5\"/><path d=\"M19 103L35 107 30 119 22 124 14 114Z\" fill=\"#83a6b4\"/><path d=\"M16 117Q10 131 16 146L24 151 32 142 32 128 28 120Z\" fill=\"#c9916e\" stroke=\"#644a40\" stroke-width=\"2\"/><path d=\"M20 125L19 139 25 141 27 129Z\" fill=\"#efc69b\"/><path d=\"M15 141Q23 136 31 143L30 152 20 156 13 151Z\" fill=\"#dca780\" stroke=\"#644a40\" stroke-width=\"1.7\"/>","arm-right":"<path d=\"M95 79Q112 77 119 94L123 112 113 124 101 115 93 96Z\" fill=\"#e1e9df\" stroke=\"#324c5b\" stroke-width=\"2.5\"/><path d=\"M104 103L121 103 123 112 113 124 102 116Z\" fill=\"#8cb0bb\"/><path d=\"M112 119L125 116 130 135 122 149 110 145 109 131Z\" fill=\"#d3a07d\" stroke=\"#644a40\" stroke-width=\"2\"/><path d=\"M115 125L121 124 125 135 120 141Z\" fill=\"#efc49b\"/><path d=\"M111 141Q120 136 128 143L127 153 117 155 110 150Z\" fill=\"#dca780\" stroke=\"#644a40\" stroke-width=\"1.7\"/>","head":"<path d=\"M56 65L56 79 69 86 84 77 83 65Z\" fill=\"#b67d5e\" stroke=\"#65483b\" stroke-width=\"2\"/><path d=\"M44 41Q43 23 69 22 93 22 96 44L93 65Q87 79 71 80 52 78 45 65Z\" fill=\"#dba681\" stroke=\"#624b41\" stroke-width=\"2.3\"/><path d=\"M48 46L58 43 64 60 72 70 85 66 92 55 90 69Q80 80 70 80L53 72Z\" fill=\"#bb805f\"/><path d=\"M54 44Q65 42 69 51M78 50Q84 44 89 45\" fill=\"none\" stroke=\"#503d38\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><path d=\"M54 51L67 50 64 56 57 56Z M77 50L90 51 85 56 79 56Z\" fill=\"#fff3dc\"/><path d=\"M62 51V56M82 51V56\" stroke=\"#243740\" stroke-width=\"3\"/><path d=\"M72 51L69 62 75 63M63 68Q71 65 80 68\" fill=\"none\" stroke=\"#805041\" stroke-width=\"1.7\"/><path d=\"M39 40L43 24Q68 8 94 24L101 38 91 45 49 45Z\" fill=\"#edf1df\" stroke=\"#344f5b\" stroke-width=\"2.3\"/><path d=\"M43 32Q69 20 96 32L99 38 40 40Z\" fill=\"#639eb6\"/><path d=\"M51 41Q72 36 91 41L94 46 48 46Z\" fill=\"#34566d\"/><path d=\"M65 28L71 24 77 28 74 34H68Z\" fill=\"#f5e4a3\"/><path d=\"M49 24Q69 13 88 24\" fill=\"none\" stroke=\"#fff9e6\" stroke-width=\"2\"/>"},"captain":{"leg-left":"<path d=\"M36 119L71 125 63 155 58 180 29 179 24 162Z\" fill=\"#374354\" stroke=\"#292e38\" stroke-width=\"2.5\"/><path d=\"M40 132L48 153 43 176 31 173 33 145Z\" fill=\"#687382\"/><path d=\"M27 169L56 167 64 181 60 192 17 192 13 185Z\" fill=\"#503b36\" stroke=\"#2c282b\" stroke-width=\"2\"/><path d=\"M20 180L48 175 58 181 54 186 23 188Z\" fill=\"#8a6750\"/><path d=\"M32 169L46 170 44 177 30 176Z\" fill=\"#d4a86b\"/>","leg-right":"<path d=\"M69 125L104 119 112 163 103 179 77 180 69 151Z\" fill=\"#354051\" stroke=\"#292e38\" stroke-width=\"2.5\"/><path d=\"M81 134L90 163 102 172 106 161 96 132Z\" fill=\"#626f7f\"/><path d=\"M79 168L106 170 128 182 125 192 77 192 72 184Z\" fill=\"#503b36\" stroke=\"#2c282b\" stroke-width=\"2\"/><path d=\"M83 177L109 178 122 184 83 186Z\" fill=\"#906d54\"/><path d=\"M91 169L105 172 104 178 89 176Z\" fill=\"#c99c5d\"/>","torso":"<path d=\"M33 77Q69 57 108 78L116 113 105 139 91 149 73 132 58 149 36 141 23 114Z\" fill=\"#893b43\" stroke=\"#3c3035\" stroke-width=\"2.6\"/><path d=\"M39 78L56 81 48 116 57 140 36 141 25 114Z M101 77L88 84 93 112 87 144 105 139 116 113Z\" fill=\"#642f3e\"/><path d=\"M44 79L69 91 95 77 89 121 74 132 53 120Z\" fill=\"#d7a27e\"/><path d=\"M47 81L61 105 73 98 83 105 95 80 90 119 74 132 53 120Z\" fill=\"#e5d1aa\"/><path d=\"M35 79L48 74 64 96 54 113 42 103Z M104 78L91 73 77 96 89 113 101 103Z\" fill=\"#b86150\" stroke=\"#e1aa68\" stroke-width=\"2\"/><path d=\"M39 123Q71 136 102 121L104 133Q70 145 37 133Z\" fill=\"#4a3435\"/><path d=\"M62 126L80 126 82 137 62 137Z\" fill=\"#c89b54\"/><path d=\"M66 129H77V134H66Z\" fill=\"#765037\"/><path d=\"M38 108L48 114M94 114L104 107M45 137L48 143M95 137L92 144\" stroke=\"#e3b274\" stroke-width=\"2.3\" fill=\"none\"/>","arm-left":"<path d=\"M38 76Q21 69 12 83L5 108 15 123 30 118 42 96Z\" fill=\"#a45448\" stroke=\"#482f34\" stroke-width=\"2.4\"/><path d=\"M11 85L29 77 38 82 36 93 10 97Z\" fill=\"#d3a25c\" stroke=\"#84533d\" stroke-width=\"1.7\"/><path d=\"M9 106L29 108 27 119 17 125 6 115Z\" fill=\"#65343d\"/><path d=\"M10 118Q0 129 9 146L20 151 34 141 30 126 25 120Z\" fill=\"#c38d6d\" stroke=\"#5b4037\" stroke-width=\"2\"/><path d=\"M12 124L22 122 27 137 18 143 10 137Z\" fill=\"#ecb98d\"/><path d=\"M8 141Q20 136 31 142L31 152 19 158 8 153Z\" fill=\"#ce9a72\" stroke=\"#5b4037\" stroke-width=\"1.8\"/>","arm-right":"<path d=\"M101 75Q119 70 127 88L135 109 125 124 109 117 98 96Z\" fill=\"#8c4140\" stroke=\"#482f34\" stroke-width=\"2.4\"/><path d=\"M105 79L120 78 130 91 129 98 103 91Z\" fill=\"#d3a25c\" stroke=\"#84533d\" stroke-width=\"1.7\"/><path d=\"M113 108L133 105 135 109 125 124 110 117Z\" fill=\"#65343d\"/><path d=\"M121 119L134 116 138 132 132 146 117 150 109 139 111 128Z\" fill=\"#bd8768\" stroke=\"#5b4037\" stroke-width=\"2\"/><path d=\"M119 125L129 122 134 133 126 141 118 138Z\" fill=\"#e5ad81\"/><path d=\"M112 141Q124 135 135 143L134 153 120 158 111 153Z\" fill=\"#ce9a72\" stroke=\"#5b4037\" stroke-width=\"1.8\"/>","head":"<path d=\"M53 64L51 79 70 87 89 78 87 63Z\" fill=\"#b47d61\" stroke=\"#573b35\" stroke-width=\"2\"/><path d=\"M40 37Q47 14 71 15 99 16 101 42L96 67 87 79 56 79 42 65Z\" fill=\"#d59d75\" stroke=\"#5a3e36\" stroke-width=\"2.5\"/><path d=\"M44 46L56 42 53 59 65 72 84 67 97 47 94 68 86 80 57 80 43 65Z\" fill=\"#ad755b\"/><path d=\"M45 55Q51 71 57 67L64 65 71 70 82 64 90 67 96 55 95 75 85 88 75 83 69 91 59 84 50 86 42 72Z\" fill=\"#34343a\"/><path d=\"M58 71L69 72 82 69 79 76 63 78Z\" fill=\"#f1dcbb\"/><path d=\"M49 46L65 43 67 49 51 52Z M78 43L94 46 92 52 77 49Z\" fill=\"#393239\"/><path d=\"M53 51L65 49 62 55 55 56Z M78 49L91 51 87 56 80 55Z\" fill=\"#f8e9cd\"/><path d=\"M60 50L59 55M83 50L84 55\" stroke=\"#29373a\" stroke-width=\"3\"/><path d=\"M72 48L68 63 76 64\" stroke=\"#905846\" stroke-width=\"2\" fill=\"none\"/><path d=\"M87 54L80 64\" stroke=\"#9d554a\" stroke-width=\"2\"/><path d=\"M29 34L11 22 20 13 47 24Q51 5 70 4 91 5 95 24L120 13 131 22 110 35 98 42 40 42Z\" fill=\"#453744\" stroke=\"#312d36\" stroke-width=\"2.5\"/><path d=\"M16 21L30 32 43 36H98L112 31 125 20\" fill=\"none\" stroke=\"#d8a867\" stroke-width=\"2.8\"/><path d=\"M52 24Q72 16 92 24L95 32 48 32Z\" fill=\"#765358\"/><path d=\"M64 20Q64 14 72 14T80 20L77 25 67 25Z\" fill=\"#ead9ae\"/><path d=\"M68 19H69M75 19H76M70 24H74\" stroke=\"#493e3b\" stroke-width=\"1.7\"/><path d=\"M61 27L82 34M82 27L61 34\" stroke=\"#c1a879\" stroke-width=\"2\"/>"}};
+function enemyArtPairV110(id){
+ const pieces=ENEMY_ART_PAIR_V110[id];
+ if(!pieces)return null;
+ return '<div class="puppet-rig foe enemy-art-pair-v110" data-enemy-art-v110="'+id+'" aria-hidden="true">'+RIG_PIECES.map(part=>'<div class="rig-piece rig-'+part+'" data-enemy-part="'+part+'"><div class="rig-fallback">'+svg(pieces[part])+'</div></div>').join('')+'</div>';
+}
 function animatedPuppet(id,role='crew'){
+ if(role==='foe'&&(id==='marine'||id==='captain'))return enemyArtPairV110(id);
  if(id==='vivi')return viviMotionPuppet();
  if(id==='alvida')return alvidaV2Puppet(role);
  const sprite=id==='alvida'?alvidaSpriteUrl():SPRITES[id];
@@ -3031,8 +3143,18 @@ function ensureV094CrewSlots(){
     // Roster cible : 48 héros, mais nombre à afficher simultanément à décider.
     // Ce calibrage reste celui du groupe actuellement visible ; ne pas
     // empiler automatiquement 48 silhouettes autour du monstre.
-    el.style.setProperty('--slot-bottom',(9+row*18)+'%');
-    el.style.setProperty('--slot-edge',(2+col*12)+'%');
+    // Les huit compagnons historiques ont des quais fixes (classes tier-4..1).
+    // Leur hauteur doit venir du NIVEAU DU QUAI, pas de leur rang dans CREW :
+    // Vivi est aussi dans CREW et décalait toutes les positions des héros.
+    // Tous les autres héros (Vivi et futurs recrutements) gardent leur place.
+    const deckTier=[4,3,2,1].find(n=>el.classList.contains('tier-'+n));
+    const deckBottomPct={4:65,3:46,2:27,1:8};
+    // Vivi est le premier personnage au SOL, à gauche du capitaine :
+    // elle ne doit pas se superposer à Robin sur le quai inférieur.
+    // Seule la position du conteneur change ; ses sprites F0 et son
+    // contrôleur d'animation restent strictement inchangés.
+    el.style.setProperty('--slot-bottom',h.id==='vivi'?'-1%':(deckTier?deckBottomPct[deckTier]:9+row*18)+'%');
+    el.style.setProperty('--slot-edge',h.id==='vivi'?'19%':(2+col*12)+'%');
     el.style.setProperty('--slot-width',h.id==='vivi'?'16%':h.id==='alvida'?'17%':Math.max(9,13-col*1.5)+'%');
     el.style.setProperty('--slot-height',h.id==='vivi'?'19%':h.id==='alvida'?'19%':(row===4?14:16)+'%');
     el.style.setProperty('--slot-layer',String(5+row));
@@ -3062,6 +3184,26 @@ heroMotion.register('vivi',{
  special:viviSpecialFrames.map((frame,i)=>({frame,until:viviSpecialEnds[i]}))
 });
 heroMotion.installStyles('vivi');
+// PT_LUFFY_REAR_V112 — candidate East Blue, drawing only; no stats or skin economy changes.
+heroMotion.register('luffy',{
+ target:'captain',asset:'./luffy-rear-eastblue-v1.webp',
+ columns:4,rows:4,frameAspectRatio:1,scale:1,
+ normalMs:480,specialMs:570,intervalMs:590,idleMs:2400,
+ idle:[{frame:0,until:50},{frame:15,until:100}],
+ attack:[{frame:0,until:8},{frame:1,until:18},{frame:4,until:29},{frame:5,until:39},{frame:6,until:50},{frame:7,until:64},{frame:8,until:73},{frame:9,until:82},{frame:10,until:90},{frame:11,until:96},{frame:0,until:100}],
+ special:[{frame:0,until:8},{frame:4,until:18},{frame:12,until:34},{frame:13,until:56},{frame:14,until:72},{frame:10,until:83},{frame:11,until:94},{frame:0,until:100}]
+});
+heroMotion.installStyles('luffy');
+function renderCaptainRearV112(){
+ const el=$('hero');
+ if(el.classList.contains('motion-luffy')&&el.querySelector('.hero-motion-sprite'))return;
+ el.classList.add('motion-luffy');
+ el.classList.remove('attack');
+ el.innerHTML='<div class="hero-motion-actor" aria-hidden="true"><div class="hero-motion-sprite"></div></div>';
+ el.setAttribute('aria-label','Luffy de dos, devant le monstre');
+ heroMotion.reset('luffy',el);
+}
+
 /* Préférences anciennes : uniquement visuelles ; les sauvegardes de jeu
    sont ailleurs et ne doivent jamais être modifiées par cette migration. */
 try{
@@ -3139,7 +3281,23 @@ function actorLaunchPoint(actorId){
 function crewProjectileStart(id){return actorLaunchPoint('crew-'+id);}
 
 function renderArt(){
- const z=zoneInfo();$('artLandscape').innerHTML=scenicSVG(z.style);$('frame').className='frame '+z.style+(S.wave===5&&!farm?' bossfight':'');
+ const z=zoneInfo();
+ // Paysages illustres originaux, un seul rechargement sur changement de zone.
+ // Repeindre l'image a chaque titan gaspillerait du GPU et ferait clignoter les decors.
+ const scene=$('artLandscape');
+ // Décors originaux d'arc candidats en atelier : la couverture source est contrôlée par le test de rotation.
+ // Les arcs sans paysage dédié conservent leur biome de secours ; aucun artReady n'est homologué.
+ // Le label artReady reste false tant que la qualite n est pas homologuee.
+ const artKey=(z.arcId==='romance-dawn'||z.arcId==='orange-town'||z.arcId==='village-de-sirop'||z.arcId==='baratie'||z.arcId==='arlong-park'||z.arcId==='loguetown'||z.arcId==='ile-du-navire-de-guerre'||z.arcId==='reverse-mountain'||z.arcId==='whisky-peak'||z.arcId==='little-garden'||z.arcId==='royaume-de-drum'||z.arcId==='alabasta'||z.arcId==='post-alabasta'||z.arcId==='ile-des-chevres'||z.arcId==='ile-de-ruruka'||z.arcId==='jaya'||z.arcId==='skypiea'||z.arcId==='g-8'||z.arcId==='long-ring-long-land'||z.arcId==='oceans-dream'||z.arcId==='retour-de-foxy'||z.arcId==='water-seven'||z.arcId==='enies-lobby'||z.arcId==='post-enies-lobby'||z.arcId==='lovely-land'||z.arcId==='thriller-bark'||z.arcId==='spa-island'||z.arcId==='archipel-des-sabaody'||z.arcId==='amazon-lily'||z.arcId==='impel-down'||z.arcId==='little-east-blue'||z.arcId==='marineford'||z.arcId==='post-marineford'||z.arcId==='retour-a-sabaody'||z.arcId==='ile-des-hommes-poissons'||z.arcId==='ambition-de-z'||z.arcId==='punk-hazard'||z.arcId==='recuperation-de-cesar'||z.arcId==='dressrosa'||z.arcId==='silver-mine'||z.arcId==='zou'||z.arcId==='releve-de-la-marine'||z.arcId==='whole-cake-island'||z.arcId==='reverie'||z.arcId==='pays-des-wa'||z.arcId==='guilde-de-cidre'||z.arcId==='passe-uta'||z.arcId==='egghead'||z.arcId==='elbaf')?z.arcId:(z.style||'eastblue');
+ if(scene.dataset.paintedArc!==z.arcId || scene.dataset.paintedZone!==artKey){
+   const file='scene-'+artKey+'-v0988.svg';
+   scene.innerHTML='<img class="pt-scenic-art" src="./'+file+'" alt="" draggable="false">';
+   scene.dataset.paintedZone=artKey;
+   scene.dataset.paintedArc=z.arcId;
+ }
+ $('frame').className='frame '+z.style+(S.wave===5&&!farm?' bossfight':'');
+ $('frame').dataset.arcId=z.arcId; // futur environnement dessiné de cet arc
+ $('frame').dataset.arcCycle=String(z.cycle);
  $('zone').textContent=`${z.name.toUpperCase()} · STAGE ${S.stage} · ${S.wave}/5`;
  $('stageFooter').textContent=z.emoji+' '+z.name;
  $('landmarkA').textContent=z.props[0];$('landmarkB').textContent=z.props[1];
@@ -3147,7 +3305,7 @@ function renderArt(){
  $('stageNow').textContent=S.stage;$('stagePrev').textContent=Math.max(1,S.stage-1);$('stageNext').textContent=S.stage+1;
  const f=foeInfo();$('enemyName').textContent=(S.wave===5&&!farm?'👑 ':'')+f.name;
  $('enemy').innerHTML=animatedPuppet(f.kind,'foe');$('enemy').classList.toggle('boss',S.wave===5&&!farm);
- $('hero').innerHTML=animatedPuppet('luffy','captain');$('formTag').textContent=currentForm().icon+' '+currentForm().name.toUpperCase();
+ renderCaptainRearV112();$('formTag').textContent=currentForm().icon+' '+currentForm().name.toUpperCase();
  renderFormation();
  $('tapCall').hidden=S.stage>3||S.stats.taps>0;
  const p=PETS.find(p=>p.id===S.activePet&&petlv(p.id)>0);$('pet').hidden=!p;if(p){$('pet').innerHTML=petSvg(p.id);$('pet').title=p.name;}
@@ -3206,6 +3364,7 @@ function startEnemy(){
  if(previousToast.textContent.startsWith('🏆 BOSS VAINCU !')){
   clearTimeout(toastTimer);previousToast.classList.remove('show');previousToast.textContent='';
  }
+ if(!bossEnd)clearBossEntryAnnouncement();
  if(bossEnd && S.stage%10===0)announce('👑 BOSS · '+foeInfo().name);
 }
 function renderHP(){
@@ -3219,11 +3378,11 @@ function renderHP(){
 function reward(){
  const boss=S.wave===5&&!farm,cleared=S.stage,previousRecord=S.highest,beforeZone=zoneInfo().name;
  let bonusPearls=0,bonusChests=0;
- const g=coinCalc(boss);S.gold=bnAdd(S.gold,g);pop(`+${fmt(g)} 🪙`,.61,.46,'coin');
+ const g=coinCalc(boss);S.gold=bnAdd(S.gold,g);pop(`+${fmt(g)}`, .61,.46,'coin');
  if(farm){queueEnemySpawn();return;}
  if(boss){
   S.stats.bosses++;missionAdd('boss',1);
-  if(cleared%10===0){S.chests++;S.pearls=bnAdd(S.pearls,2);bonusChests++;bonusPearls+=2;toast('🎁 Coffre au sol + 2 perles ! Ramasse-le près du héros.');announce('🎁 BUTIN DU BOSS !');}
+  if(cleared%10===0){S.chests++;S.pearls=bnAdd(S.pearls,2);bonusChests++;bonusPearls+=2;toast('🎁 Coffre au sol + 2 perles !',true);}
   S.stage++;S.wave=1;S.highest=Math.max(S.highest,S.stage);S.runMax=Math.max(S.runMax,S.stage);
   const reached=journeyMilestone(S.stage);
   if(reached&&!S.islandMarks[S.stage]){
@@ -3389,7 +3548,8 @@ function hit(evt){
  const crit=Math.random()<Math.min(.58,.07+.008*tlv('crit')+currentForm().crit);
  const val=bnProd(tapDamage(),1+S.gear*.1,comboBonus(),crit?bnMul(3,bnProd(talentFactor('crit'),equipmentFactor('slash'))):1);
  damage(bnMul(val,bossFactor()));pop((crit?'CRIT ! ':'')+fmt(val),x,y,crit?'crit':'');if(S.fx!==false){projectile(crit?'fire':'punch',crit?'💥':'👊',actorLaunchPoint('hero'),[x,y]);}
- $('hero').classList.remove('attack');void $('hero').offsetWidth;$('hero').classList.add('attack');
+ // Animation visuelle limitée à la cadence de l'atlas ; aucun tap/dégât n'est limité.
+ heroMotion.trigger('luffy',$('hero'),crit?'special':'normal');
  $('enemy').classList.remove('hit');void $('enemy').offsetWidth;$('enemy').classList.add('hit');
  if(crit){battleImpact('fire',x,y,true);$('frame').classList.add('shaking');setTimeout(()=>$('frame').classList.remove('shaking'),160);if(navigator.vibrate)navigator.vibrate(12)}
  if(combo===20||combo===40)toast('🔥 COMBO '+combo+' · bonus ×'+comboBonus().toFixed(1));
@@ -3398,14 +3558,21 @@ function hit(evt){
 }
 function tone(freq,dur){if(S.mute)return;try{audio=audio||new (window.AudioContext||window.webkitAudioContext)();const o=audio.createOscillator(),g=audio.createGain();o.type='triangle';o.frequency.value=freq;g.gain.setValueAtTime(.025,audio.currentTime);g.gain.exponentialRampToValueAtTime(.001,audio.currentTime+dur);o.connect(g);g.connect(audio.destination);o.start();o.stop(audio.currentTime+dur);}catch(e){}}
 function flash(){$('flash').classList.remove('go');void $('flash').offsetWidth;$('flash').classList.add('go')}
-function toast(t){const el=$('toast');el.textContent=t;el.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove('show'),2200)}
+function toast(t,bossReward=false){const el=$('toast');el.textContent=t;el.classList.toggle('boss-reward',bossReward===true);el.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove('show'),2200)}
 function modal(title,body,cb,label='CONTINUER',cancel=false){$('modalTitle').textContent=title;$('modalBody').innerHTML=body;$('modalBody').parentElement.classList.toggle('tt2-hero-details-modal',String(body).includes('class="tt2-hero-sheet"'));$('modalBody').parentElement.classList.toggle('patchnotes-modal',String(body).includes('class="patchnotes-root"'));modalCb=cb;$('modalOk').textContent=label;$('modalCancel').hidden=!cancel;$('veil').hidden=false;}
 function closeModal(){$('veil').hidden=true;modalCb=null;}
 
 /* V0.9.58 — Notes éditoriales locales : ne changent pas la sauvegarde du jeu. */
-const PATCH_NOTES_VERSION=987;
+const PATCH_NOTES_VERSION=988;
 const PATCH_NOTES_SEEN_KEY='pirate_titans_patchnotes_seen_v1';
 const PATCH_NOTES=[
+ {code:988,version:'0.9.88',date:'30 novembre 2026',title:'Découverte du chantier graphique',sections:[
+  {name:'Version intermédiaire de test',items:[
+   'Décors, plateformes et interface de combat retravaillés : découvre le rendu actuel sur ton appareil.',
+   'Le chantier artistique reste en cours ; les études de nouveaux ennemis ne sont pas toutes intégrées au combat.',
+   'Les essais sur Android et iPhone permettront de décider des améliorations à conserver ou à reprendre.'
+  ]}
+ ]},
  {code:987,version:'0.9.87',date:'21 novembre 2026',title:'Deux bandes enfin aux bonnes proportions',sections:[
   {name:'Comparaison des captures avec TT2',items:[
    'La limite combat/tiroir semi-ouvert reste alignée sur TT2 : c’est l’épaisseur de la bordure et du bandeau de dégâts qui est réduite.',
@@ -3867,10 +4034,10 @@ function buy(kind,id,step){
 }
 function upgradeRow(icon,name,lvl,detail,extra,action,cost,disabled,kind,id,portrait=''){return `<div class="upgrade"><div class="portrait ${portrait}">${icon}</div><div class="upgrade-info"><div class="up-name">${name} <small>Lv.${fmt(lvl)}</small></div><div class="up-stats">${detail}</div>${extra?`<div class="up-extra">${extra}</div>`:''}</div><button class="upgrade-btn" data-kind="${kind}" data-id="${id}" ${disabled?'disabled':''}>${action}<span>${cost}</span></button></div>`;}
 function renderShop(){
- const container=$('shop');let h='';$('sheetPanel').classList.toggle('captain-mode',tab==='master');$('sheetPanel').classList.toggle('hero-mode',tab==='heroes');$('multipliers').hidden=true;
+ const container=$('shop');let h='';$('sheetPanel').classList.toggle('captain-mode',tab==='master');$('sheetPanel').classList.toggle('hero-mode',tab==='heroes');$('multipliers').hidden=true;$('sheetSub').classList.toggle('currency-berry',tab==='master'||tab==='heroes');
  if(tab==='master'){
   $('sheetTitle').textContent=fmt(tapDamage())+' DÉGÂTS DES TAPES';
-  $('sheetSub').textContent='🪙 '+fmt(S.gold);
+  $('sheetSub').textContent=fmt(S.gold);
   const spells=[
    ['gear','🔥','Gear Second',25,'Dégâts des tapes ×5 pendant 12 secondes'],
    ['haki','⚡','Haki des Rois',50,'Retire 35 % des PV actuels de l’ennemi'],
@@ -3891,7 +4058,7 @@ function renderShop(){
     <div class="tt2-captain-row tt2-leader-row">
       <button class="tt2-captain-art" data-kind="profile" aria-label="Profil de Luffy">${thumb('luffy')}</button>
       <div class="tt2-captain-info"><strong>Monkey D. Luffy</strong><div class="tt2-leader-level"><b>Lv. ${fmt(S.master)}</b><button class="tt2-form-inline" data-kind="formOpen" aria-label="Changer de transformation">${f.name} · combo ×${comboBonus().toFixed(2)} ▸</button></div><small>Dégâts des tapes : ${fmt(tapDamage())}</small></div>
-      <button class="tt2-captain-buy" data-kind="master" ${!q.n?'disabled':''}><span>🪙 ${fmt(q.cost)}</span><b>${q.n?'AMÉLIORER ×'+fmt(q.n):'AMÉLIORER'}</b><small>${q.n?'+'+fmt(q.n)+' niveaux':'Berrys insuffisants'}</small></button>
+      <button class="tt2-captain-buy" data-kind="master" ${!q.n?'disabled':''}><span><i class="berry-coin price-berry" aria-hidden="true"></i> ${fmt(q.cost)}</span><b>${q.n?'AMÉLIORER ×'+fmt(q.n):'AMÉLIORER'}</b><small>${q.n?'+'+fmt(q.n)+' niveaux':'Berrys insuffisants'}</small></button>
     </div>
     <div class="tt2-captain-section"><span>Prestige</span></div>
     <div class="tt2-captain-row tt2-prestige-row">
@@ -3939,7 +4106,7 @@ function renderShop(){
  }
  if(tab==='heroes'){
   $('sheetTitle').textContent=fmt(heroDps())+' DPS DES HÉROS';
-  $('sheetSub').textContent='🪙 '+fmt(S.gold);
+  $('sheetSub').textContent=fmt(S.gold);
   const baseDps=CREW.map(hero=>heroSingle(hero));
   const allBase=baseDps.reduce((sum,d)=>bnAdd(sum,d),bnFrom(0));
   h+=`<div class="tt2-heroes" aria-label="Améliorations des héros">
@@ -3981,10 +4148,10 @@ function renderShop(){
         <div class="tt2-hero-skills" aria-label="Paliers de ${hero.name}">${mastery}${levelsTag}</div>
       </div>
       ${canAscend? `<button class="tt2-hero-buy tt2-hero-ascend" data-kind="heroAscend" data-id="${hero.id}" ${bnCompare(S.gold,ascCost)>=0?'':'disabled'}>
-        <span>🪙 ${fmt(ascCost)}</span><b>ÉVEILLER ${alvidaAscensionLevel()+1} / 2</b>
+        <span><i class="berry-coin price-berry" aria-hidden="true"></i> ${fmt(ascCost)}</span><b>ÉVEILLER ${alvidaAscensionLevel()+1} / 2</b>
         <small>${bnCompare(S.gold,ascCost)>=0?'Retour LV. 1 · ×10K · même apparence':'Berrys insuffisants'}</small>
       </button>` : `<button class="tt2-hero-buy" data-kind="hero" data-id="${hero.id}" ${q.n?'':'disabled'}>
-        <span>${level>=HERO_LEVEL_MAX?'🏆 LV. 6000':'🪙 '+fmt(q.cost)}</span>
+        <span>${level>=HERO_LEVEL_MAX?'🏆 LV. 6000':'<i class="berry-coin price-berry" aria-hidden="true"></i> '+fmt(q.cost)}</span>
         <b>${level>=HERO_LEVEL_MAX?'NIVEAU MAX':!level?'RECRUTER':q.n?'AMÉLIORER ×'+fmt(q.n):'AMÉLIORER'}</b>
         <small>${level>=HERO_LEVEL_MAX?'Niveau maximum atteint':q.n?'+'+fmt(dpsGain)+' DPS':'Berrys insuffisants'}</small>
       </button>`}
@@ -4326,8 +4493,8 @@ function renderBattleLoot(){
  const won=recentBattleLoot&&Date.now()<recentBattleLoot.until&&S.stage>recentBattleLoot.stage;
  const loot=$('combatLoot'),title=$('combatLootTitle'),amount=$('combatLootAmount'),note=$('combatLootNote');
  loot.classList.toggle('won',!!won);
- const heading=won?'🏆 PRIME REÇUE':'🪙 PRIME DU BOSS';
- const money='🪙 +'+fmt(won?recentBattleLoot.gold:coinCalc(true))+' berrys';
+ const heading=won?'🏆 PRIME REÇUE':'PRIME DU BOSS';
+ const money='+'+fmt(won?recentBattleLoot.gold:coinCalc(true))+' berrys';
  let detail;
  if(won){
   const extras=[];
@@ -4419,7 +4586,7 @@ function tick(now){
  if(tab==='master'&&$('app').classList.contains('expanded')&&now-lastCaptainUI>900){
   lastCaptainUI=now;refreshCaptainSpellButtons();
   $('sheetTitle').textContent=fmt(tapDamage())+' DÉGÂTS DES TAPES';
-  $('sheetSub').textContent='🪙 '+fmt(S.gold);
+  $('sheetSub').textContent=fmt(S.gold);
  }
  if(Date.now()-lastSave>5000){save();lastSave=Date.now();}
  schedulePirateTick();
@@ -4432,7 +4599,7 @@ $('multipliers').addEventListener('click',e=>{const b=e.target.closest('[data-mu
 document.querySelectorAll('[data-tab]').forEach(b=>b.addEventListener('click',()=>{const requested=b.dataset.tab;if(tab===requested&&$('app').classList.contains('expanded')){setDrawer(false);return;}tab=requested;setDrawer(true);document.querySelectorAll('[data-tab]').forEach(x=>x.classList.toggle('active',x===b));$('shop').scrollTop=0;renderShop()}));
 $('patchNotesButton').addEventListener('click',openPatchNotes);
 refreshPatchNotesBadge();
-$('settings').addEventListener('click',()=>modal('🏴‍☠️ Pirate Titans V0.9.87 · Démo Vivi',`<p><b>Progression :</b> Vivi possède son animation 2D de 16 poses et ses dégâts de base. Les bonus temporaires de test ont été retirés.</p><p><b>Un vrai idle tap RPG :</b> tape sur l’ennemi pour combattre. Recrute les héros afin qu’ils attaquent automatiquement, puis renforce Luffy.</p><p>Chaque stage comprend <b>4 ennemis et 1 boss</b>. Le boss doit être battu en 30 secondes. Si tu échoues, tu peux farmer puis retenter.</p><p>Les compétences consomment de la mana. Le prestige devient disponible au <b>stage 30</b>. Les jalons permettent ensuite un départ avancé après prestige.</p><p><b>V0.9.10 :</b> les jalons donnent des récompenses uniques et débloquent un départ avancé après prestige. Exemple : 10 000 → 9 000. Sauvegardes conservées.</p><p>🏪 <b>Aucune dépense en euros ni publicité.</b> Tous les objets de boutique se gagnent en jouant.</p><p><button id="checkGameUpdates" class="save-btn">🔄 Vérifier les mises à jour</button> <button id="saveExport" class="save-btn">📥 Exporter la sauvegarde</button> <button id="saveImport" class="save-btn">📤 Importer une sauvegarde</button> <button id="testResetWaveOne" class="save-btn" type="button" style="border-color:#e8bd72">🔄 Recommencer à la vague 1</button><input type="file" accept="application/json,.json" id="importFile" hidden></p><p><b>Animation Vivi :</b> nouvelle attaque 2D dessinée en 16 poses, courte et dynamique, sur la méthode Alvida.<br><small>Aucune ancienne animation ni bouton d'essai à sélectionner. La V0.9.81 a remis les anciennes parties de test à zéro une seule fois. Ta progression après ce reset est sauvegardée normalement ; le bouton Recommencer permet un nouveau test.</small></p><p><b>Équipements :</b> <button id="autoSellCommonToggle" class="save-btn" type="button">${S.autoSellCommon===true?'✅ Vente auto des communs':'⬜ Vente auto des communs'}</button><br><small>Gratuit : les communs récupérés deviennent des perles ; les autres vont dans l’inventaire.</small></p><p><b>Effets :</b> <button style="background:#274c62;border:1px solid #9ab8c1;border-radius:6px;padding:4px 12px;" id="fxToggle">${S.fx===false?'✨ Activer':'✨ Désactiver'}</button><br><br><b>Audio :</b> <button style="background:#274c62;border:1px solid #9ab8c1;border-radius:6px;padding:4px 12px;" id="soundToggle">${S.mute?'🔇 Activer':'🔊 Couper'}</button></p><p class="fine">Prototype fan-made non commercial. Personnages de One Piece utilisés à titre de démonstration ; aucun visuel officiel inclus. Sauvegarde locale dans le navigateur. Animation 2D dessinée encore en cours de finition.</p>`,()=>{},'JOUER'));
+$('settings').addEventListener('click',()=>modal('🏴‍☠️ Pirate Titans V0.9.88 · Démo Vivi',`<p><b>Progression :</b> Vivi possède son animation 2D de 16 poses et ses dégâts de base. Les bonus temporaires de test ont été retirés.</p><p><b>Un vrai idle tap RPG :</b> tape sur l’ennemi pour combattre. Recrute les héros afin qu’ils attaquent automatiquement, puis renforce Luffy.</p><p>Chaque stage comprend <b>4 ennemis et 1 boss</b>. Le boss doit être battu en 30 secondes. Si tu échoues, tu peux farmer puis retenter.</p><p>Les compétences consomment de la mana. Le prestige devient disponible au <b>stage 30</b>. Les jalons permettent ensuite un départ avancé après prestige.</p><p><b>V0.9.10 :</b> les jalons donnent des récompenses uniques et débloquent un départ avancé après prestige. Exemple : 10 000 → 9 000. Sauvegardes conservées.</p><p>🏪 <b>Aucune dépense en euros ni publicité.</b> Tous les objets de boutique se gagnent en jouant.</p><p><button id="checkGameUpdates" class="save-btn">🔄 Vérifier les mises à jour</button> <button id="saveExport" class="save-btn">📥 Exporter la sauvegarde</button> <button id="saveImport" class="save-btn">📤 Importer une sauvegarde</button> <button id="testResetWaveOne" class="save-btn" type="button" style="border-color:#e8bd72">🔄 Recommencer à la vague 1</button><input type="file" accept="application/json,.json" id="importFile" hidden></p><p><b>Animation Vivi :</b> nouvelle attaque 2D dessinée en 16 poses, courte et dynamique, sur la méthode Alvida.<br><small>Aucune ancienne animation ni bouton d'essai à sélectionner. La V0.9.81 a remis les anciennes parties de test à zéro une seule fois. Ta progression après ce reset est sauvegardée normalement ; le bouton Recommencer permet un nouveau test.</small></p><p><b>Équipements :</b> <button id="autoSellCommonToggle" class="save-btn" type="button">${S.autoSellCommon===true?'✅ Vente auto des communs':'⬜ Vente auto des communs'}</button><br><small>Gratuit : les communs récupérés deviennent des perles ; les autres vont dans l’inventaire.</small></p><p><b>Effets :</b> <button style="background:#274c62;border:1px solid #9ab8c1;border-radius:6px;padding:4px 12px;" id="fxToggle">${S.fx===false?'✨ Activer':'✨ Désactiver'}</button><br><br><b>Audio :</b> <button style="background:#274c62;border:1px solid #9ab8c1;border-radius:6px;padding:4px 12px;" id="soundToggle">${S.mute?'🔇 Activer':'🔊 Couper'}</button></p><p class="fine">Prototype fan-made non commercial. Personnages de One Piece utilisés à titre de démonstration ; aucun visuel officiel inclus. Sauvegarde locale dans le navigateur. Animation 2D dessinée encore en cours de finition.</p>`,()=>{},'JOUER'));
 $('modalBody').addEventListener('click',e=>{
   if(e.target.id==='skipLootReveal'){const reveal=e.target.closest('.loot-reveal');if(reveal)reveal.classList.add('loot-reveal-skipped');e.target.hidden=true;return;}if(e.target.id==='autoSellCommonToggle'){S.autoSellCommon=S.autoSellCommon!==true;e.target.textContent=S.autoSellCommon?'✅ Vente auto des communs':'⬜ Vente auto des communs';save();}if(e.target.id==='fxToggle'){S.fx=S.fx===false; e.target.textContent=S.fx===false?'✨ Activer':'✨ Désactiver';save();}if(e.target.id==='soundToggle'){S.mute=!S.mute;e.target.textContent=S.mute?'🔇 Activer':'🔊 Couper';save();}
   if(e.target.id==='checkGameUpdates'){if(window.PirateAndroid?.checkForUpdates)window.PirateAndroid.checkForUpdates();else if(window.PiratePWA?.checkForUpdates)window.PiratePWA.checkForUpdates();else toast('Mises à jour web indisponibles');}
@@ -4488,7 +4655,7 @@ if(resourceBtn)resourceBtn.addEventListener('click',()=>{
 });
 
 startEnemy();renderAll();schedulePirateTick();save();try{if(window.PirateAndroid?.gameReady)window.PirateAndroid.gameReady();}catch(e){}
-let welcome=true;try{welcome=!localStorage.getItem('pirate_titans_v09_seen')}catch(e){}if(welcome && !(S.stats?.taps>0||S.stats?.upgrades>0||S.highest>1)){setTimeout(()=>modal('🏴‍☠️ PIRATE TITANS V0.9.87',`<p>Nouveautés V0.9.23 : <b>multiplicateurs spécialisés pour les artefacts, six talents, équipements de cinq types et familiers actifs/passifs</b>, tout en conservant la progression, combat fixe, ouverture du panneau sans zoom, <b>formes de Luffy</b> et <b>attaques spéciales des boss tous les 10 stages</b> : contre-les avec 5 touches rapides ou tes sorts !</p><p>👆 <b>Tape et enchaîne les combos</b> · ⚔️ recrute ton équipage · 🎒 ramasse le butin au sol · 🐣 élève tes familiers · 📜 accomplis des missions · ✨ recommence plus fort après un prestige.</p><p>Tu démarres avec 20 berrys et peux réclamer chaque jour 5 perles + 1 coffre avec 🎁. Aucun achat en euros !</p><p class="fine">Prototype de démonstration fan-made, non affilié à One Piece ni à Tap Titans 2.</p>`,()=>{try{localStorage.setItem('pirate_titans_v09_seen','1')}catch(e){}},"C'EST PARTI !"),280)}
+let welcome=true;try{welcome=!localStorage.getItem('pirate_titans_v09_seen')}catch(e){}if(welcome && !(S.stats?.taps>0||S.stats?.upgrades>0||S.highest>1)){setTimeout(()=>modal('🏴‍☠️ PIRATE TITANS V0.9.88',`<p>Nouveautés V0.9.23 : <b>multiplicateurs spécialisés pour les artefacts, six talents, équipements de cinq types et familiers actifs/passifs</b>, tout en conservant la progression, combat fixe, ouverture du panneau sans zoom, <b>formes de Luffy</b> et <b>attaques spéciales des boss tous les 10 stages</b> : contre-les avec 5 touches rapides ou tes sorts !</p><p>👆 <b>Tape et enchaîne les combos</b> · ⚔️ recrute ton équipage · 🎒 ramasse le butin au sol · 🐣 élève tes familiers · 📜 accomplis des missions · ✨ recommence plus fort après un prestige.</p><p>Tu démarres avec 20 berrys et peux réclamer chaque jour 5 perles + 1 coffre avec 🎁. Aucun achat en euros !</p><p class="fine">Prototype de démonstration fan-made, non affilié à One Piece ni à Tap Titans 2.</p>`,()=>{try{localStorage.setItem('pirate_titans_v09_seen','1')}catch(e){}},"C'EST PARTI !"),280)}
 if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('./service-worker.js').catch(()=>{});
 })();
 </script>

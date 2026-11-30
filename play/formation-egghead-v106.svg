@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650" preserveAspectRatio="none" role="img" aria-label="Masses porteuses et consoles de laboratoire"><defs>
+<linearGradient id="air" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#364f73"/><stop offset=".46" stop-color="#8cbfc5"/><stop offset="1" stop-color="#e2e9d6"/></linearGradient>
+<linearGradient id="metal" x1="0" y1="0" x2=".2" y2="1"><stop stop-color="#e3d9bb"/><stop offset=".27" stop-color="#9fb4b6"/><stop offset=".7" stop-color="#526d83"/><stop offset="1" stop-color="#34455c"/></linearGradient>
+<linearGradient id="edge" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#d7e2c9"/><stop offset=".48" stop-color="#86c5c4"/><stop offset="1" stop-color="#486d83"/></linearGradient>
+<linearGradient id="shade" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#75889b"/><stop offset="1" stop-color="#263b57"/></linearGradient>
+<linearGradient id="glass" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#e4f2d9"/><stop offset=".32" stop-color="#92cfcf"/><stop offset="1" stop-color="#527d95"/></linearGradient>
+<linearGradient id="ground" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#a9c4bd"/><stop offset="1" stop-color="#546d85"/></linearGradient>
+<radialGradient id="light"><stop stop-color="#e7f7d8" stop-opacity=".68"/><stop offset="1" stop-color="#e7f7d8" stop-opacity="0"/></radialGradient>
+</defs>
+<g>
+<path d="M0 650V0H23L34 91 53 139 48 190 76 218 71 279 102 312 91 367 121 394 110 471 146 501 137 565 169 595V650Z" fill="url(#shade)" stroke="#344960" stroke-width="3"/>
+<path d="M0 130L31 106 44 148 42 196 0 208ZM0 265L70 238 66 279 94 312 0 330ZM0 389L97 365 120 395 108 471 0 489ZM0 534L143 505 134 566 162 596 0 619Z" fill="url(#metal)" stroke="#617f8b" stroke-width="2"/>
+<path d="M11 88L30 144V256L58 294V378L86 407V512L113 542V650" fill="none" stroke="#344e68" stroke-width="15"/>
+<path d="M11 88L30 144V256L58 294V378L86 407V512L113 542V650" fill="none" stroke="#84aeb5" stroke-width="6"/>
+<path d="M0 207L48 195 76 220 63 238 0 249ZM0 334L89 310 108 332 91 353 0 365ZM0 462L110 446 133 462 112 484 0 492ZM0 586L144 568 162 590 141 609 0 622Z" fill="url(#edge)" stroke="#445f75" stroke-width="3"/>
+<path d="M53 237L26 269M90 350L56 378M111 481L83 510M142 608L107 639" stroke="#415b70" stroke-width="10" fill="none"/>
+<path d="M53 237L26 269M90 350L56 378M111 481L83 510M142 608L107 639" stroke="#acc6c1" stroke-width="4" fill="none"/>
+<path d="M8 181L26 178M11 303L38 298M13 424L55 416M18 552L78 540" stroke="#edbd7d" stroke-width="4"/>
+<path d="M3 218L33 211M9 341L56 331M17 469L77 458M27 598L102 587" stroke="#e0e0c7" stroke-width="2"/>
+</g>
+<g>
+<path d="M900 650V22H878L861 110 847 153 852 208 821 241 830 297 799 343 811 409 773 444 785 519 748 556 751 606 728 650Z" fill="url(#metal)" stroke="#435b73" stroke-width="3"/>
+<path d="M900 151L867 131 849 154 852 208 900 226ZM900 285L834 251 830 297 802 342 900 362ZM900 431L811 408 773 444 785 519 900 535ZM900 578L776 535 749 560 753 610 900 633Z" fill="url(#shade)" stroke="#657c8d" stroke-width="2"/>
+<path d="M886 82V213L868 245V323L847 366V445L821 488V650" fill="none" stroke="#577787" stroke-width="17"/>
+<path d="M886 82V213L868 245V323L847 366V445L821 488V650" fill="none" stroke="#b1c7be" stroke-width="7"/>
+<path d="M900 204L854 192 821 218 839 244 900 252ZM900 325L831 302 802 333 824 357 900 373ZM900 461L801 439 774 468 802 489 900 509ZM900 574L774 553 747 585 773 611 900 631Z" fill="url(#edge)" stroke="#415d74" stroke-width="3"/>
+<path d="M838 242Q850 257 867 272M824 355L862 389M801 487Q823 502 847 522M775 609L811 639" stroke="#3a536b" stroke-width="11" fill="none"/>
+<path d="M838 242Q850 257 867 272M824 355L862 389M801 487Q823 502 847 522M775 609L811 639" stroke="#93b5b7" stroke-width="5" fill="none"/>
+<path d="M874 172L890 179M854 295L877 303M842 426L885 437M802 554L847 566" stroke="#e8b776" stroke-width="4"/>
+<path d="M848 215L881 224M831 331L879 344M802 465L868 480M782 582L857 601" stroke="#e2e5d0" stroke-width="2"/>
+</g></svg>

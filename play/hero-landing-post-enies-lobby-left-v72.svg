@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="60 0 240 344" preserveAspectRatio="none" role="img" aria-label="Quatre plateformes en bois de charpentier sur le quai left">
+<defs><linearGradient id="peDeck" x2="1" y2="1"><stop stop-color="#f2cb93"/><stop offset=".6" stop-color="#bf8960"/><stop offset="1" stop-color="#7a5a55"/></linearGradient></defs>
+<!-- PT_POST_ENIES_LOBBY_LANDINGS_V72 --><g data-post-enies-landing="left-4" transform="translate(0 0)">
+<path d="M55 48l31-17 108-9 36 8 22 15-13 25-168 8-22-12Z" fill="url(#peDeck)" stroke="#705a55" stroke-width="7"/>
+<path d="M60 45l35-16 100-7 35 7" fill="none" stroke="#f8dbaf" stroke-width="8"/>
+<path d="M61 63l29-12m16 14 27-11m20 10 30-12m18 9 19-8" fill="none" stroke="#94705b" stroke-width="4"/>
+<path d="M67 30v-17m40 13V9m42 15V9m40 17V13" stroke="#795c52" stroke-width="7"/>
+<path d="M63 12q76-9 159-1" stroke="#e8bd86" stroke-width="5" fill="none"/>
+<path d="M69 73l-10 13m97-15 8 17m35-19-5 16" fill="none" stroke="#604f52" stroke-width="6"/>
+<circle cx="87" cy="46" r="3" fill="#f8d69d"/><circle cx="203" cy="46" r="3" fill="#f8d69d"/>
+</g><g data-post-enies-landing="left-3" transform="translate(0 86)">
+<path d="M58 48l31-17 108-9 36 8 22 15-13 25-168 8-22-12Z" fill="url(#peDeck)" stroke="#705a55" stroke-width="7"/>
+<path d="M63 45l35-16 100-7 35 7" fill="none" stroke="#f8dbaf" stroke-width="8"/>
+<path d="M64 63l29-12m16 14 27-11m20 10 30-12m18 9 19-8" fill="none" stroke="#94705b" stroke-width="4"/>
+<path d="M70 30v-17m40 13V9m42 15V9m40 17V13" stroke="#795c52" stroke-width="7"/>
+<path d="M66 12q76-9 159-1" stroke="#e8bd86" stroke-width="5" fill="none"/>
+<path d="M72 73l-10 13m97-15 8 17m35-19-5 16" fill="none" stroke="#604f52" stroke-width="6"/>
+<circle cx="90" cy="46" r="3" fill="#f8d69d"/><circle cx="206" cy="46" r="3" fill="#f8d69d"/>
+</g><g data-post-enies-landing="left-2" transform="translate(0 172)">
+<path d="M61 48l31-17 108-9 36 8 22 15-13 25-168 8-22-12Z" fill="url(#peDeck)" stroke="#705a55" stroke-width="7"/>
+<path d="M66 45l35-16 100-7 35 7" fill="none" stroke="#f8dbaf" stroke-width="8"/>
+<path d="M67 63l29-12m16 14 27-11m20 10 30-12m18 9 19-8" fill="none" stroke="#94705b" stroke-width="4"/>
+<path d="M73 30v-17m40 13V9m42 15V9m40 17V13" stroke="#795c52" stroke-width="7"/>
+<path d="M69 12q76-9 159-1" stroke="#e8bd86" stroke-width="5" fill="none"/>
+<path d="M75 73l-10 13m97-15 8 17m35-19-5 16" fill="none" stroke="#604f52" stroke-width="6"/>
+<circle cx="93" cy="46" r="3" fill="#f8d69d"/><circle cx="209" cy="46" r="3" fill="#f8d69d"/>
+</g><g data-post-enies-landing="left-1" transform="translate(0 258)">
+<path d="M64 48l31-17 108-9 36 8 22 15-13 25-168 8-22-12Z" fill="url(#peDeck)" stroke="#705a55" stroke-width="7"/>
+<path d="M69 45l35-16 100-7 35 7" fill="none" stroke="#f8dbaf" stroke-width="8"/>
+<path d="M70 63l29-12m16 14 27-11m20 10 30-12m18 9 19-8" fill="none" stroke="#94705b" stroke-width="4"/>
+<path d="M76 30v-17m40 13V9m42 15V9m40 17V13" stroke="#795c52" stroke-width="7"/>
+<path d="M72 12q76-9 159-1" stroke="#e8bd86" stroke-width="5" fill="none"/>
+<path d="M78 73l-10 13m97-15 8 17m35-19-5 16" fill="none" stroke="#604f52" stroke-width="6"/>
+<circle cx="96" cy="46" r="3" fill="#f8d69d"/><circle cx="212" cy="46" r="3" fill="#f8d69d"/>
+</g></svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="60 0 240 344" preserveAspectRatio="none" role="img" aria-label="Skypiea quatre appuis nuageux left"><defs><clipPath id="cell"><rect width="360" height="86"/></clipPath><linearGradient id="cloud" x2=".2" y2="1"><stop stop-color="#fffcdf"/><stop offset=".45" stop-color="#d4e5ce"/><stop offset="1" stop-color="#7aafa3"/></linearGradient></defs><!-- PT_SKYPIEA_LANDINGS_V65 --><g data-skypiea-landing="left-4" transform="translate(0 0)"><g clip-path="url(#cell)">
+<path d="M54 52q28-20 58-10 39-23 88-6 51-15 93 10l-13 23q-53-4-105 3-36 5-101-4Z" fill="url(#cloud)" stroke="#567e7b" stroke-width="5"/>
+<path d="M71 54q40-18 75-8 49-17 90 0" stroke="#fff9dd" stroke-width="6" fill="none"/>
+<path d="M82 70q35 13 58-2m49 0q18 12 47 1" stroke="#9cb5a0" stroke-width="6" fill="none" opacity=".8"/>
+<path d="M108 75l-10 11m90-12 8 13" stroke="#4a8c83" stroke-width="5" fill="none"/>
+<path d="M89 42q17-17 29-6m54-1q18-12 31-3" stroke="#7da38b" stroke-width="6" fill="none"/>
+</g></g>
+<g data-skypiea-landing="left-3" transform="translate(0 86)"><g clip-path="url(#cell)">
+<path d="M64 56q22-23 55-10 40-26 90-5 45-14 95 10l-18 23q-59-8-95 0-53 7-112-4Z" fill="url(#cloud)" stroke="#567e7b" stroke-width="5"/>
+<path d="M81 54q40-18 75-8 49-17 90 0" stroke="#fff9dd" stroke-width="6" fill="none"/>
+<path d="M92 70q35 13 58-2m49 0q18 12 47 1" stroke="#9cb5a0" stroke-width="6" fill="none" opacity=".8"/>
+<path d="M118 75l-10 11m90-12 8 13" stroke="#4a8c83" stroke-width="5" fill="none"/>
+<path d="M99 42q17-17 29-6m54-1q18-12 31-3" stroke="#7da38b" stroke-width="6" fill="none"/>
+</g></g>
+<g data-skypiea-landing="left-2" transform="translate(0 172)"><g clip-path="url(#cell)">
+<path d="M48 55q20-13 55-7 38-31 84-11 57-16 102 15l-19 18q-57-6-91 3-48 2-110-5Z" fill="url(#cloud)" stroke="#567e7b" stroke-width="5"/>
+<path d="M65 54q40-18 75-8 49-17 90 0" stroke="#fff9dd" stroke-width="6" fill="none"/>
+<path d="M76 70q35 13 58-2m49 0q18 12 47 1" stroke="#9cb5a0" stroke-width="6" fill="none" opacity=".8"/>
+<path d="M102 75l-10 11m90-12 8 13" stroke="#4a8c83" stroke-width="5" fill="none"/>
+<path d="M83 42q17-17 29-6m54-1q18-12 31-3" stroke="#7da38b" stroke-width="6" fill="none"/>
+</g></g>
+<g data-skypiea-landing="left-1" transform="translate(0 258)"><g clip-path="url(#cell)">
+<path d="M59 57q31-19 62-8 36-27 83-11 41-9 85 16l-18 17q-41-6-96 4-46 0-97-4Z" fill="url(#cloud)" stroke="#567e7b" stroke-width="5"/>
+<path d="M76 54q40-18 75-8 49-17 90 0" stroke="#fff9dd" stroke-width="6" fill="none"/>
+<path d="M87 70q35 13 58-2m49 0q18 12 47 1" stroke="#9cb5a0" stroke-width="6" fill="none" opacity=".8"/>
+<path d="M113 75l-10 11m90-12 8 13" stroke="#4a8c83" stroke-width="5" fill="none"/>
+<path d="M94 42q17-17 29-6m54-1q18-12 31-3" stroke="#7da38b" stroke-width="6" fill="none"/>
+</g></g></svg>

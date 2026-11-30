@@ -1,0 +1,1232 @@
+/* Pirate Titans — lot graphique atelier v0.9.88, sur branche non publiee.
+   Les deux objets sont des SVG autonomes originaux : pont en bois et equipement.
+   Ne pas presenter comme refonte globale finale : le reste du HUD attend sa bible.
+   Tiroir TT2 mesure a 52.8%, aucun decalage du combat ou des personnages ici. */
+
+/* Les huit emplacements restent aux MEMES niveaux et ont leur propre
+   traverse de pont illustree, avec renforts, veins et ferrures. */
+.app .v08-formation .side-deck{
+  height:5.5%!important;
+  min-height:13px!important;
+  border:0!important;
+  border-top:0!important;
+  border-bottom:0!important;
+  background:transparent url('./hero-deck-v0988.svg') center center / 100% 100% no-repeat!important;
+  box-shadow:none!important;
+  filter:none!important; /* ombre deja illustree dans le sprite, pas de filtre GPU */
+}
+.app .v08-formation .side-deck::after{
+  content:none!important;
+  display:none!important;
+}
+.app .v08-formation .side-deck i{display:none!important}
+
+/* La zone d'attaque transparente est z-index:13. Le conteneur de formation
+   etait z-index:3 : son bouton de butin pouvait etre masque tactilement.
+   Monter la formation sous les commandes quick-menu (z16) et tiroir (z23).
+   La formation ne capte PAS les taps, seul le bouton #lootPile le fait. */
+.app .v08-formation.characters{z-index:14!important;pointer-events:none!important}
+
+/* Tap Titans 2: equipements a ramasser a DROITE du capitaine.
+   Origine = #formation, jamais la hauteur entiere de .frame.
+   Rendu = equipements laches, PAS une boite marron ni un coffre generique. */
+.app .v08-formation #lootPile{
+  left:auto!important;
+  right:11%!important; /* cote droit, sans chevauchement du familier */
+  bottom:-4%!important;
+  transform:none!important;
+  transform-origin:bottom right!important;
+  z-index:24!important;
+  width:55px!important;
+  height:47px!important;
+  min-width:55px!important;
+  min-height:47px!important;
+  border:0!important;
+  padding:0!important;
+  background:transparent!important;
+  box-shadow:none!important;
+  border-radius:0!important;
+  gap:0!important;
+  touch-action:manipulation!important;
+  pointer-events:auto!important;
+  isolation:isolate;
+}
+.app .v08-formation #lootPile .pirate-chest{
+  position:absolute!important;
+  inset:0!important;
+  display:block!important;
+  width:100%!important;
+  height:100%!important;
+  border:0!important;
+  border-radius:0!important;
+  background:transparent url('./equipment-drop-v0988.svg') center center / contain no-repeat!important;
+  box-shadow:none!important;
+  pointer-events:none!important;
+}
+.app .v08-formation #lootPile .pirate-chest::before,
+.app .v08-formation #lootPile .pirate-chest::after{
+  content:none!important;
+  display:none!important;
+}
+.app .v08-formation #lootPile #lootPileCount{
+  position:absolute!important;
+  right:-3px!important;
+  bottom:-1px!important;
+  z-index:2!important;
+  min-width:23px!important;
+  min-height:21px!important;
+  display:grid!important;
+  place-items:center!important;
+  padding:2px 5px!important;
+  color:#fff6d7!important;
+  font:900 11px/1.25 system-ui,-apple-system,'Segoe UI',Arial,sans-serif!important;
+  text-shadow:0 1px 1px #130d1a!important;
+  border:2px solid #f9d791!important;
+  border-radius:99px!important;
+  background:linear-gradient(155deg,#415a78,#171f39)!important;
+  box-shadow:0 2px 0 #1f1826,0 2px 5px #101e29a3!important;
+  pointer-events:none!important;
+}
+.app .v08-formation #lootPile:focus-visible{
+  outline:2px solid #fff3c2;
+  outline-offset:2px;
+  border-radius:6px!important;
+}
+@keyframes pt-equipment-land{
+  0%{transform:translateY(-13px) scale(.88);opacity:0}
+  65%{transform:translateY(2px) scale(1.045);opacity:1}
+  100%{transform:translateY(0) scale(1);opacity:1}
+}
+.app .v08-formation #lootPile:not([hidden]) .pirate-chest{
+  animation:pt-equipment-land .39s ease-out both!important;
+}
+.app.reduce-motion .v08-formation #lootPile .pirate-chest{animation:none!important}
+@media(prefers-reduced-motion:reduce){
+  .app .v08-formation #lootPile .pirate-chest{animation:none!important}
+}
+/* Compact physique (pas de faux boutons lateraux). */
+@media(max-width:360px){
+ .app .v08-formation #lootPile{right:10%!important;width:49px!important;height:42px!important;min-width:49px!important;min-height:42px!important}
+}
+
+
+/* L'ancien paysage était une scène occupant toute la frame, puis coupée
+   artificiellement de 37% : les nouveaux bâtiments avaient leur base
+   tranchée. Afficher les 100% de l'illustration dans la région aérienne
+   existante (0–63%) ; ne pas toucher à la couture du tiroir ni au sol. */
+.app .frame .art-landscape{
+ inset:0 0 auto 0!important;
+ top:0!important;bottom:auto!important;
+ height:63%!important;
+ clip-path:none!important;
+ overflow:hidden!important;
+ filter:none!important;
+}
+
+/* Sept environnements illustres (SVG) : la source est une image statique,
+   non un SVG reconstruit a chaque ennemi tue. Les paysages s'adaptent au cadre.
+   La coupe sous le sol reste reglee par la comparaison TT2. */
+.app .frame .art-landscape .pt-scenic-art{
+ display:block!important;
+ width:100%!important;height:100%!important;
+ object-fit:cover!important;object-position:center bottom!important;
+ pointer-events:none!important;user-select:none!important;
+ filter:none!important; /* eviter un compositing plein ecran permanent */
+}
+
+/* Une famille coherent de 19 commandes illustrees dans la vraie interface.
+   Les textes existants sont toujours dans le DOM pour l'accessibilite ;
+   les comportements, aria-label et data-kind ne sont pas modifies.
+   Atelier, pas de nouvelles fonctions ni de fausses icones multijoueur. */
+.app .tt2-nav button[data-tab] > span,
+.app .tt2-captain-actions button[data-kind] .tt2-action-icon,
+.app .tt2-heroes-tools button[data-kind] > span,
+.app .tt2-eq-category[data-id] .gear-icon{
+ display:block!important;
+ width:clamp(25px,6.6vw,34px)!important;
+ height:clamp(25px,6.6vw,34px)!important;
+ min-width:0!important;
+ flex:0 0 auto!important;
+ margin:0 auto!important;
+ background-image:url('./pirate-ui-atlas-v0988.svg')!important;
+ background-repeat:no-repeat!important;
+ background-size:500% 400%!important;
+ border:0!important;
+ font-size:0!important;line-height:0!important;
+ color:transparent!important;-webkit-text-fill-color:transparent!important;
+ text-shadow:none!important;
+ filter:none!important; /* relief deja dessine dans l'atlas */
+}
+.app .tt2-captain-actions button[data-kind] .tt2-action-icon,
+.app .tt2-heroes-tools button[data-kind] > span,
+.app .tt2-eq-category[data-id] .gear-icon{
+ width:clamp(25px,6.1vw,31px)!important;
+ height:clamp(25px,6.1vw,31px)!important;
+}
+.app .tt2-eq-category[data-id] .gear-icon{
+ margin-top:0!important;margin-bottom:0!important;
+}
+.app .tt2-nav button[data-tab='master'] > span{background-position:0% 0%!important}
+.app .tt2-nav button[data-tab='heroes'] > span{background-position:25% 0%!important}
+.app .tt2-nav button[data-tab='equipment'] > span{background-position:50% 0%!important}
+.app .tt2-nav button[data-tab='pets'] > span{background-position:75% 0%!important}
+.app .tt2-nav button[data-tab='artifacts'] > span{background-position:100% 0%!important}
+.app .tt2-nav button[data-tab='market'] > span{background-position:0% 33.333%!important}
+.app .tt2-captain-actions button[data-kind='journey'] .tt2-action-icon{background-position:25% 33.333%!important}
+.app .tt2-captain-actions button[data-kind='tree'] .tt2-action-icon{background-position:50% 33.333%!important}
+.app .tt2-captain-actions button[data-kind='achievements'] .tt2-action-icon{background-position:75% 33.333%!important}
+.app .tt2-captain-actions button[data-kind='inbox'] .tt2-action-icon{background-position:100% 33.333%!important}
+.app .tt2-heroes-tools button[data-kind='heroMasteries'] > span{background-position:0% 66.667%!important}
+.app .tt2-heroes-tools button[data-kind='heroStats'] > span{background-position:25% 66.667%!important}
+.app .tt2-heroes-tools button[data-kind='heroTechniques'] > span{background-position:50% 66.667%!important}
+.app .tt2-heroes-tools button[data-kind='heroPaliers'] > span{background-position:75% 66.667%!important}
+.app .tt2-eq-category[data-id='weapon'] .gear-icon{background-position:100% 66.667%!important}
+.app .tt2-eq-category[data-id='emblem'] .gear-icon{background-position:0% 100%!important}
+.app .tt2-eq-category[data-id='charm'] .gear-icon{background-position:25% 100%!important}
+.app .tt2-eq-category[data-id='aura'] .gear-icon{background-position:50% 100%!important}
+.app .tt2-eq-category[data-id='slash'] .gear-icon{background-position:75% 100%!important}
+@media(max-width:350px){
+ .app .tt2-nav button[data-tab] > span{
+  width:26px!important;height:26px!important;
+ }
+ .app .tt2-captain-actions button[data-kind] .tt2-action-icon,
+ .app .tt2-heroes-tools button[data-kind] > span,
+ .app .tt2-eq-category[data-id] .gear-icon{
+  width:25px!important;height:25px!important;
+ }
+}
+
+/* Butin à droite : le dessin et surtout sa pastille de nombre étaient
+   partiellement masqués par la jonction du tiroir dans les captures Edge
+   390 et 480 px. Relever la pile par taille, pas le familier / capitaine. */
+@media(min-width:370px){
+ .app .v08-formation #lootPile{
+  bottom:calc(-4% + 9px)!important;
+ }
+}
+@media(min-width:430px){
+ .app .v08-formation #lootPile{
+  bottom:calc(-4% + 20px)!important;
+ }
+}
+
+/* Défaut réel sur capture mobile Edge 480x900 : badge Luffy masqué par
+   la couture du tiroir. On relève uniquement son badge, pas le héros. */
+@media(min-width:430px){
+ .app .v08-formation #formTag{
+  bottom:calc(-4% + 12px)!important;
+ }
+}
+
+/* Douze paliers illustres : icônes carrées centrées dans les badges
+   RECTANGULAIRES existants. Ne pas écraser le dessin 64x64 pour remplir
+   les 19px de haut et 25-30px de large des boutons. */
+.app .tt2-hero-skill[data-step]{
+ font-size:0!important;line-height:0!important;
+ color:transparent!important;-webkit-text-fill-color:transparent!important;
+ text-shadow:none!important;
+}
+.app .tt2-hero-skill[data-step]::before{
+ content:"";
+ position:relative!important;
+ display:block!important;
+ flex:0 0 auto!important;
+ width:min(18px,100%)!important;
+ height:18px!important;
+ max-height:100%!important;
+ margin:0 auto!important;
+ background-image:url('./pirate-skill-atlas-v0988.svg')!important;
+ background-repeat:no-repeat!important;
+ background-size:400% 300%!important;
+ pointer-events:none!important;
+}
+.app .tt2-hero-skill[data-step='20']::before{background-position:0.000% 0.000%!important}
+.app .tt2-hero-skill[data-step='60']::before{background-position:33.333% 0.000%!important}
+.app .tt2-hero-skill[data-step='100']::before{background-position:66.667% 0.000%!important}
+.app .tt2-hero-skill[data-step='200']::before{background-position:100.000% 0.000%!important}
+.app .tt2-hero-skill[data-step='500']::before{background-position:0.000% 50.000%!important}
+.app .tt2-hero-skill[data-step='999']::before{background-position:33.333% 50.000%!important}
+.app .tt2-hero-skill[data-step='1000']::before{background-position:66.667% 50.000%!important}
+.app .tt2-hero-skill[data-step='1999']::before{background-position:100.000% 50.000%!important}
+.app .tt2-hero-skill[data-step='2000']::before{background-position:0.000% 100.000%!important}
+.app .tt2-hero-skill[data-step='3000']::before{background-position:33.333% 100.000%!important}
+.app .tt2-hero-skill[data-step='4000']::before{background-position:66.667% 100.000%!important}
+.app .tt2-hero-skill[data-step='6000']::before{background-position:100.000% 100.000%!important}
+
+
+/* Même famille visuelle pour les vrais boutons actifs déjà présents à droite
+   (récompense quotidienne, missions et boutique) — AUCUN bouton ajouté.
+   Conserver leurs dimensions, gestes et aria-labels originels. */
+.app .quick-menu #dailyBtn,
+.app .quick-menu #questsBtn,
+.app .quick-menu #shopBtn{
+  font-size:0!important;
+  color:transparent!important;
+  -webkit-text-fill-color:transparent!important;
+}
+.app .quick-menu #dailyBtn::before,
+.app .quick-menu #questsBtn::before,
+.app .quick-menu #shopBtn::before{
+  content:""!important;
+  display:block!important;
+  width:31px!important;height:31px!important;
+  background:url('./pirate-ui-atlas-v0988.svg') no-repeat!important;
+  background-size:500% 400%!important;
+  pointer-events:none!important;
+}
+.app .quick-menu #dailyBtn::before{background-position:100% 33.333%!important} /* enveloppe */
+.app .quick-menu #questsBtn::before{background-position:75% 33.333%!important} /* médaille */
+.app .quick-menu #shopBtn::before{background-position:0% 33.333%!important} /* bourse */
+
+/* Affichages de statistiques déjà en place, sans modifier leurs données. */
+.app .closed-summary .stat-mini .stat-icon{
+  display:inline-block!important;
+  flex:0 0 16px!important;
+  width:16px!important;height:16px!important;
+  margin:0!important;padding:0!important;
+  background-image:url('./pirate-ui-atlas-v0988.svg')!important;
+  background-repeat:no-repeat!important;
+  background-size:500% 400%!important;
+  font-size:0!important;line-height:0!important;
+  color:transparent!important;-webkit-text-fill-color:transparent!important;
+  text-shadow:none!important;
+}
+.app .closed-summary .stat-mini:nth-child(1) .stat-icon{background-position:25% 0%!important} /* équipage DPS */
+.app .closed-summary .stat-mini:nth-child(2) .stat-icon{background-position:100% 0%!important} /* reliques */
+.app .closed-summary .stat-mini:nth-child(3) .stat-icon{background-position:50% 0%!important} /* équipement au sol */
+
+/* Forge toujours non disponible — illustration seulement, aucune fausse commande. */
+.app .tt2-eq-forge{font-size:0!important}
+.app .tt2-eq-forge::before{
+  content:"";display:block;
+  width:29px;height:29px;flex:0 0 29px;
+  margin:0 auto;
+  background:url('./pirate-ui-atlas-v0988.svg') no-repeat 100% 100% / 500% 400%;
+  pointer-events:none;
+}
+
+
+/* PT_ART_RELEASE_HOLD_V0988 — atelier non homologué, publication OTA/PWA interdite.
+   V108 : le sprite ennemi EXISTANT est restauré. Le verrou de diffusion
+   reste indépendant de la visibilité. Exception de test 0.9.88 explicitement
+   autorisée par Jo le 30/11/2026, contrôlée par le garde de diffusion ;
+   homologation artistique après essai téléphone, jamais présumée acquise. */
+
+
+/* PT_ART_FINISH_V2 : piece embarquee et non glyphe systeme pour le HUD */
+.app #resourceToggle .berry-coin{display:inline-block;flex:0 0 18px;width:18px;height:18px;background:transparent url('./berry-coin-v0988.svg') center / contain no-repeat;vertical-align:middle;pointer-events:none}
+.app .combat-loot:not(.won) .combat-loot-title::before,
+.app .combat-loot-amount::before{content:"";display:inline-block;width:12px;height:12px;margin-right:3px;vertical-align:-2px;background:transparent url('./berry-coin-v0988.svg') center / contain no-repeat;pointer-events:none}
+
+/* PT_EASTBLUE_FORMATION_ARCHITECTURE_V0988 — atelier, aucun déplacement de slot.
+   Vraies structures illustrées derriere les huit plateformes existantes:
+   coque / mature à gauche, enceinte de port en pierre à droite.
+   Coordonnees locales du conteneur #formation, donc hero/ennemi/slots inchanges.
+   East Blue est le support de base car renderArt() peut attribuer la classe 'undefined' a sa zone; les 6 autres classes ont leurs variantes. 
+   IMPORTANT: ne pas confondre controle structurel avec validation artistique. */
+.app .frame .v08-formation.characters::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:1;
+  display:block;
+  pointer-events:none;
+  background:transparent url('./formation-harbor-eastblue-v0988.svg') center center / 100% 100% no-repeat;
+  opacity:1;
+  filter:none;
+  transform:none;
+}
+
+/* PT_ALL_SCENE_FORMATION_SUPPORTS_V0988 — structures independantes par zone.
+   Les 7 ensembles sont des peintures SVG locales : ne changent ni S.stage,
+   ni les positions des heros, ni leur DOM, ni leurs boites tactiles.
+   Les supports sont sous les plateformes et les personnages (z=1), avec le
+   centre transparent pour accueillir un futur vrai sprite ennemi.
+   TODO controle ARTISTIQUE image par image avant validation et diffusion. */
+.app .frame.desert .v08-formation.characters::before,
+.app .frame.city .v08-formation.characters::before,
+.app .frame.war .v08-formation.characters::before,
+.app .frame.rose .v08-formation.characters::before,
+.app .frame.cake .v08-formation.characters::before,
+.app .frame.wano .v08-formation.characters::before{
+ content:"";
+ position:absolute;
+ inset:0;
+ z-index:1;
+ display:block;
+ pointer-events:none;
+ background-repeat:no-repeat;
+ background-position:center center;
+ background-size:100% 100%;
+ opacity:1;
+ filter:none;
+ transform:none;
+}
+.app .frame.desert .v08-formation.characters::before{
+ background-image:url('./formation-desert-v0988.svg');
+}
+.app .frame.city .v08-formation.characters::before{
+ background-image:url('./formation-city-v0988.svg');
+}
+.app .frame.war .v08-formation.characters::before{
+ background-image:url('./formation-war-v0988.svg');
+}
+.app .frame.rose .v08-formation.characters::before{
+ background-image:url('./formation-rose-v0988.svg');
+}
+.app .frame.cake .v08-formation.characters::before{
+ background-image:url('./formation-cake-v0988.svg');
+}
+.app .frame.wano .v08-formation.characters::before{
+ background-image:url('./formation-wano-v0988.svg');
+}
+.app .frame.desert .v08-formation .side-deck{
+ background-image:url('./hero-deck-desert-v0988.svg')!important;
+}
+.app .frame.city .v08-formation .side-deck{
+ background-image:url('./hero-deck-city-v0988.svg')!important;
+}
+.app .frame.war .v08-formation .side-deck{
+ background-image:url('./hero-deck-war-v0988.svg')!important;
+}
+.app .frame.rose .v08-formation .side-deck{
+ background-image:url('./hero-deck-rose-v0988.svg')!important;
+}
+.app .frame.cake .v08-formation .side-deck{
+ background-image:url('./hero-deck-cake-v0988.svg')!important;
+}
+.app .frame.wano .v08-formation .side-deck{
+ background-image:url('./hero-deck-wano-v0988.svg')!important;
+}
+
+/* PT_ROMANCE_DAWN_VILLAGE_ARCHITECTURE_20261121
+   Village de pecheurs + maison de maitre de port, distincts de la coque
+   East Blue commune aux arcs sans art encore propre. Le catalogue de
+   progression identifie le vrai arc par data-arc-id, sans nouveau layout.
+   Aucun changement des hauteurs, des hitboxes ni des formes/personnages.
+   Illustration maison/charpente z=1, dessus des 8 platforms z=4.
+   ART NON VALIDE: comparer les captures reelles sur 320/390/480. */
+.app .frame[data-arc-id="romance-dawn"] .v08-formation.characters::before{
+ background-image:url('./formation-romance-dawn-v0988.svg');
+ background-position:center center;
+ background-size:100% 100%;
+ background-repeat:no-repeat;
+ pointer-events:none;
+ z-index:1;
+ filter:none;
+}
+.app .frame[data-arc-id="romance-dawn"] .v08-formation .side-deck{
+ background-image:url('./hero-deck-romance-dawn-v0988.svg')!important;
+}
+
+/* PT_ROMANCE_DAWN_DECK_VARIANTS_V0988 — variantes racontees par le port.
+   Les huit elements conservent exactement leurs classes, positions, tailles,
+   ordre et plans tactiles. Seuls les fonds dessines sont alternes :
+   quai ancien, filet de peche, plancher repare. Aucun decalage des heros. */
+.app .frame[data-arc-id="romance-dawn"] .v08-formation .side-deck.left.tier-3,
+.app .frame[data-arc-id="romance-dawn"] .v08-formation .side-deck.left.tier-1,
+.app .frame[data-arc-id="romance-dawn"] .v08-formation .side-deck.right.tier-2{
+ background-image:url('./hero-deck-romance-dawn-fishing-v0988.svg')!important;
+}
+.app .frame[data-arc-id="romance-dawn"] .v08-formation .side-deck.left.tier-2,
+.app .frame[data-arc-id="romance-dawn"] .v08-formation .side-deck.right.tier-4,
+.app .frame[data-arc-id="romance-dawn"] .v08-formation .side-deck.right.tier-1{
+ background-image:url('./hero-deck-romance-dawn-repair-v0988.svg')!important;
+}
+
+/* PT_ROMANCE_DAWN_STONE_TERRACES_V14 : à droite, quatre corniches de
+   maçonnerie vraiment différentes et non les mêmes planches qu'à gauche.
+   Atlas 4x1 vertical ; aucun changement de dimensions/positions des slots. */
+.app .frame[data-arc-id="romance-dawn"] .v08-formation .side-deck.right.tier-4,
+.app .frame[data-arc-id="romance-dawn"] .v08-formation .side-deck.right.tier-3,
+.app .frame[data-arc-id="romance-dawn"] .v08-formation .side-deck.right.tier-2,
+.app .frame[data-arc-id="romance-dawn"] .v08-formation .side-deck.right.tier-1{
+ background-image:url('./hero-deck-romance-dawn-stone-v0988.svg')!important;
+ background-size:100% 400%!important;
+ background-repeat:no-repeat!important;
+}
+.app .frame[data-arc-id="romance-dawn"] .v08-formation .side-deck.right.tier-4{background-position:center 0%!important}
+.app .frame[data-arc-id="romance-dawn"] .v08-formation .side-deck.right.tier-3{background-position:center 33.333%!important}
+.app .frame[data-arc-id="romance-dawn"] .v08-formation .side-deck.right.tier-2{background-position:center 66.667%!important}
+.app .frame[data-arc-id="romance-dawn"] .v08-formation .side-deck.right.tier-1{background-position:center 100%!important}
+
+/* PT_BERRY_CURRENCY_GLYPH_FIX_V0988 — l'emoji pièce peut être un carré
+   sur la vraie police Android/Edge. Utiliser notre monnaie SVG d'origine
+   dans les récompenses flottantes et le montant du tiroir. */
+.app .float-num.coin::after{
+ content:"";
+ display:inline-block;
+ width:clamp(12px,3.2vw,18px);
+ height:clamp(12px,3.2vw,18px);
+ margin-left:4px;
+ vertical-align:-2px;
+ background:url('./berry-coin-v0988.svg') center / contain no-repeat;
+ pointer-events:none;
+}
+.app #sheetSub.currency-berry::before{
+ content:"";
+ display:inline-block;
+ width:14px;
+ height:14px;
+ margin-right:5px;
+ vertical-align:-2px;
+ background:url('./berry-coin-v0988.svg') center / contain no-repeat;
+ pointer-events:none;
+}
+
+/* PT_BERRY_BUY_BUTTONS_V0988 : mêmes pieces que dans le HUD, pas
+   d'emoji non rendu dans les vrais boutons Capitaine/Héros du tiroir. */
+.app .tt2-captain-buy .berry-coin.price-berry,
+.app .tt2-hero-buy .berry-coin.price-berry{
+ display:inline-block;
+ flex:0 0 auto;
+ width:13px;
+ height:13px;
+ margin:0 3px 0 0;
+ vertical-align:-1px;
+ background:transparent url('./berry-coin-v0988.svg') center / contain no-repeat;
+ pointer-events:none;
+}
+
+/* PT_RIGHT_RAIL_EMPTY_V0988 — décision validée du créateur : aucun bouton circulaire
+   flottant sur les côtés du combat avant d'avoir de VRAIS événements.
+   Conserver les trois handlers et les fonctions existantes dans le DOM :
+   cadeau quotidien / succès -> tiroir Capitaine, boutique -> onglet Boutique.
+   Ne pas masquer #lootPile au sol, ni la barre PV ni la zone tactile. */
+.app .quick-menu{display:none!important}
+
+/* PT_ROMANCE_DAWN_BRIDGE_SILHOUETTES_V16 — étude de longueur apparente.
+   Rompre l'alignement régulier des huit étagères SANS modifier les vrais
+   eight slots, leurs dimensions, la hauteur des appuis ou la hitbox des héros.
+   Rive gauche : pontons marins raccourcis côté duel et collés aux façades
+   du village (ancrage gauche). Rive droite : corniches de pierre raccourcies
+   côté duel et adossées à la douane (ancrage droit). Les héros restent au
+   centre plein de chaque traverse. V16 = candidat NON VALIDÉ artistiquement. */
+.app .frame[data-arc-id="romance-dawn"] .v08-formation .side-deck.left.tier-4{
+ background-size:96% 100%!important;
+ background-position:left center!important;
+ background-repeat:no-repeat!important;
+}
+.app .frame[data-arc-id="romance-dawn"] .v08-formation .side-deck.left.tier-3{
+ background-size:86% 100%!important;
+ background-position:left center!important;
+ background-repeat:no-repeat!important;
+}
+.app .frame[data-arc-id="romance-dawn"] .v08-formation .side-deck.left.tier-2{
+ background-size:92% 100%!important;
+ background-position:left center!important;
+ background-repeat:no-repeat!important;
+}
+.app .frame[data-arc-id="romance-dawn"] .v08-formation .side-deck.left.tier-1{
+ background-size:99% 100%!important;
+ background-position:left center!important;
+ background-repeat:no-repeat!important;
+}
+.app .frame[data-arc-id="romance-dawn"] .v08-formation .side-deck.right.tier-4{
+ background-size:91% 400%!important;
+ background-position:right 0%!important;
+ background-repeat:no-repeat!important;
+}
+.app .frame[data-arc-id="romance-dawn"] .v08-formation .side-deck.right.tier-3{
+ background-size:97% 400%!important;
+ background-position:right 33.333%!important;
+ background-repeat:no-repeat!important;
+}
+.app .frame[data-arc-id="romance-dawn"] .v08-formation .side-deck.right.tier-2{
+ background-size:85% 400%!important;
+ background-position:right 66.667%!important;
+ background-repeat:no-repeat!important;
+}
+.app .frame[data-arc-id="romance-dawn"] .v08-formation .side-deck.right.tier-1{
+ background-size:94% 400%!important;
+ background-position:right 100%!important;
+ background-repeat:no-repeat!important;
+}
+
+/* PT_ROMANCE_DAWN_INTEGRATED_LANDINGS_V17 — REFONTE STRUCTURELLE.
+   Fin des longues tablettes indépendantes : deux atlas originaux de quatre
+   appuis courts, ajourés et transparents, raccordés aux masses du village.
+   La boîte DOM et les pieds des huit héros ne bougent PAS ; les 8 hitboxes,
+   le z-index, les 49 arcs, Vivi, Luffy et les règles de combat sont intacts.
+   IMPORTANT : fonds verticaux 4 cases de 86px, non 4 images étirées. */
+.app .frame[data-arc-id="romance-dawn"] .v08-formation .side-deck.left{
+ background-image:url('./hero-landing-romance-dawn-wood-v17.svg')!important;
+ background-size:100% 400%!important;
+ background-repeat:no-repeat!important;
+}
+.app .frame[data-arc-id="romance-dawn"] .v08-formation .side-deck.right{
+ background-image:url('./hero-landing-romance-dawn-stone-v17.svg')!important;
+ background-size:100% 400%!important;
+ background-repeat:no-repeat!important;
+}
+.app .frame[data-arc-id="romance-dawn"] .v08-formation .side-deck.left.tier-4{background-image:url('./hero-landing-romance-dawn-wood-v17.svg')!important;background-size:100% 400%!important;background-position:0% 0%!important}
+.app .frame[data-arc-id="romance-dawn"] .v08-formation .side-deck.left.tier-3{background-image:url('./hero-landing-romance-dawn-wood-v17.svg')!important;background-size:100% 400%!important;background-position:0% 33.333%!important}
+.app .frame[data-arc-id="romance-dawn"] .v08-formation .side-deck.left.tier-2{background-image:url('./hero-landing-romance-dawn-wood-v17.svg')!important;background-size:100% 400%!important;background-position:0% 66.667%!important}
+.app .frame[data-arc-id="romance-dawn"] .v08-formation .side-deck.left.tier-1{background-image:url('./hero-landing-romance-dawn-wood-v17.svg')!important;background-size:100% 400%!important;background-position:0% 100%!important}
+.app .frame[data-arc-id="romance-dawn"] .v08-formation .side-deck.right.tier-4{background-image:url('./hero-landing-romance-dawn-stone-v17.svg')!important;background-size:100% 400%!important;background-position:100% 0%!important}
+.app .frame[data-arc-id="romance-dawn"] .v08-formation .side-deck.right.tier-3{background-image:url('./hero-landing-romance-dawn-stone-v17.svg')!important;background-size:100% 400%!important;background-position:100% 33.333%!important}
+.app .frame[data-arc-id="romance-dawn"] .v08-formation .side-deck.right.tier-2{background-image:url('./hero-landing-romance-dawn-stone-v17.svg')!important;background-size:100% 400%!important;background-position:100% 66.667%!important}
+.app .frame[data-arc-id="romance-dawn"] .v08-formation .side-deck.right.tier-1{background-image:url('./hero-landing-romance-dawn-stone-v17.svg')!important;background-size:100% 400%!important;background-position:100% 100%!important}
+
+
+/* PT_ROMANCE_DAWN_PLATFORMS_ONLY_V21 — retour volontaire a la lecture TT2.
+   Les 8 petites plateformes V17 sont deja rendues individuellement sur
+   .side-deck. Les silhouettes de chalets/portiques/consoles en surimpression
+   de formation-romance-dawn-v0988.svg reconstituent visuellement des
+   etageres : ne plus dessiner cette seconde couche dans Romance Dawn.
+   Le paysage propre de l'arc reste dans .frame; conserver les positions et
+   pieds des huit heros, les hitboxes, Luffy/Vivi, combat et tiroir.
+   Changement exclusivement visuel, reversible, sur la PR DRAFT V0.9.88.
+   A verifier dans la vraie application avant toute homologation artistique. */
+.app .frame[data-arc-id="romance-dawn"] .v08-formation.characters::before{
+  background-image:none!important;
+}
+
+
+/* PT_ROMANCE_DAWN_COASTAL_FOUNDATIONS_V24 — deux seules masses verticales,
+   bois de debarcadere gauche + roche littorale droite, sans un seul plancher
+   horizontal. Ces contreforts sous les 8 plateformes ne reactivent PAS le
+   ::before V21 (ancienne facade-etagere). Combat, hitboxes et pieds intacts.
+   NON HOMOLOGUE artistiquement ; controler captures CDP reelles 320/390/480. */
+.app .frame[data-arc-id="romance-dawn"] .v08-formation.characters::after{
+ content:"";
+ position:absolute;
+ inset:0;
+ display:block;
+ z-index:1;
+ background:transparent url('./romance-dawn-coastal-foundations-v24.svg') center center / 100% 100% no-repeat;
+ opacity:.94;
+ pointer-events:none!important;
+ filter:none;
+}
+
+
+/* PT_ORANGE_TOWN_LOCAL_SUPPORTS_V33 — remplacer les deux structures de
+   repli East Blue par des volumes Orange Town propres au nouvel arc.
+   Tour fissurée à droite, ancienne halle accidentée à gauche ; pas de
+   fausse façade en étagères, pas de changement au centre du combat.
+   Les huit cases héros, leurs appuis, pieds, hitboxes et le tiroir restent
+   ceux du moteur original. Candidate artistique NON homologuée. */
+.app .frame[data-arc-id="orange-town"] .v08-formation.characters::before{
+  background-image:url('./formation-orange-town-v33.svg')!important;
+  background-position:center center!important;
+  background-size:100% 100%!important;
+  background-repeat:no-repeat!important;
+  pointer-events:none!important;
+  filter:none!important;
+}
+.app .frame[data-arc-id="orange-town"] .v08-formation .side-deck.left{
+  background-image:url('./hero-landing-orange-town-left-v33.svg')!important;
+  background-size:100% 400%!important;
+  background-repeat:no-repeat!important;
+}
+.app .frame[data-arc-id="orange-town"] .v08-formation .side-deck.right{
+  background-image:url('./hero-landing-orange-town-right-v33.svg')!important;
+  background-size:100% 400%!important;
+  background-repeat:no-repeat!important;
+}
+.app .frame[data-arc-id="orange-town"] .v08-formation .side-deck.left.tier-4,
+.app .frame[data-arc-id="orange-town"] .v08-formation .side-deck.right.tier-4{background-position:0% 0%!important}
+.app .frame[data-arc-id="orange-town"] .v08-formation .side-deck.left.tier-3,
+.app .frame[data-arc-id="orange-town"] .v08-formation .side-deck.right.tier-3{background-position:0% 33.333%!important}
+.app .frame[data-arc-id="orange-town"] .v08-formation .side-deck.left.tier-2,
+.app .frame[data-arc-id="orange-town"] .v08-formation .side-deck.right.tier-2{background-position:0% 66.667%!important}
+.app .frame[data-arc-id="orange-town"] .v08-formation .side-deck.left.tier-1,
+.app .frame[data-arc-id="orange-town"] .v08-formation .side-deck.right.tier-1{background-position:0% 100%!important}
+
+/* PT_SYRUP_VILLAGE_LOCAL_SUPPORTS_V37 — talus naturels distincts de
+   la ville en ruines d'Orange Town. Aucun mouvement des héros/slots. */
+.app .frame[data-arc-id="village-de-sirop"] .v08-formation.characters::before{
+  background-image:url('./formation-village-de-sirop-v37.svg')!important;
+  background-position:center center!important;
+  background-size:100% 100%!important;
+  background-repeat:no-repeat!important;
+  pointer-events:none!important;
+  filter:none!important;
+}
+.app .frame[data-arc-id="village-de-sirop"] .v08-formation .side-deck.left{
+  background-image:url('./hero-landing-village-de-sirop-left-v37.svg')!important;
+  background-size:100% 400%!important;
+  background-repeat:no-repeat!important;
+}
+.app .frame[data-arc-id="village-de-sirop"] .v08-formation .side-deck.right{
+  background-image:url('./hero-landing-village-de-sirop-right-v37.svg')!important;
+  background-size:100% 400%!important;
+  background-repeat:no-repeat!important;
+}
+.app .frame[data-arc-id="village-de-sirop"] .v08-formation .side-deck.left.tier-4,
+.app .frame[data-arc-id="village-de-sirop"] .v08-formation .side-deck.right.tier-4{background-position:0% 0%!important}
+.app .frame[data-arc-id="village-de-sirop"] .v08-formation .side-deck.left.tier-3,
+.app .frame[data-arc-id="village-de-sirop"] .v08-formation .side-deck.right.tier-3{background-position:0% 33.333%!important}
+.app .frame[data-arc-id="village-de-sirop"] .v08-formation .side-deck.left.tier-2,
+.app .frame[data-arc-id="village-de-sirop"] .v08-formation .side-deck.right.tier-2{background-position:0% 66.667%!important}
+.app .frame[data-arc-id="village-de-sirop"] .v08-formation .side-deck.left.tier-1,
+.app .frame[data-arc-id="village-de-sirop"] .v08-formation .side-deck.right.tier-1{background-position:0% 100%!important}
+
+/* PT_BARATIE_LOCAL_SUPPORTS_V51 — restaurant flottant. Les huit places
+   reposent sur quatre appuis dessinés par rive, sans planchers continus. */
+.app .frame[data-arc-id="baratie"] .v08-formation.characters::before{
+  background-image:url('./formation-baratie-v51.svg')!important;
+  background-position:center center!important;
+  background-size:100% 100%!important;
+  background-repeat:no-repeat!important;
+  pointer-events:none!important;
+  filter:none!important;
+}
+.app .frame[data-arc-id="baratie"] .v08-formation .side-deck.left{
+  background-image:url('./hero-landing-baratie-left-v51.svg')!important;
+  background-size:100% 400%!important;
+  background-repeat:no-repeat!important;
+}
+.app .frame[data-arc-id="baratie"] .v08-formation .side-deck.right{
+  background-image:url('./hero-landing-baratie-right-v51.svg')!important;
+  background-size:100% 400%!important;
+  background-repeat:no-repeat!important;
+}
+.app .frame[data-arc-id="baratie"] .v08-formation .side-deck.left.tier-4,
+.app .frame[data-arc-id="baratie"] .v08-formation .side-deck.right.tier-4{background-position:0% 0%!important}
+.app .frame[data-arc-id="baratie"] .v08-formation .side-deck.left.tier-3,
+.app .frame[data-arc-id="baratie"] .v08-formation .side-deck.right.tier-3{background-position:0% 33.333%!important}
+.app .frame[data-arc-id="baratie"] .v08-formation .side-deck.left.tier-2,
+.app .frame[data-arc-id="baratie"] .v08-formation .side-deck.right.tier-2{background-position:0% 66.667%!important}
+.app .frame[data-arc-id="baratie"] .v08-formation .side-deck.left.tier-1,
+.app .frame[data-arc-id="baratie"] .v08-formation .side-deck.right.tier-1{background-position:0% 100%!important}
+
+
+/* PT_ARLONG_PARK_SUPPORTS_V53 : falaises coralliennes et huit socles indépendants.
+   Arlong Park aux stages 400-499 / 5300-5399 ; slots, pieds et combat inchangés. */
+.app .frame[data-arc-id="arlong-park"] .v08-formation.characters::before{
+  background-image:url('./formation-arlong-park-v53.svg')!important;
+  background-position:center center!important;
+  background-size:100% 100%!important;
+  background-repeat:no-repeat!important;
+  pointer-events:none!important;
+  filter:none!important;
+}
+.app .frame[data-arc-id="arlong-park"] .v08-formation .side-deck.left{
+  background-image:url('./hero-landing-arlong-park-left-v53.svg')!important;
+  background-size:100% 400%!important;
+  background-repeat:no-repeat!important;
+}
+.app .frame[data-arc-id="arlong-park"] .v08-formation .side-deck.right{
+  background-image:url('./hero-landing-arlong-park-right-v53.svg')!important;
+  background-size:100% 400%!important;
+  background-repeat:no-repeat!important;
+}
+.app .frame[data-arc-id="arlong-park"] .v08-formation .side-deck.left.tier-4,
+.app .frame[data-arc-id="arlong-park"] .v08-formation .side-deck.right.tier-4{background-position:0% 0%!important}
+.app .frame[data-arc-id="arlong-park"] .v08-formation .side-deck.left.tier-3,
+.app .frame[data-arc-id="arlong-park"] .v08-formation .side-deck.right.tier-3{background-position:0% 33.333%!important}
+.app .frame[data-arc-id="arlong-park"] .v08-formation .side-deck.left.tier-2,
+.app .frame[data-arc-id="arlong-park"] .v08-formation .side-deck.right.tier-2{background-position:0% 66.667%!important}
+.app .frame[data-arc-id="arlong-park"] .v08-formation .side-deck.left.tier-1,
+.app .frame[data-arc-id="arlong-park"] .v08-formation .side-deck.right.tier-1{background-position:0% 100%!important}
+
+/* PT_LOGUETOWN_FACADES_V54 : cité portuaire et quatre ancrages décalés par rive.
+   Vagues 500–599 / 5400–5499 ; aucun déplacement de personnage ou hitbox. */
+.app .frame[data-arc-id="loguetown"] .v08-formation.characters::before{
+ background-image:url('./formation-loguetown-v54.svg')!important;
+ background-position:center center!important;background-size:100% 100%!important;
+ background-repeat:no-repeat!important;pointer-events:none!important;filter:none!important;
+}
+.app .frame[data-arc-id="loguetown"] .v08-formation .side-deck.left{
+ background-image:url('./hero-landing-loguetown-left-v54.svg')!important;
+ background-size:100% 400%!important;background-repeat:no-repeat!important;
+}
+.app .frame[data-arc-id="loguetown"] .v08-formation .side-deck.right{
+ background-image:url('./hero-landing-loguetown-right-v54.svg')!important;
+ background-size:100% 400%!important;background-repeat:no-repeat!important;
+}
+.app .frame[data-arc-id="loguetown"] .v08-formation .side-deck.left.tier-4,
+.app .frame[data-arc-id="loguetown"] .v08-formation .side-deck.right.tier-4{background-position:0% 0%!important}
+.app .frame[data-arc-id="loguetown"] .v08-formation .side-deck.left.tier-3,
+.app .frame[data-arc-id="loguetown"] .v08-formation .side-deck.right.tier-3{background-position:0% 33.333%!important}
+.app .frame[data-arc-id="loguetown"] .v08-formation .side-deck.left.tier-2,
+.app .frame[data-arc-id="loguetown"] .v08-formation .side-deck.right.tier-2{background-position:0% 66.667%!important}
+.app .frame[data-arc-id="loguetown"] .v08-formation .side-deck.left.tier-1,
+.app .frame[data-arc-id="loguetown"] .v08-formation .side-deck.right.tier-1{background-position:0% 100%!important}
+
+/* PT_WARSHIP_ISLAND_SUPPORTS_V55 : rive gauche végétalisée et épave droite.
+   Slots inchangés, vagues 600–699 / 5500–5599. */
+.app .frame[data-arc-id="ile-du-navire-de-guerre"] .v08-formation.characters::before{background-image:url('./formation-ile-du-navire-de-guerre-v55.svg')!important;background-position:center center!important;background-size:100% 100%!important;background-repeat:no-repeat!important;pointer-events:none!important;filter:none!important}
+.app .frame[data-arc-id="ile-du-navire-de-guerre"] .v08-formation .side-deck.left{background-image:url('./hero-landing-ile-du-navire-de-guerre-left-v55.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="ile-du-navire-de-guerre"] .v08-formation .side-deck.right{background-image:url('./hero-landing-ile-du-navire-de-guerre-right-v55.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="ile-du-navire-de-guerre"] .v08-formation .side-deck.left.tier-4,.app .frame[data-arc-id="ile-du-navire-de-guerre"] .v08-formation .side-deck.right.tier-4{background-position:0% 0%!important}
+.app .frame[data-arc-id="ile-du-navire-de-guerre"] .v08-formation .side-deck.left.tier-3,.app .frame[data-arc-id="ile-du-navire-de-guerre"] .v08-formation .side-deck.right.tier-3{background-position:0% 33.333%!important}
+.app .frame[data-arc-id="ile-du-navire-de-guerre"] .v08-formation .side-deck.left.tier-2,.app .frame[data-arc-id="ile-du-navire-de-guerre"] .v08-formation .side-deck.right.tier-2{background-position:0% 66.667%!important}
+.app .frame[data-arc-id="ile-du-navire-de-guerre"] .v08-formation .side-deck.left.tier-1,.app .frame[data-arc-id="ile-du-navire-de-guerre"] .v08-formation .side-deck.right.tier-1{background-position:0% 100%!important}
+/* PT_REVERSE_MOUNTAIN_SUPPORTS_V56 : huit consoles portées par deux flancs rouges.
+   Pas d'étagères continues, centre du duel dégagé, positions de héros inchangées. */
+.app .frame[data-arc-id="reverse-mountain"] .v08-formation.characters::before{
+ background-image:url('./formation-reverse-mountain-v56.svg')!important;
+ background-position:center center!important;background-size:100% 100%!important;
+ background-repeat:no-repeat!important;pointer-events:none!important;filter:none!important;
+}
+.app .frame[data-arc-id="reverse-mountain"] .v08-formation .side-deck.left{
+ background-image:url('./hero-landing-reverse-mountain-left-v56.svg')!important;
+ background-size:100% 400%!important;background-repeat:no-repeat!important;
+}
+.app .frame[data-arc-id="reverse-mountain"] .v08-formation .side-deck.right{
+ background-image:url('./hero-landing-reverse-mountain-right-v56.svg')!important;
+ background-size:100% 400%!important;background-repeat:no-repeat!important;
+}
+.app .frame[data-arc-id="reverse-mountain"] .v08-formation .side-deck.left.tier-4,
+.app .frame[data-arc-id="reverse-mountain"] .v08-formation .side-deck.right.tier-4{background-position:0% 0%!important}
+.app .frame[data-arc-id="reverse-mountain"] .v08-formation .side-deck.left.tier-3,
+.app .frame[data-arc-id="reverse-mountain"] .v08-formation .side-deck.right.tier-3{background-position:0% 33.333%!important}
+.app .frame[data-arc-id="reverse-mountain"] .v08-formation .side-deck.left.tier-2,
+.app .frame[data-arc-id="reverse-mountain"] .v08-formation .side-deck.right.tier-2{background-position:0% 66.667%!important}
+.app .frame[data-arc-id="reverse-mountain"] .v08-formation .side-deck.left.tier-1,
+.app .frame[data-arc-id="reverse-mountain"] .v08-formation .side-deck.right.tier-1{background-position:0% 100%!important}
+/* PT_WHISKY_PEAK_SUPPORTS_V57 : roches gréseuses et balcons d'auberge,
+   huit appuis individuels ancrés, pas d'étagères ni changement des slots. */
+.app .frame[data-arc-id="whisky-peak"] .v08-formation.characters::before{
+ background-image:url('./formation-whisky-peak-v57.svg')!important;
+ background-position:center center!important;background-size:100% 100%!important;
+ background-repeat:no-repeat!important;pointer-events:none!important;filter:none!important;
+}
+.app .frame[data-arc-id="whisky-peak"] .v08-formation .side-deck.left{
+ background-image:url('./hero-landing-whisky-peak-left-v57.svg')!important;
+ background-size:100% 400%!important;background-repeat:no-repeat!important;
+}
+.app .frame[data-arc-id="whisky-peak"] .v08-formation .side-deck.right{
+ background-image:url('./hero-landing-whisky-peak-right-v57.svg')!important;
+ background-size:100% 400%!important;background-repeat:no-repeat!important;
+}
+.app .frame[data-arc-id="whisky-peak"] .v08-formation .side-deck.left.tier-4,
+.app .frame[data-arc-id="whisky-peak"] .v08-formation .side-deck.right.tier-4{background-position:0% 0%!important}
+.app .frame[data-arc-id="whisky-peak"] .v08-formation .side-deck.left.tier-3,
+.app .frame[data-arc-id="whisky-peak"] .v08-formation .side-deck.right.tier-3{background-position:0% 33.333%!important}
+.app .frame[data-arc-id="whisky-peak"] .v08-formation .side-deck.left.tier-2,
+.app .frame[data-arc-id="whisky-peak"] .v08-formation .side-deck.right.tier-2{background-position:0% 66.667%!important}
+.app .frame[data-arc-id="whisky-peak"] .v08-formation .side-deck.left.tier-1,
+.app .frame[data-arc-id="whisky-peak"] .v08-formation .side-deck.right.tier-1{background-position:0% 100%!important}
+
+
+/* PT_LITTLE_GARDEN_SUPPORTS_V58 : flancs vivants, huit appuis séparés, pas d'étagères. */
+.app .frame[data-arc-id="little-garden"] .v08-formation.characters::before{background-image:url('./formation-little-garden-v58.svg')!important;background-position:center center!important;background-size:100% 100%!important;background-repeat:no-repeat!important;pointer-events:none!important;filter:none!important}
+.app .frame[data-arc-id="little-garden"] .v08-formation .side-deck.left{background-image:url('./hero-landing-little-garden-left-v58.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="little-garden"] .v08-formation .side-deck.right{background-image:url('./hero-landing-little-garden-right-v58.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="little-garden"] .v08-formation .side-deck.left.tier-4,.app .frame[data-arc-id="little-garden"] .v08-formation .side-deck.right.tier-4{background-position:0% 0%!important}
+.app .frame[data-arc-id="little-garden"] .v08-formation .side-deck.left.tier-3,.app .frame[data-arc-id="little-garden"] .v08-formation .side-deck.right.tier-3{background-position:0% 33.333%!important}
+.app .frame[data-arc-id="little-garden"] .v08-formation .side-deck.left.tier-2,.app .frame[data-arc-id="little-garden"] .v08-formation .side-deck.right.tier-2{background-position:0% 66.667%!important}
+.app .frame[data-arc-id="little-garden"] .v08-formation .side-deck.left.tier-1,.app .frame[data-arc-id="little-garden"] .v08-formation .side-deck.right.tier-1{background-position:0% 100%!important}
+
+/* PT_DRUM_SUPPORTS_V59 : falaises enneigées, huit appuis séparés, pas d'étagères. */
+.app .frame[data-arc-id="royaume-de-drum"] .v08-formation.characters::before{background-image:url('./formation-royaume-de-drum-v59.svg')!important;background-position:center center!important;background-size:100% 100%!important;background-repeat:no-repeat!important;pointer-events:none!important;filter:none!important}
+.app .frame[data-arc-id="royaume-de-drum"] .v08-formation .side-deck.left{background-image:url('./hero-landing-royaume-de-drum-left-v59.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="royaume-de-drum"] .v08-formation .side-deck.right{background-image:url('./hero-landing-royaume-de-drum-right-v59.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="royaume-de-drum"] .v08-formation .side-deck.left.tier-4,.app .frame[data-arc-id="royaume-de-drum"] .v08-formation .side-deck.right.tier-4{background-position:0% 0%!important}
+.app .frame[data-arc-id="royaume-de-drum"] .v08-formation .side-deck.left.tier-3,.app .frame[data-arc-id="royaume-de-drum"] .v08-formation .side-deck.right.tier-3{background-position:0% 33.333%!important}
+.app .frame[data-arc-id="royaume-de-drum"] .v08-formation .side-deck.left.tier-2,.app .frame[data-arc-id="royaume-de-drum"] .v08-formation .side-deck.right.tier-2{background-position:0% 66.667%!important}
+.app .frame[data-arc-id="royaume-de-drum"] .v08-formation .side-deck.left.tier-1,.app .frame[data-arc-id="royaume-de-drum"] .v08-formation .side-deck.right.tier-1{background-position:0% 100%!important}
+
+/* PT_ALABASTA_SUPPORTS_V60 : deux escarpements de grès et huit appuis autonomes. */
+.app .frame[data-arc-id="alabasta"] .v08-formation.characters::before{background-image:url('./formation-alabasta-v60.svg')!important;background-position:center center!important;background-size:100% 100%!important;background-repeat:no-repeat!important;pointer-events:none!important;filter:none!important}
+.app .frame[data-arc-id="alabasta"] .v08-formation .side-deck.left{background-image:url('./hero-landing-alabasta-left-v60.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="alabasta"] .v08-formation .side-deck.right{background-image:url('./hero-landing-alabasta-right-v60.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="alabasta"] .v08-formation .side-deck.left.tier-4,.app .frame[data-arc-id="alabasta"] .v08-formation .side-deck.right.tier-4{background-position:0% 0%!important}
+.app .frame[data-arc-id="alabasta"] .v08-formation .side-deck.left.tier-3,.app .frame[data-arc-id="alabasta"] .v08-formation .side-deck.right.tier-3{background-position:0% 33.333%!important}
+.app .frame[data-arc-id="alabasta"] .v08-formation .side-deck.left.tier-2,.app .frame[data-arc-id="alabasta"] .v08-formation .side-deck.right.tier-2{background-position:0% 66.667%!important}
+.app .frame[data-arc-id="alabasta"] .v08-formation .side-deck.left.tier-1,.app .frame[data-arc-id="alabasta"] .v08-formation .side-deck.right.tier-1{background-position:0% 100%!important}
+
+/* PT_POST_ALABASTA_SUPPORTS_V61 : charpente d'un bateau a babord, rochers de quai
+   a tribord, huit consoles individuelles : ni fausses etageres ni deplacement
+   de slots, touches, heros, adversaires, sol ou HUD. */
+.app .frame[data-arc-id="post-alabasta"] .v08-formation.characters::before{
+ background-image:url('./formation-post-alabasta-v61.svg')!important;
+ background-position:center center!important;background-size:100% 100%!important;
+ background-repeat:no-repeat!important;pointer-events:none!important;filter:none!important;
+}
+.app .frame[data-arc-id="post-alabasta"] .v08-formation .side-deck.left{
+ background-image:url('./hero-landing-post-alabasta-left-v61.svg')!important;
+ background-size:100% 400%!important;background-repeat:no-repeat!important;
+}
+.app .frame[data-arc-id="post-alabasta"] .v08-formation .side-deck.right{
+ background-image:url('./hero-landing-post-alabasta-right-v61.svg')!important;
+ background-size:100% 400%!important;background-repeat:no-repeat!important;
+}
+.app .frame[data-arc-id="post-alabasta"] .v08-formation .side-deck.left.tier-4,
+.app .frame[data-arc-id="post-alabasta"] .v08-formation .side-deck.right.tier-4{background-position:0% 0%!important}
+.app .frame[data-arc-id="post-alabasta"] .v08-formation .side-deck.left.tier-3,
+.app .frame[data-arc-id="post-alabasta"] .v08-formation .side-deck.right.tier-3{background-position:0% 33.333%!important}
+.app .frame[data-arc-id="post-alabasta"] .v08-formation .side-deck.left.tier-2,
+.app .frame[data-arc-id="post-alabasta"] .v08-formation .side-deck.right.tier-2{background-position:0% 66.667%!important}
+.app .frame[data-arc-id="post-alabasta"] .v08-formation .side-deck.left.tier-1,
+.app .frame[data-arc-id="post-alabasta"] .v08-formation .side-deck.right.tier-1{background-position:0% 100%!important}
+
+
+/* PT_GOAT_ISLAND_SUPPORTS_V62 : falaises et cale sèche, 8 appuis individuels sans fausses étagères. */
+.app .frame[data-arc-id="ile-des-chevres"] .v08-formation.characters::before{
+background-image:url('./formation-ile-des-chevres-v62.svg')!important;
+background-position:center center!important;background-size:100% 100%!important;
+background-repeat:no-repeat!important;pointer-events:none!important;filter:none!important}
+.app .frame[data-arc-id="ile-des-chevres"] .v08-formation .side-deck.left{background-image:url('./hero-landing-ile-des-chevres-left-v62.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="ile-des-chevres"] .v08-formation .side-deck.right{background-image:url('./hero-landing-ile-des-chevres-right-v62.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="ile-des-chevres"] .v08-formation .side-deck.left.tier-4,.app .frame[data-arc-id="ile-des-chevres"] .v08-formation .side-deck.right.tier-4{background-position:0% 0%!important}
+.app .frame[data-arc-id="ile-des-chevres"] .v08-formation .side-deck.left.tier-3,.app .frame[data-arc-id="ile-des-chevres"] .v08-formation .side-deck.right.tier-3{background-position:0% 33.333%!important}
+.app .frame[data-arc-id="ile-des-chevres"] .v08-formation .side-deck.left.tier-2,.app .frame[data-arc-id="ile-des-chevres"] .v08-formation .side-deck.right.tier-2{background-position:0% 66.667%!important}
+.app .frame[data-arc-id="ile-des-chevres"] .v08-formation .side-deck.left.tier-1,.app .frame[data-arc-id="ile-des-chevres"] .v08-formation .side-deck.right.tier-1{background-position:0% 100%!important}
+
+
+/* PT_RURUKA_SUPPORTS_V63 : falaises et cale sèche, 8 appuis individuels sans fausses étagères. */
+.app .frame[data-arc-id="ile-de-ruruka"] .v08-formation.characters::before{
+background-image:url('./formation-ile-de-ruruka-v63.svg')!important;
+background-position:center center!important;background-size:100% 100%!important;
+background-repeat:no-repeat!important;pointer-events:none!important;filter:none!important}
+.app .frame[data-arc-id="ile-de-ruruka"] .v08-formation .side-deck.left{background-image:url('./hero-landing-ile-de-ruruka-left-v63.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="ile-de-ruruka"] .v08-formation .side-deck.right{background-image:url('./hero-landing-ile-de-ruruka-right-v63.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="ile-de-ruruka"] .v08-formation .side-deck.left.tier-4,.app .frame[data-arc-id="ile-de-ruruka"] .v08-formation .side-deck.right.tier-4{background-position:0% 0%!important}
+.app .frame[data-arc-id="ile-de-ruruka"] .v08-formation .side-deck.left.tier-3,.app .frame[data-arc-id="ile-de-ruruka"] .v08-formation .side-deck.right.tier-3{background-position:0% 33.333%!important}
+.app .frame[data-arc-id="ile-de-ruruka"] .v08-formation .side-deck.left.tier-2,.app .frame[data-arc-id="ile-de-ruruka"] .v08-formation .side-deck.right.tier-2{background-position:0% 66.667%!important}
+.app .frame[data-arc-id="ile-de-ruruka"] .v08-formation .side-deck.left.tier-1,.app .frame[data-arc-id="ile-de-ruruka"] .v08-formation .side-deck.right.tier-1{background-position:0% 100%!important}
+
+
+/* PT_JAYA_SUPPORTS_V64 : falaise tropicale et pontons, huit appuis indépendants. */
+.app .frame[data-arc-id="jaya"] .v08-formation.characters::before{background-image:url('./formation-jaya-v64.svg')!important;background-position:center center!important;background-size:100% 100%!important;background-repeat:no-repeat!important;pointer-events:none!important;filter:none!important}
+.app .frame[data-arc-id="jaya"] .v08-formation .side-deck.left{background-image:url('./hero-landing-jaya-left-v64.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="jaya"] .v08-formation .side-deck.right{background-image:url('./hero-landing-jaya-right-v64.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="jaya"] .v08-formation .side-deck.left.tier-4,.app .frame[data-arc-id="jaya"] .v08-formation .side-deck.right.tier-4{background-position:0% 0%!important}
+.app .frame[data-arc-id="jaya"] .v08-formation .side-deck.left.tier-3,.app .frame[data-arc-id="jaya"] .v08-formation .side-deck.right.tier-3{background-position:0% 33.333%!important}
+.app .frame[data-arc-id="jaya"] .v08-formation .side-deck.left.tier-2,.app .frame[data-arc-id="jaya"] .v08-formation .side-deck.right.tier-2{background-position:0% 66.667%!important}
+.app .frame[data-arc-id="jaya"] .v08-formation .side-deck.left.tier-1,.app .frame[data-arc-id="jaya"] .v08-formation .side-deck.right.tier-1{background-position:0% 100%!important}
+
+/* PT_SKYPIEA_SUPPORTS_V65 : îles aériennes et corniches nuageuses, huit appuis indépendants. */
+.app .frame[data-arc-id="skypiea"] .v08-formation.characters::before{background-image:url('./formation-skypiea-v65.svg')!important;background-position:center center!important;background-size:100% 100%!important;background-repeat:no-repeat!important;pointer-events:none!important;filter:none!important}
+.app .frame[data-arc-id="skypiea"] .v08-formation .side-deck.left{background-image:url('./hero-landing-skypiea-left-v65.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="skypiea"] .v08-formation .side-deck.right{background-image:url('./hero-landing-skypiea-right-v65.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="skypiea"] .v08-formation .side-deck.left.tier-4,.app .frame[data-arc-id="skypiea"] .v08-formation .side-deck.right.tier-4{background-position:0% 0%!important}
+.app .frame[data-arc-id="skypiea"] .v08-formation .side-deck.left.tier-3,.app .frame[data-arc-id="skypiea"] .v08-formation .side-deck.right.tier-3{background-position:0% 33.333%!important}
+.app .frame[data-arc-id="skypiea"] .v08-formation .side-deck.left.tier-2,.app .frame[data-arc-id="skypiea"] .v08-formation .side-deck.right.tier-2{background-position:0% 66.667%!important}
+.app .frame[data-arc-id="skypiea"] .v08-formation .side-deck.left.tier-1,.app .frame[data-arc-id="skypiea"] .v08-formation .side-deck.right.tier-1{background-position:0% 100%!important}
+
+/* PT_G8_SUPPORTS_V66: bastions de Navarone et huit petits appuis indépendants. */
+.app .frame[data-arc-id="g-8"] .v08-formation.characters::before{background-image:url('./formation-g-8-v66.svg')!important;background-position:center center!important;background-size:100% 100%!important;background-repeat:no-repeat!important;pointer-events:none!important;filter:none!important}
+.app .frame[data-arc-id="g-8"] .v08-formation .side-deck.left{background-image:url('./hero-landing-g-8-left-v66.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="g-8"] .v08-formation .side-deck.right{background-image:url('./hero-landing-g-8-right-v66.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="g-8"] .v08-formation .side-deck.left.tier-4,.app .frame[data-arc-id="g-8"] .v08-formation .side-deck.right.tier-4{background-position:0% 0%!important}
+.app .frame[data-arc-id="g-8"] .v08-formation .side-deck.left.tier-3,.app .frame[data-arc-id="g-8"] .v08-formation .side-deck.right.tier-3{background-position:0% 33.333%!important}
+.app .frame[data-arc-id="g-8"] .v08-formation .side-deck.left.tier-2,.app .frame[data-arc-id="g-8"] .v08-formation .side-deck.right.tier-2{background-position:0% 66.667%!important}
+.app .frame[data-arc-id="g-8"] .v08-formation .side-deck.left.tier-1,.app .frame[data-arc-id="g-8"] .v08-formation .side-deck.right.tier-1{background-position:0% 100%!important}
+
+/* PT_LONG_RING_SUPPORTS_V67: berges souples, plateformes herbeuses individuelles, duel au centre libre. */
+.app .frame[data-arc-id="long-ring-long-land"] .v08-formation.characters::before{background-image:url('./formation-long-ring-long-land-v67.svg')!important;background-position:center center!important;background-size:100% 100%!important;background-repeat:no-repeat!important;pointer-events:none!important;filter:none!important}
+.app .frame[data-arc-id="long-ring-long-land"] .v08-formation .side-deck.left{background-image:url('./hero-landing-long-ring-long-land-left-v67.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="long-ring-long-land"] .v08-formation .side-deck.right{background-image:url('./hero-landing-long-ring-long-land-right-v67.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="long-ring-long-land"] .v08-formation .side-deck.left.tier-4,.app .frame[data-arc-id="long-ring-long-land"] .v08-formation .side-deck.right.tier-4{background-position:0% 0%!important}
+.app .frame[data-arc-id="long-ring-long-land"] .v08-formation .side-deck.left.tier-3,.app .frame[data-arc-id="long-ring-long-land"] .v08-formation .side-deck.right.tier-3{background-position:0% 33.333%!important}
+.app .frame[data-arc-id="long-ring-long-land"] .v08-formation .side-deck.left.tier-2,.app .frame[data-arc-id="long-ring-long-land"] .v08-formation .side-deck.right.tier-2{background-position:0% 66.667%!important}
+.app .frame[data-arc-id="long-ring-long-land"] .v08-formation .side-deck.left.tier-1,.app .frame[data-arc-id="long-ring-long-land"] .v08-formation .side-deck.right.tier-1{background-position:0% 100%!important}
+
+/* PT_OCEANS_DREAM_SUPPORTS_V68: falaises de sanctuaire, huit petites consoles de roche marine sans obstruction centrale. */
+.app .frame[data-arc-id="oceans-dream"] .v08-formation.characters::before{background-image:url('./formation-oceans-dream-v68.svg')!important;background-position:center center!important;background-size:100% 100%!important;background-repeat:no-repeat!important;pointer-events:none!important;filter:none!important}
+.app .frame[data-arc-id="oceans-dream"] .v08-formation .side-deck.left{background-image:url('./hero-landing-oceans-dream-left-v68.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="oceans-dream"] .v08-formation .side-deck.right{background-image:url('./hero-landing-oceans-dream-right-v68.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="oceans-dream"] .v08-formation .side-deck.left.tier-4,.app .frame[data-arc-id="oceans-dream"] .v08-formation .side-deck.right.tier-4{background-position:0% 0%!important}
+.app .frame[data-arc-id="oceans-dream"] .v08-formation .side-deck.left.tier-3,.app .frame[data-arc-id="oceans-dream"] .v08-formation .side-deck.right.tier-3{background-position:0% 33.333%!important}
+.app .frame[data-arc-id="oceans-dream"] .v08-formation .side-deck.left.tier-2,.app .frame[data-arc-id="oceans-dream"] .v08-formation .side-deck.right.tier-2{background-position:0% 66.667%!important}
+.app .frame[data-arc-id="oceans-dream"] .v08-formation .side-deck.left.tier-1,.app .frame[data-arc-id="oceans-dream"] .v08-formation .side-deck.right.tier-1{background-position:0% 100%!important}
+
+/* PT_FOXY_RETURN_SUPPORTS_V69: anchored broken jetties, eight landings, transparent duel. */
+.app .frame[data-arc-id="retour-de-foxy"] .v08-formation.characters::before{background-image:url('./formation-retour-de-foxy-v69.svg')!important;background-position:center center!important;background-size:100% 100%!important;background-repeat:no-repeat!important;pointer-events:none!important;filter:none!important}
+.app .frame[data-arc-id="retour-de-foxy"] .v08-formation .side-deck.left{background-image:url('./hero-landing-retour-de-foxy-left-v69.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="retour-de-foxy"] .v08-formation .side-deck.right{background-image:url('./hero-landing-retour-de-foxy-right-v69.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="retour-de-foxy"] .v08-formation .side-deck.left.tier-4,.app .frame[data-arc-id="retour-de-foxy"] .v08-formation .side-deck.right.tier-4{background-position:0% 0%!important}
+.app .frame[data-arc-id="retour-de-foxy"] .v08-formation .side-deck.left.tier-3,.app .frame[data-arc-id="retour-de-foxy"] .v08-formation .side-deck.right.tier-3{background-position:0% 33.333%!important}
+.app .frame[data-arc-id="retour-de-foxy"] .v08-formation .side-deck.left.tier-2,.app .frame[data-arc-id="retour-de-foxy"] .v08-formation .side-deck.right.tier-2{background-position:0% 66.667%!important}
+.app .frame[data-arc-id="retour-de-foxy"] .v08-formation .side-deck.left.tier-1,.app .frame[data-arc-id="retour-de-foxy"] .v08-formation .side-deck.right.tier-1{background-position:0% 100%!important}
+
+/* PT_WATER_SEVEN_SUPPORTS_V70 : façades porteuses, huit balcons sans hitboxes. */
+.app .frame[data-arc-id="water-seven"] .v08-formation.characters::before{background-image:url('./formation-water-seven-v70.svg')!important;background-position:center center!important;background-size:100% 100%!important;background-repeat:no-repeat!important;pointer-events:none!important;filter:none!important}
+.app .frame[data-arc-id="water-seven"] .v08-formation .side-deck.left{background-image:url('./hero-landing-water-seven-left-v70.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="water-seven"] .v08-formation .side-deck.right{background-image:url('./hero-landing-water-seven-right-v70.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="water-seven"] .v08-formation .side-deck.left.tier-4,.app .frame[data-arc-id="water-seven"] .v08-formation .side-deck.right.tier-4{background-position:0% 0.000%!important}
+.app .frame[data-arc-id="water-seven"] .v08-formation .side-deck.left.tier-3,.app .frame[data-arc-id="water-seven"] .v08-formation .side-deck.right.tier-3{background-position:0% 33.333%!important}
+.app .frame[data-arc-id="water-seven"] .v08-formation .side-deck.left.tier-2,.app .frame[data-arc-id="water-seven"] .v08-formation .side-deck.right.tier-2{background-position:0% 66.667%!important}
+.app .frame[data-arc-id="water-seven"] .v08-formation .side-deck.left.tier-1,.app .frame[data-arc-id="water-seven"] .v08-formation .side-deck.right.tier-1{background-position:0% 100.000%!important}
+
+/* PT_ENIES_LOBBY_SUPPORTS_V71 : remparts judiciaires et huit petits bastions porteurs, sans toucher aux hitboxes. */
+.app .frame[data-arc-id="enies-lobby"] .v08-formation.characters::before{background-image:url('./formation-enies-lobby-v71.svg')!important;background-position:center center!important;background-size:100% 100%!important;background-repeat:no-repeat!important;pointer-events:none!important;filter:none!important}
+.app .frame[data-arc-id="enies-lobby"] .v08-formation .side-deck.left{background-image:url('./hero-landing-enies-lobby-left-v71.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="enies-lobby"] .v08-formation .side-deck.right{background-image:url('./hero-landing-enies-lobby-right-v71.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="enies-lobby"] .v08-formation .side-deck.left.tier-4,.app .frame[data-arc-id="enies-lobby"] .v08-formation .side-deck.right.tier-4{background-position:0% 0.000%!important}
+.app .frame[data-arc-id="enies-lobby"] .v08-formation .side-deck.left.tier-3,.app .frame[data-arc-id="enies-lobby"] .v08-formation .side-deck.right.tier-3{background-position:0% 33.333%!important}
+.app .frame[data-arc-id="enies-lobby"] .v08-formation .side-deck.left.tier-2,.app .frame[data-arc-id="enies-lobby"] .v08-formation .side-deck.right.tier-2{background-position:0% 66.667%!important}
+.app .frame[data-arc-id="enies-lobby"] .v08-formation .side-deck.left.tier-1,.app .frame[data-arc-id="enies-lobby"] .v08-formation .side-deck.right.tier-1{background-position:0% 100.000%!important}
+
+/* PT_POST_ENIES_LOBBY_SUPPORTS_V72 : charpentes de quai, huit appuis sans etageres continues. */
+.app .frame[data-arc-id="post-enies-lobby"] .v08-formation.characters::before{background-image:url('./formation-post-enies-lobby-v72.svg')!important;background-position:center center!important;background-size:100% 100%!important;background-repeat:no-repeat!important;pointer-events:none!important;filter:none!important}
+.app .frame[data-arc-id="post-enies-lobby"] .v08-formation .side-deck.left{background-image:url('./hero-landing-post-enies-lobby-left-v72.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="post-enies-lobby"] .v08-formation .side-deck.right{background-image:url('./hero-landing-post-enies-lobby-right-v72.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="post-enies-lobby"] .v08-formation .side-deck.left.tier-4,.app .frame[data-arc-id="post-enies-lobby"] .v08-formation .side-deck.right.tier-4{background-position:0% 0.000%!important}
+.app .frame[data-arc-id="post-enies-lobby"] .v08-formation .side-deck.left.tier-3,.app .frame[data-arc-id="post-enies-lobby"] .v08-formation .side-deck.right.tier-3{background-position:0% 33.333%!important}
+.app .frame[data-arc-id="post-enies-lobby"] .v08-formation .side-deck.left.tier-2,.app .frame[data-arc-id="post-enies-lobby"] .v08-formation .side-deck.right.tier-2{background-position:0% 66.667%!important}
+.app .frame[data-arc-id="post-enies-lobby"] .v08-formation .side-deck.left.tier-1,.app .frame[data-arc-id="post-enies-lobby"] .v08-formation .side-deck.right.tier-1{background-position:0% 100.000%!important}
+
+/* PT_LOVELY_LAND_SUPPORTS_V73 : 2 falaises de glace, 8 consoles individuelles, centre transparent. */
+.app .frame[data-arc-id="lovely-land"] .v08-formation.characters::before{background-image:url('./formation-lovely-land-v73.svg')!important;background-position:center center!important;background-size:100% 100%!important;background-repeat:no-repeat!important;pointer-events:none!important;filter:none!important}
+.app .frame[data-arc-id="lovely-land"] .v08-formation .side-deck.left{background-image:url('./hero-landing-lovely-land-left-v73.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="lovely-land"] .v08-formation .side-deck.right{background-image:url('./hero-landing-lovely-land-right-v73.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="lovely-land"] .v08-formation .side-deck.left.tier-4,.app .frame[data-arc-id="lovely-land"] .v08-formation .side-deck.right.tier-4{background-position:0% 0.000%!important}
+.app .frame[data-arc-id="lovely-land"] .v08-formation .side-deck.left.tier-3,.app .frame[data-arc-id="lovely-land"] .v08-formation .side-deck.right.tier-3{background-position:0% 33.333%!important}
+.app .frame[data-arc-id="lovely-land"] .v08-formation .side-deck.left.tier-2,.app .frame[data-arc-id="lovely-land"] .v08-formation .side-deck.right.tier-2{background-position:0% 66.667%!important}
+.app .frame[data-arc-id="lovely-land"] .v08-formation .side-deck.left.tier-1,.app .frame[data-arc-id="lovely-land"] .v08-formation .side-deck.right.tier-1{background-position:0% 100.000%!important}
+
+/* PT_THRILLER_BARK_SUPPORTS_V74 : coques porteuses, 8 petites consoles, duel transparent. */
+.app .frame[data-arc-id="thriller-bark"] .v08-formation.characters::before{background-image:url('./formation-thriller-bark-v74.svg')!important;background-position:center center!important;background-size:100% 100%!important;background-repeat:no-repeat!important;pointer-events:none!important;filter:none!important}
+.app .frame[data-arc-id="thriller-bark"] .v08-formation .side-deck.left{background-image:url('./hero-landing-thriller-bark-left-v74.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="thriller-bark"] .v08-formation .side-deck.right{background-image:url('./hero-landing-thriller-bark-right-v74.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="thriller-bark"] .v08-formation .side-deck.left.tier-4,.app .frame[data-arc-id="thriller-bark"] .v08-formation .side-deck.right.tier-4{background-position:0% 0%!important}
+.app .frame[data-arc-id="thriller-bark"] .v08-formation .side-deck.left.tier-3,.app .frame[data-arc-id="thriller-bark"] .v08-formation .side-deck.right.tier-3{background-position:0% 33.333%!important}
+.app .frame[data-arc-id="thriller-bark"] .v08-formation .side-deck.left.tier-2,.app .frame[data-arc-id="thriller-bark"] .v08-formation .side-deck.right.tier-2{background-position:0% 66.667%!important}
+.app .frame[data-arc-id="thriller-bark"] .v08-formation .side-deck.left.tier-1,.app .frame[data-arc-id="thriller-bark"] .v08-formation .side-deck.right.tier-1{background-position:0% 100%!important}
+
+/* PT_SPA_ISLAND_SUPPORTS_V75 : coques porteuses, 8 petites consoles, duel transparent. */
+.app .frame[data-arc-id="spa-island"] .v08-formation.characters::before{background-image:url('./formation-spa-island-v75.svg')!important;background-position:center center!important;background-size:100% 100%!important;background-repeat:no-repeat!important;pointer-events:none!important;filter:none!important}
+.app .frame[data-arc-id="spa-island"] .v08-formation .side-deck.left{background-image:url('./hero-landing-spa-island-left-v75.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="spa-island"] .v08-formation .side-deck.right{background-image:url('./hero-landing-spa-island-right-v75.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="spa-island"] .v08-formation .side-deck.left.tier-4,.app .frame[data-arc-id="spa-island"] .v08-formation .side-deck.right.tier-4{background-position:0% 0%!important}
+.app .frame[data-arc-id="spa-island"] .v08-formation .side-deck.left.tier-3,.app .frame[data-arc-id="spa-island"] .v08-formation .side-deck.right.tier-3{background-position:0% 33.333%!important}
+.app .frame[data-arc-id="spa-island"] .v08-formation .side-deck.left.tier-2,.app .frame[data-arc-id="spa-island"] .v08-formation .side-deck.right.tier-2{background-position:0% 66.667%!important}
+.app .frame[data-arc-id="spa-island"] .v08-formation .side-deck.left.tier-1,.app .frame[data-arc-id="spa-island"] .v08-formation .side-deck.right.tier-1{background-position:0% 100%!important}
+
+/* PT_SABAODY_SUPPORTS_V76: racines latérales, arène centrale transparente. */
+.app .frame[data-arc-id="archipel-des-sabaody"] .v08-formation.characters::before{background-image:url('./formation-archipel-des-sabaody-v76.svg')!important;background-position:center center!important;background-size:100% 100%!important;background-repeat:no-repeat!important;pointer-events:none!important;filter:none!important}
+.app .frame[data-arc-id="archipel-des-sabaody"] .v08-formation .side-deck.left{background-image:url('./hero-landing-archipel-des-sabaody-left-v76.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="archipel-des-sabaody"] .v08-formation .side-deck.right{background-image:url('./hero-landing-archipel-des-sabaody-right-v76.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="archipel-des-sabaody"] .v08-formation .side-deck.left.tier-4,.app .frame[data-arc-id="archipel-des-sabaody"] .v08-formation .side-deck.right.tier-4{background-position:0% 0%!important}
+.app .frame[data-arc-id="archipel-des-sabaody"] .v08-formation .side-deck.left.tier-3,.app .frame[data-arc-id="archipel-des-sabaody"] .v08-formation .side-deck.right.tier-3{background-position:0% 33.333%!important}
+.app .frame[data-arc-id="archipel-des-sabaody"] .v08-formation .side-deck.left.tier-2,.app .frame[data-arc-id="archipel-des-sabaody"] .v08-formation .side-deck.right.tier-2{background-position:0% 66.667%!important}
+.app .frame[data-arc-id="archipel-des-sabaody"] .v08-formation .side-deck.left.tier-1,.app .frame[data-arc-id="archipel-des-sabaody"] .v08-formation .side-deck.right.tier-1{background-position:0% 100%!important}
+
+/* PT_AMAZON_LILY_SUPPORTS_V77 : 8 consoles rocheuses, aucun étage continu. */
+.app .frame[data-arc-id="amazon-lily"] .v08-formation.characters::before{background-image:url('./formation-amazon-lily-v77.svg')!important;background-position:center center!important;background-size:100% 100%!important;background-repeat:no-repeat!important;pointer-events:none!important;filter:none!important}
+.app .frame[data-arc-id="amazon-lily"] .v08-formation .side-deck.left{background-image:url('./hero-landing-amazon-lily-left-v77.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="amazon-lily"] .v08-formation .side-deck.right{background-image:url('./hero-landing-amazon-lily-right-v77.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="amazon-lily"] .v08-formation .side-deck.left.tier-4,.app .frame[data-arc-id="amazon-lily"] .v08-formation .side-deck.right.tier-4{background-position:0% 0%!important}
+.app .frame[data-arc-id="amazon-lily"] .v08-formation .side-deck.left.tier-3,.app .frame[data-arc-id="amazon-lily"] .v08-formation .side-deck.right.tier-3{background-position:0% 33.333%!important}
+.app .frame[data-arc-id="amazon-lily"] .v08-formation .side-deck.left.tier-2,.app .frame[data-arc-id="amazon-lily"] .v08-formation .side-deck.right.tier-2{background-position:0% 66.667%!important}
+.app .frame[data-arc-id="amazon-lily"] .v08-formation .side-deck.left.tier-1,.app .frame[data-arc-id="amazon-lily"] .v08-formation .side-deck.right.tier-1{background-position:0% 100%!important}
+
+/* PT_IMPEL_DOWN_SUPPORTS_V78 : remparts individuels, pas de planchers continus. */
+.app .frame[data-arc-id="impel-down"] .v08-formation.characters::before{background-image:url('./formation-impel-down-v78.svg')!important;background-position:center center!important;background-size:100% 100%!important;background-repeat:no-repeat!important;pointer-events:none!important;filter:none!important}
+.app .frame[data-arc-id="impel-down"] .v08-formation .side-deck.left{background-image:url('./hero-landing-impel-down-left-v78.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="impel-down"] .v08-formation .side-deck.right{background-image:url('./hero-landing-impel-down-right-v78.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="impel-down"] .v08-formation .side-deck.left.tier-4,.app .frame[data-arc-id="impel-down"] .v08-formation .side-deck.right.tier-4{background-position:0% 0%!important}
+.app .frame[data-arc-id="impel-down"] .v08-formation .side-deck.left.tier-3,.app .frame[data-arc-id="impel-down"] .v08-formation .side-deck.right.tier-3{background-position:0% 33.333%!important}
+.app .frame[data-arc-id="impel-down"] .v08-formation .side-deck.left.tier-2,.app .frame[data-arc-id="impel-down"] .v08-formation .side-deck.right.tier-2{background-position:0% 66.667%!important}
+.app .frame[data-arc-id="impel-down"] .v08-formation .side-deck.left.tier-1,.app .frame[data-arc-id="impel-down"] .v08-formation .side-deck.right.tier-1{background-position:0% 100%!important}
+
+/* PT_LITTLE_EAST_BLUE_SUPPORTS_V79 — village côtier composite, consoles indépendantes. */
+.app .frame[data-arc-id="little-east-blue"] .v08-formation.characters::before{background-image:url('./formation-little-east-blue-v79.svg')!important;background-position:center center!important;background-size:100% 100%!important;background-repeat:no-repeat!important;pointer-events:none!important;filter:none!important}
+.app .frame[data-arc-id="little-east-blue"] .v08-formation .side-deck.left{background-image:url('./hero-landing-little-east-blue-left-v79.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="little-east-blue"] .v08-formation .side-deck.right{background-image:url('./hero-landing-little-east-blue-right-v79.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="little-east-blue"] .v08-formation .side-deck.left.tier-4,.app .frame[data-arc-id="little-east-blue"] .v08-formation .side-deck.right.tier-4{background-position:0% 0%!important}
+.app .frame[data-arc-id="little-east-blue"] .v08-formation .side-deck.left.tier-3,.app .frame[data-arc-id="little-east-blue"] .v08-formation .side-deck.right.tier-3{background-position:0% 33.333%!important}
+.app .frame[data-arc-id="little-east-blue"] .v08-formation .side-deck.left.tier-2,.app .frame[data-arc-id="little-east-blue"] .v08-formation .side-deck.right.tier-2{background-position:0% 66.667%!important}
+.app .frame[data-arc-id="little-east-blue"] .v08-formation .side-deck.left.tier-1,.app .frame[data-arc-id="little-east-blue"] .v08-formation .side-deck.right.tier-1{background-position:0% 100%!important}
+
+/* PT_MARINEFORD_SUPPORTS_V80 — remparts enneigés latéraux, quatre consoles indépendantes par rive. */
+.app .frame[data-arc-id="marineford"] .v08-formation.characters::before{background-image:url('./formation-marineford-v80.svg')!important;background-position:center center!important;background-size:100% 100%!important;background-repeat:no-repeat!important;pointer-events:none!important;filter:none!important}
+.app .frame[data-arc-id="marineford"] .v08-formation .side-deck.left{background-image:url('./hero-landing-marineford-left-v80.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="marineford"] .v08-formation .side-deck.right{background-image:url('./hero-landing-marineford-right-v80.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="marineford"] .v08-formation .side-deck.left.tier-4,.app .frame[data-arc-id="marineford"] .v08-formation .side-deck.right.tier-4{background-position:0% 0%!important}
+.app .frame[data-arc-id="marineford"] .v08-formation .side-deck.left.tier-3,.app .frame[data-arc-id="marineford"] .v08-formation .side-deck.right.tier-3{background-position:0% 33.333%!important}
+.app .frame[data-arc-id="marineford"] .v08-formation .side-deck.left.tier-2,.app .frame[data-arc-id="marineford"] .v08-formation .side-deck.right.tier-2{background-position:0% 66.667%!important}
+.app .frame[data-arc-id="marineford"] .v08-formation .side-deck.left.tier-1,.app .frame[data-arc-id="marineford"] .v08-formation .side-deck.right.tier-1{background-position:0% 100%!important}
+
+/* PT_POST_MARINEFORD_SUPPORTS_V81: berge de bois et berge de forêt, centre transparent. */
+.app .frame[data-arc-id="post-marineford"] .v08-formation.characters::before{background-image:url('./formation-post-marineford-v81.svg')!important;background-position:center center!important;background-size:100% 100%!important;background-repeat:no-repeat!important;pointer-events:none!important;filter:none!important}
+.app .frame[data-arc-id="post-marineford"] .v08-formation .side-deck.left{background-image:url('./hero-landing-post-marineford-left-v81.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="post-marineford"] .v08-formation .side-deck.right{background-image:url('./hero-landing-post-marineford-right-v81.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="post-marineford"] .v08-formation .side-deck.left.tier-4,.app .frame[data-arc-id="post-marineford"] .v08-formation .side-deck.right.tier-4{background-position:0% 0%!important}
+.app .frame[data-arc-id="post-marineford"] .v08-formation .side-deck.left.tier-3,.app .frame[data-arc-id="post-marineford"] .v08-formation .side-deck.right.tier-3{background-position:0% 33.333%!important}
+.app .frame[data-arc-id="post-marineford"] .v08-formation .side-deck.left.tier-2,.app .frame[data-arc-id="post-marineford"] .v08-formation .side-deck.right.tier-2{background-position:0% 66.667%!important}
+.app .frame[data-arc-id="post-marineford"] .v08-formation .side-deck.left.tier-1,.app .frame[data-arc-id="post-marineford"] .v08-formation .side-deck.right.tier-1{background-position:0% 100%!important}
+
+/* PT_RETURN_SABAODY_SUPPORTS_V84 : retrouvailles à la mangrove, rives asymétriques et duel dégagé. */
+.app .frame[data-arc-id="retour-a-sabaody"] .v08-formation.characters::before{background-image:url('./formation-retour-a-sabaody-v84.svg')!important;background-position:center center!important;background-size:100% 100%!important;background-repeat:no-repeat!important;pointer-events:none!important;filter:none!important}
+.app .frame[data-arc-id="retour-a-sabaody"] .v08-formation .side-deck.left{background-image:url('./hero-landing-retour-a-sabaody-left-v84.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="retour-a-sabaody"] .v08-formation .side-deck.right{background-image:url('./hero-landing-retour-a-sabaody-right-v84.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="retour-a-sabaody"] .v08-formation .side-deck.left.tier-4,.app .frame[data-arc-id="retour-a-sabaody"] .v08-formation .side-deck.right.tier-4{background-position:0% 0%!important}
+.app .frame[data-arc-id="retour-a-sabaody"] .v08-formation .side-deck.left.tier-3,.app .frame[data-arc-id="retour-a-sabaody"] .v08-formation .side-deck.right.tier-3{background-position:0% 33.333%!important}
+.app .frame[data-arc-id="retour-a-sabaody"] .v08-formation .side-deck.left.tier-2,.app .frame[data-arc-id="retour-a-sabaody"] .v08-formation .side-deck.right.tier-2{background-position:0% 66.667%!important}
+.app .frame[data-arc-id="retour-a-sabaody"] .v08-formation .side-deck.left.tier-1,.app .frame[data-arc-id="retour-a-sabaody"] .v08-formation .side-deck.right.tier-1{background-position:0% 100%!important}
+
+/* PT_FISHMAN_ISLAND_SUPPORTS_V85: corail rose et récif nacré, centre de duel sans fond opaque. */
+.app .frame[data-arc-id="ile-des-hommes-poissons"] .v08-formation.characters::before{background-image:url('./formation-ile-des-hommes-poissons-v85.svg')!important;background-position:center center!important;background-size:100% 100%!important;background-repeat:no-repeat!important;pointer-events:none!important;filter:none!important}
+.app .frame[data-arc-id="ile-des-hommes-poissons"] .v08-formation .side-deck.left{background-image:url('./hero-landing-ile-des-hommes-poissons-left-v85.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="ile-des-hommes-poissons"] .v08-formation .side-deck.right{background-image:url('./hero-landing-ile-des-hommes-poissons-right-v85.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="ile-des-hommes-poissons"] .v08-formation .side-deck.left.tier-4,.app .frame[data-arc-id="ile-des-hommes-poissons"] .v08-formation .side-deck.right.tier-4{background-position:0% 0%!important}
+.app .frame[data-arc-id="ile-des-hommes-poissons"] .v08-formation .side-deck.left.tier-3,.app .frame[data-arc-id="ile-des-hommes-poissons"] .v08-formation .side-deck.right.tier-3{background-position:0% 33.333%!important}
+.app .frame[data-arc-id="ile-des-hommes-poissons"] .v08-formation .side-deck.left.tier-2,.app .frame[data-arc-id="ile-des-hommes-poissons"] .v08-formation .side-deck.right.tier-2{background-position:0% 66.667%!important}
+.app .frame[data-arc-id="ile-des-hommes-poissons"] .v08-formation .side-deck.left.tier-1,.app .frame[data-arc-id="ile-des-hommes-poissons"] .v08-formation .side-deck.right.tier-1{background-position:0% 100%!important}
+
+
+/* PT_Z_AMBITION_SUPPORTS_V88: roches sombres et charpentes du port, centre libre. */
+.app .frame[data-arc-id="ambition-de-z"] .v08-formation.characters::before{background-image:url('./formation-ambition-de-z-v88.svg')!important;background-position:center center!important;background-size:100% 100%!important;background-repeat:no-repeat!important;pointer-events:none!important;filter:none!important}
+.app .frame[data-arc-id="ambition-de-z"] .v08-formation .side-deck.left{background-image:url('./hero-landing-ambition-de-z-left-v88.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="ambition-de-z"] .v08-formation .side-deck.right{background-image:url('./hero-landing-ambition-de-z-right-v88.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="ambition-de-z"] .v08-formation .side-deck.left.tier-4,.app .frame[data-arc-id="ambition-de-z"] .v08-formation .side-deck.right.tier-4{background-position:0% 0%!important}
+.app .frame[data-arc-id="ambition-de-z"] .v08-formation .side-deck.left.tier-3,.app .frame[data-arc-id="ambition-de-z"] .v08-formation .side-deck.right.tier-3{background-position:0% 33.333%!important}
+.app .frame[data-arc-id="ambition-de-z"] .v08-formation .side-deck.left.tier-2,.app .frame[data-arc-id="ambition-de-z"] .v08-formation .side-deck.right.tier-2{background-position:0% 66.667%!important}
+.app .frame[data-arc-id="ambition-de-z"] .v08-formation .side-deck.left.tier-1,.app .frame[data-arc-id="ambition-de-z"] .v08-formation .side-deck.right.tier-1{background-position:0% 100%!important}
+.app .frame[data-arc-id="ambition-de-z"] .v08-formation.characters::before{-webkit-mask-image:linear-gradient(to bottom,transparent 0%,#000 13%,#000 100%)!important;mask-image:linear-gradient(to bottom,transparent 0%,#000 13%,#000 100%)!important}
+
+/* PT_PUNK_HAZARD_SUPPORTS_V89: roche volcanique et glace, centre libre. */
+.app .frame[data-arc-id="punk-hazard"] .v08-formation.characters::before{background-image:url('./formation-punk-hazard-v89.svg')!important;background-position:center center!important;background-size:100% 100%!important;background-repeat:no-repeat!important;pointer-events:none!important;filter:none!important}
+.app .frame[data-arc-id="punk-hazard"] .v08-formation .side-deck.left{background-image:url('./hero-landing-punk-hazard-left-v89.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="punk-hazard"] .v08-formation .side-deck.right{background-image:url('./hero-landing-punk-hazard-right-v89.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="punk-hazard"] .v08-formation .side-deck.left.tier-4,.app .frame[data-arc-id="punk-hazard"] .v08-formation .side-deck.right.tier-4{background-position:0% 0%!important}
+.app .frame[data-arc-id="punk-hazard"] .v08-formation .side-deck.left.tier-3,.app .frame[data-arc-id="punk-hazard"] .v08-formation .side-deck.right.tier-3{background-position:0% 33.333%!important}
+.app .frame[data-arc-id="punk-hazard"] .v08-formation .side-deck.left.tier-2,.app .frame[data-arc-id="punk-hazard"] .v08-formation .side-deck.right.tier-2{background-position:0% 66.667%!important}
+.app .frame[data-arc-id="punk-hazard"] .v08-formation .side-deck.left.tier-1,.app .frame[data-arc-id="punk-hazard"] .v08-formation .side-deck.right.tier-1{background-position:0% 100%!important}
+.app .frame[data-arc-id="punk-hazard"] .v08-formation.characters::before{-webkit-mask-image:linear-gradient(to bottom,transparent 0%,#000 13%,#000 100%)!important;mask-image:linear-gradient(to bottom,transparent 0%,#000 13%,#000 100%)!important}
+
+/* PT_CESAR_SUPPORTS_V90: pontons de navires, centre libre. */
+.app .frame[data-arc-id="recuperation-de-cesar"] .v08-formation.characters::before{background-image:url('./formation-recuperation-de-cesar-v90.svg')!important;background-position:center center!important;background-size:100% 100%!important;background-repeat:no-repeat!important;pointer-events:none!important;filter:none!important}
+.app .frame[data-arc-id="recuperation-de-cesar"] .v08-formation .side-deck.left{background-image:url('./hero-landing-recuperation-de-cesar-left-v90.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="recuperation-de-cesar"] .v08-formation .side-deck.right{background-image:url('./hero-landing-recuperation-de-cesar-right-v90.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="recuperation-de-cesar"] .v08-formation .side-deck.left.tier-4,.app .frame[data-arc-id="recuperation-de-cesar"] .v08-formation .side-deck.right.tier-4{background-position:0% 0%!important}
+.app .frame[data-arc-id="recuperation-de-cesar"] .v08-formation .side-deck.left.tier-3,.app .frame[data-arc-id="recuperation-de-cesar"] .v08-formation .side-deck.right.tier-3{background-position:0% 33.333%!important}
+.app .frame[data-arc-id="recuperation-de-cesar"] .v08-formation .side-deck.left.tier-2,.app .frame[data-arc-id="recuperation-de-cesar"] .v08-formation .side-deck.right.tier-2{background-position:0% 66.667%!important}
+.app .frame[data-arc-id="recuperation-de-cesar"] .v08-formation .side-deck.left.tier-1,.app .frame[data-arc-id="recuperation-de-cesar"] .v08-formation .side-deck.right.tier-1{background-position:0% 100%!important}
+.app .frame[data-arc-id="recuperation-de-cesar"] .v08-formation.characters::before{-webkit-mask-image:linear-gradient(to bottom,transparent 0%,#000 13%,#000 100%)!important;mask-image:linear-gradient(to bottom,transparent 0%,#000 13%,#000 100%)!important}
+
+/* PT_DRESSROSA_SUPPORTS_V91: balcons de maçonnerie, centre libre. */
+.app .frame[data-arc-id="dressrosa"] .v08-formation.characters::before{background-image:url('./formation-dressrosa-v91.svg')!important;background-position:center center!important;background-size:100% 100%!important;background-repeat:no-repeat!important;pointer-events:none!important;filter:none!important}
+.app .frame[data-arc-id="dressrosa"] .v08-formation .side-deck.left{background-image:url('./hero-landing-dressrosa-left-v91.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="dressrosa"] .v08-formation .side-deck.right{background-image:url('./hero-landing-dressrosa-right-v91.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="dressrosa"] .v08-formation .side-deck.left.tier-4,.app .frame[data-arc-id="dressrosa"] .v08-formation .side-deck.right.tier-4{background-position:0% 0%!important}
+.app .frame[data-arc-id="dressrosa"] .v08-formation .side-deck.left.tier-3,.app .frame[data-arc-id="dressrosa"] .v08-formation .side-deck.right.tier-3{background-position:0% 33.333%!important}
+.app .frame[data-arc-id="dressrosa"] .v08-formation .side-deck.left.tier-2,.app .frame[data-arc-id="dressrosa"] .v08-formation .side-deck.right.tier-2{background-position:0% 66.667%!important}
+.app .frame[data-arc-id="dressrosa"] .v08-formation .side-deck.left.tier-1,.app .frame[data-arc-id="dressrosa"] .v08-formation .side-deck.right.tier-1{background-position:0% 100%!important}
+.app .frame[data-arc-id="dressrosa"] .v08-formation.characters::before{-webkit-mask-image:linear-gradient(to bottom,transparent 0%,#000 13%,#000 100%)!important;mask-image:linear-gradient(to bottom,transparent 0%,#000 13%,#000 100%)!important}
+
+/* PT_SCENIC_FORMATION_TOP_BLEND_V87 — correction du raccord reel constate
+   sur JPEG Edge 320/390/480, V85 et V86. La bande franche suit le DEBUT
+   des formations laterales (::before, conteneur positionne a 30% du cadre),
+   pas le clip du paysage deja desactive depuis l'atelier initial.
+   Dissoudre seulement les 13% superieurs des SUPPORTS decoratifs;
+   la premiere console de heros commence au-dela, leurs sprites et la
+   geometrie du duel ne changent pas. Essai prive NON HOMOLOGUE. */
+.app .frame[data-arc-id="marineford"] .v08-formation.characters::before,
+.app .frame[data-arc-id="post-marineford"] .v08-formation.characters::before,
+.app .frame[data-arc-id="retour-a-sabaody"] .v08-formation.characters::before,
+.app .frame[data-arc-id="ile-des-hommes-poissons"] .v08-formation.characters::before{
+  -webkit-mask-image:linear-gradient(to bottom,transparent 0%,#000 13%,#000 100%)!important;
+  mask-image:linear-gradient(to bottom,transparent 0%,#000 13%,#000 100%)!important;
+}
+
+/* V92 Silver Mine : plateformes dédiées sans déplacement des héros */
+/* PT_SILVER_MINE_SUPPORTS_V92: balcons de maçonnerie, centre libre. */
+.app .frame[data-arc-id="silver-mine"] .v08-formation.characters::before{background-image:url('./formation-silver-mine-v92.svg')!important;background-position:center center!important;background-size:100% 100%!important;background-repeat:no-repeat!important;pointer-events:none!important;filter:none!important}
+.app .frame[data-arc-id="silver-mine"] .v08-formation .side-deck.left{background-image:url('./hero-landing-silver-mine-left-v92.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="silver-mine"] .v08-formation .side-deck.right{background-image:url('./hero-landing-silver-mine-right-v92.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="silver-mine"] .v08-formation .side-deck.left.tier-4,.app .frame[data-arc-id="silver-mine"] .v08-formation .side-deck.right.tier-4{background-position:0% 0%!important}
+.app .frame[data-arc-id="silver-mine"] .v08-formation .side-deck.left.tier-3,.app .frame[data-arc-id="silver-mine"] .v08-formation .side-deck.right.tier-3{background-position:0% 33.333%!important}
+.app .frame[data-arc-id="silver-mine"] .v08-formation .side-deck.left.tier-2,.app .frame[data-arc-id="silver-mine"] .v08-formation .side-deck.right.tier-2{background-position:0% 66.667%!important}
+.app .frame[data-arc-id="silver-mine"] .v08-formation .side-deck.left.tier-1,.app .frame[data-arc-id="silver-mine"] .v08-formation .side-deck.right.tier-1{background-position:0% 100%!important}
+.app .frame[data-arc-id="silver-mine"] .v08-formation.characters::before{-webkit-mask-image:linear-gradient(to bottom,transparent 0%,#000 13%,#000 100%)!important;mask-image:linear-gradient(to bottom,transparent 0%,#000 13%,#000 100%)!important}
+
+
+/* V93 Zou : structures et appuis sans déplacement des héros */
+/* PT_ZOU_SUPPORTS_V92: plateformes végétales, centre libre. */
+.app .frame[data-arc-id="zou"] .v08-formation.characters::before{background-image:url('./formation-zou-v93.svg')!important;background-position:center center!important;background-size:100% 100%!important;background-repeat:no-repeat!important;pointer-events:none!important;filter:none!important}
+.app .frame[data-arc-id="zou"] .v08-formation .side-deck.left{background-image:url('./hero-landing-zou-left-v93.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="zou"] .v08-formation .side-deck.right{background-image:url('./hero-landing-zou-right-v93.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="zou"] .v08-formation .side-deck.left.tier-4,.app .frame[data-arc-id="zou"] .v08-formation .side-deck.right.tier-4{background-position:0% 0%!important}
+.app .frame[data-arc-id="zou"] .v08-formation .side-deck.left.tier-3,.app .frame[data-arc-id="zou"] .v08-formation .side-deck.right.tier-3{background-position:0% 33.333%!important}
+.app .frame[data-arc-id="zou"] .v08-formation .side-deck.left.tier-2,.app .frame[data-arc-id="zou"] .v08-formation .side-deck.right.tier-2{background-position:0% 66.667%!important}
+.app .frame[data-arc-id="zou"] .v08-formation .side-deck.left.tier-1,.app .frame[data-arc-id="zou"] .v08-formation .side-deck.right.tier-1{background-position:0% 100%!important}
+.app .frame[data-arc-id="zou"] .v08-formation.characters::before{-webkit-mask-image:linear-gradient(to bottom,transparent 0%,#000 13%,#000 100%)!important;mask-image:linear-gradient(to bottom,transparent 0%,#000 13%,#000 100%)!important}
+
+
+/* V94 Relève de la Marine : quais fortifiés et appuis dédiés */
+/* V94b : raccorder la formation et les huit appuis du décor sans déplacer les héros */
+.app .frame[data-arc-id="releve-de-la-marine"] .v08-formation.characters::before{background-image:url('./formation-releve-de-la-marine-v94.svg')!important;background-position:center center!important;background-size:100% 100%!important;background-repeat:no-repeat!important;pointer-events:none!important;filter:none!important}
+.app .frame[data-arc-id="releve-de-la-marine"] .v08-formation .side-deck.left{background-image:url('./hero-landing-releve-de-la-marine-left-v94.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="releve-de-la-marine"] .v08-formation .side-deck.right{background-image:url('./hero-landing-releve-de-la-marine-right-v94.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="releve-de-la-marine"] .v08-formation .side-deck.left.tier-4,.app .frame[data-arc-id="releve-de-la-marine"] .v08-formation .side-deck.right.tier-4{background-position:0% 0%!important}
+.app .frame[data-arc-id="releve-de-la-marine"] .v08-formation .side-deck.left.tier-3,.app .frame[data-arc-id="releve-de-la-marine"] .v08-formation .side-deck.right.tier-3{background-position:0% 33.333%!important}
+.app .frame[data-arc-id="releve-de-la-marine"] .v08-formation .side-deck.left.tier-2,.app .frame[data-arc-id="releve-de-la-marine"] .v08-formation .side-deck.right.tier-2{background-position:0% 66.667%!important}
+.app .frame[data-arc-id="releve-de-la-marine"] .v08-formation .side-deck.left.tier-1,.app .frame[data-arc-id="releve-de-la-marine"] .v08-formation .side-deck.right.tier-1{background-position:0% 100%!important}
+.app .frame[data-arc-id="releve-de-la-marine"] .v08-formation.characters::before{-webkit-mask-image:linear-gradient(to bottom,transparent 0%,#000 13%,#000 100%)!important;mask-image:linear-gradient(to bottom,transparent 0%,#000 13%,#000 100%)!important}
+
+/* PT_WHOLE_CAKE_SUPPORTS_V101: supports illustrés, géométrie inchangée. */
+.app .frame[data-arc-id="whole-cake-island"] .v08-formation.characters::before{background-image:url('./formation-whole-cake-island-v101.svg')!important;background-position:center center!important;background-size:100% 100%!important;background-repeat:no-repeat!important;pointer-events:none!important;filter:none!important}
+.app .frame[data-arc-id="whole-cake-island"] .v08-formation .side-deck.left{background-image:url('./hero-landing-whole-cake-island-left-v101.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="whole-cake-island"] .v08-formation .side-deck.right{background-image:url('./hero-landing-whole-cake-island-right-v101.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="whole-cake-island"] .v08-formation .side-deck.left.tier-4,.app .frame[data-arc-id="whole-cake-island"] .v08-formation .side-deck.right.tier-4{background-position:0% 0%!important}
+.app .frame[data-arc-id="whole-cake-island"] .v08-formation .side-deck.left.tier-3,.app .frame[data-arc-id="whole-cake-island"] .v08-formation .side-deck.right.tier-3{background-position:0% 33.333%!important}
+.app .frame[data-arc-id="whole-cake-island"] .v08-formation .side-deck.left.tier-2,.app .frame[data-arc-id="whole-cake-island"] .v08-formation .side-deck.right.tier-2{background-position:0% 66.667%!important}
+.app .frame[data-arc-id="whole-cake-island"] .v08-formation .side-deck.left.tier-1,.app .frame[data-arc-id="whole-cake-island"] .v08-formation .side-deck.right.tier-1{background-position:0% 100%!important}
+.app .frame[data-arc-id="whole-cake-island"] .v08-formation.characters::before{-webkit-mask-image:linear-gradient(to bottom,transparent 0%,#000 13%,#000 100%)!important;mask-image:linear-gradient(to bottom,transparent 0%,#000 13%,#000 100%)!important}
+
+/* PT_REVERIE_SUPPORTS_V102: supports illustrés, géométrie inchangée. */
+.app .frame[data-arc-id="reverie"] .v08-formation.characters::before{background-image:url('./formation-reverie-v102.svg')!important;background-position:center center!important;background-size:100% 100%!important;background-repeat:no-repeat!important;pointer-events:none!important;filter:none!important}
+.app .frame[data-arc-id="reverie"] .v08-formation .side-deck.left{background-image:url('./hero-landing-reverie-left-v102.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="reverie"] .v08-formation .side-deck.right{background-image:url('./hero-landing-reverie-right-v102.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="reverie"] .v08-formation .side-deck.left.tier-4,.app .frame[data-arc-id="reverie"] .v08-formation .side-deck.right.tier-4{background-position:0% 0%!important}
+.app .frame[data-arc-id="reverie"] .v08-formation .side-deck.left.tier-3,.app .frame[data-arc-id="reverie"] .v08-formation .side-deck.right.tier-3{background-position:0% 33.333%!important}
+.app .frame[data-arc-id="reverie"] .v08-formation .side-deck.left.tier-2,.app .frame[data-arc-id="reverie"] .v08-formation .side-deck.right.tier-2{background-position:0% 66.667%!important}
+.app .frame[data-arc-id="reverie"] .v08-formation .side-deck.left.tier-1,.app .frame[data-arc-id="reverie"] .v08-formation .side-deck.right.tier-1{background-position:0% 100%!important}
+.app .frame[data-arc-id="reverie"] .v08-formation.characters::before{-webkit-mask-image:linear-gradient(to bottom,transparent 0%,#000 13%,#000 100%)!important;mask-image:linear-gradient(to bottom,transparent 0%,#000 13%,#000 100%)!important}
+
+/* PT_PAYS_DES_WA_SUPPORTS_V103: supports illustrés, géométrie inchangée. */
+.app .frame[data-arc-id="pays-des-wa"] .v08-formation.characters::before{background-image:url('./formation-pays-des-wa-v103.svg')!important;background-position:center center!important;background-size:100% 100%!important;background-repeat:no-repeat!important;pointer-events:none!important;filter:none!important}
+.app .frame[data-arc-id="pays-des-wa"] .v08-formation .side-deck.left{background-image:url('./hero-landing-pays-des-wa-left-v103.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="pays-des-wa"] .v08-formation .side-deck.right{background-image:url('./hero-landing-pays-des-wa-right-v103.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="pays-des-wa"] .v08-formation .side-deck.left.tier-4,.app .frame[data-arc-id="pays-des-wa"] .v08-formation .side-deck.right.tier-4{background-position:0% 0%!important}
+.app .frame[data-arc-id="pays-des-wa"] .v08-formation .side-deck.left.tier-3,.app .frame[data-arc-id="pays-des-wa"] .v08-formation .side-deck.right.tier-3{background-position:0% 33.333%!important}
+.app .frame[data-arc-id="pays-des-wa"] .v08-formation .side-deck.left.tier-2,.app .frame[data-arc-id="pays-des-wa"] .v08-formation .side-deck.right.tier-2{background-position:0% 66.667%!important}
+.app .frame[data-arc-id="pays-des-wa"] .v08-formation .side-deck.left.tier-1,.app .frame[data-arc-id="pays-des-wa"] .v08-formation .side-deck.right.tier-1{background-position:0% 100%!important}
+.app .frame[data-arc-id="pays-des-wa"] .v08-formation.characters::before{-webkit-mask-image:linear-gradient(to bottom,transparent 0%,#000 13%,#000 100%)!important;mask-image:linear-gradient(to bottom,transparent 0%,#000 13%,#000 100%)!important}
+
+/* PT_GUILDE_DE_CIDRE_SUPPORTS_V104: supports illustrés, géométrie inchangée. */
+.app .frame[data-arc-id="guilde-de-cidre"] .v08-formation.characters::before{background-image:url('./formation-guilde-de-cidre-v104.svg')!important;background-position:center center!important;background-size:100% 100%!important;background-repeat:no-repeat!important;pointer-events:none!important;filter:none!important}
+.app .frame[data-arc-id="guilde-de-cidre"] .v08-formation .side-deck.left{background-image:url('./hero-landing-guilde-de-cidre-left-v104.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="guilde-de-cidre"] .v08-formation .side-deck.right{background-image:url('./hero-landing-guilde-de-cidre-right-v104.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="guilde-de-cidre"] .v08-formation .side-deck.left.tier-4,.app .frame[data-arc-id="guilde-de-cidre"] .v08-formation .side-deck.right.tier-4{background-position:0% 0%!important}
+.app .frame[data-arc-id="guilde-de-cidre"] .v08-formation .side-deck.left.tier-3,.app .frame[data-arc-id="guilde-de-cidre"] .v08-formation .side-deck.right.tier-3{background-position:0% 33.333%!important}
+.app .frame[data-arc-id="guilde-de-cidre"] .v08-formation .side-deck.left.tier-2,.app .frame[data-arc-id="guilde-de-cidre"] .v08-formation .side-deck.right.tier-2{background-position:0% 66.667%!important}
+.app .frame[data-arc-id="guilde-de-cidre"] .v08-formation .side-deck.left.tier-1,.app .frame[data-arc-id="guilde-de-cidre"] .v08-formation .side-deck.right.tier-1{background-position:0% 100%!important}
+.app .frame[data-arc-id="guilde-de-cidre"] .v08-formation.characters::before{-webkit-mask-image:linear-gradient(to bottom,transparent 0%,#000 13%,#000 100%)!important;mask-image:linear-gradient(to bottom,transparent 0%,#000 13%,#000 100%)!important}
+
+/* PT_PASSE_UTA_SUPPORTS_V105: supports illustrés, géométrie inchangée. */
+.app .frame[data-arc-id="passe-uta"] .v08-formation.characters::before{background-image:url('./formation-passe-uta-v105.svg')!important;background-position:center center!important;background-size:100% 100%!important;background-repeat:no-repeat!important;pointer-events:none!important;filter:none!important}
+.app .frame[data-arc-id="passe-uta"] .v08-formation .side-deck.left{background-image:url('./hero-landing-passe-uta-left-v105.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="passe-uta"] .v08-formation .side-deck.right{background-image:url('./hero-landing-passe-uta-right-v105.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="passe-uta"] .v08-formation .side-deck.left.tier-4,.app .frame[data-arc-id="passe-uta"] .v08-formation .side-deck.right.tier-4{background-position:0% 0%!important}
+.app .frame[data-arc-id="passe-uta"] .v08-formation .side-deck.left.tier-3,.app .frame[data-arc-id="passe-uta"] .v08-formation .side-deck.right.tier-3{background-position:0% 33.333%!important}
+.app .frame[data-arc-id="passe-uta"] .v08-formation .side-deck.left.tier-2,.app .frame[data-arc-id="passe-uta"] .v08-formation .side-deck.right.tier-2{background-position:0% 66.667%!important}
+.app .frame[data-arc-id="passe-uta"] .v08-formation .side-deck.left.tier-1,.app .frame[data-arc-id="passe-uta"] .v08-formation .side-deck.right.tier-1{background-position:0% 100%!important}
+.app .frame[data-arc-id="passe-uta"] .v08-formation.characters::before{-webkit-mask-image:linear-gradient(to bottom,transparent 0%,#000 13%,#000 100%)!important;mask-image:linear-gradient(to bottom,transparent 0%,#000 13%,#000 100%)!important}
+
+/* PT_EGGHEAD_SUPPORTS_V106: supports illustrés, géométrie inchangée. */
+.app .frame[data-arc-id="egghead"] .v08-formation.characters::before{background-image:url('./formation-egghead-v106.svg')!important;background-position:center center!important;background-size:100% 100%!important;background-repeat:no-repeat!important;pointer-events:none!important;filter:none!important}
+.app .frame[data-arc-id="egghead"] .v08-formation .side-deck.left{background-image:url('./hero-landing-egghead-left-v106.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="egghead"] .v08-formation .side-deck.right{background-image:url('./hero-landing-egghead-right-v106.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="egghead"] .v08-formation .side-deck.left.tier-4,.app .frame[data-arc-id="egghead"] .v08-formation .side-deck.right.tier-4{background-position:0% 0%!important}
+.app .frame[data-arc-id="egghead"] .v08-formation .side-deck.left.tier-3,.app .frame[data-arc-id="egghead"] .v08-formation .side-deck.right.tier-3{background-position:0% 33.333%!important}
+.app .frame[data-arc-id="egghead"] .v08-formation .side-deck.left.tier-2,.app .frame[data-arc-id="egghead"] .v08-formation .side-deck.right.tier-2{background-position:0% 66.667%!important}
+.app .frame[data-arc-id="egghead"] .v08-formation .side-deck.left.tier-1,.app .frame[data-arc-id="egghead"] .v08-formation .side-deck.right.tier-1{background-position:0% 100%!important}
+.app .frame[data-arc-id="egghead"] .v08-formation.characters::before{-webkit-mask-image:linear-gradient(to bottom,transparent 0%,#000 13%,#000 100%)!important;mask-image:linear-gradient(to bottom,transparent 0%,#000 13%,#000 100%)!important}
+
+/* PT_ELBAF_SUPPORTS_V107: supports illustrés, géométrie inchangée. */
+.app .frame[data-arc-id="elbaf"] .v08-formation.characters::before{background-image:url('./formation-elbaf-v107.svg')!important;background-position:center center!important;background-size:100% 100%!important;background-repeat:no-repeat!important;pointer-events:none!important;filter:none!important}
+.app .frame[data-arc-id="elbaf"] .v08-formation .side-deck.left{background-image:url('./hero-landing-elbaf-left-v107.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="elbaf"] .v08-formation .side-deck.right{background-image:url('./hero-landing-elbaf-right-v107.svg')!important;background-size:100% 400%!important;background-repeat:no-repeat!important}
+.app .frame[data-arc-id="elbaf"] .v08-formation .side-deck.left.tier-4,.app .frame[data-arc-id="elbaf"] .v08-formation .side-deck.right.tier-4{background-position:0% 0%!important}
+.app .frame[data-arc-id="elbaf"] .v08-formation .side-deck.left.tier-3,.app .frame[data-arc-id="elbaf"] .v08-formation .side-deck.right.tier-3{background-position:0% 33.333%!important}
+.app .frame[data-arc-id="elbaf"] .v08-formation .side-deck.left.tier-2,.app .frame[data-arc-id="elbaf"] .v08-formation .side-deck.right.tier-2{background-position:0% 66.667%!important}
+.app .frame[data-arc-id="elbaf"] .v08-formation .side-deck.left.tier-1,.app .frame[data-arc-id="elbaf"] .v08-formation .side-deck.right.tier-1{background-position:0% 100%!important}
+.app .frame[data-arc-id="elbaf"] .v08-formation.characters::before{-webkit-mask-image:linear-gradient(to bottom,transparent 0%,#000 13%,#000 100%)!important;mask-image:linear-gradient(to bottom,transparent 0%,#000 13%,#000 100%)!important}
+
+/* V113 — le nouveau capitaine de dos doit garder les pieds visibles.
+   Cartouche déplacé à gauche, même hauteur et mêmes règles du tiroir. */
+.app .v08-formation:has(.motion-luffy) #formTag{
+ left:calc(50% - 36px)!important;
+ right:auto!important;
+ transform:translateX(-100%)!important;
+}

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="60 0 240 344" preserveAspectRatio="none" role="img" aria-label="Orange Town, quatre appuis de tour urbaine en pierre sans étagères">
+<defs><linearGradient id="top" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#f0e3c2"/><stop offset=".55" stop-color="#a4a49b"/><stop offset="1" stop-color="#5a7378"/></linearGradient>
+<linearGradient id="front" x1=".1" y1="0" x2=".8" y2="1"><stop stop-color="#71828a"/><stop offset="1" stop-color="#364c5a"/></linearGradient>
+<clipPath id="cell"><rect x="0" y="0" width="360" height="86"/></clipPath></defs>
+<!-- PT_ORANGE_TOWN_LOCAL_LANDINGS_V33 : 4 tranches indépendantes de 86 ; coordonnées DOM et pieds inchangés. -->
+<g data-orange-landing="right-4" transform="translate(0 0)"><g clip-path="url(#cell)">
+  <path d="M300 85L300 63L281 54L264 44L243 53L227 67L257 79L272 85Z" fill="url(#front)" stroke="#4b6370" stroke-width="4"/><path d="M298 70L277 59L261 48L246 56" stroke="#fbebc7" opacity=".57" stroke-width="3" fill="none"/><path d="M267 54L258 70L278 84" stroke="#445663" stroke-width="4" fill="none"/>
+  <path d="M97 40L143 30L203 34L250 24L269 44L226 57L151 54L108 58Z" fill="url(#top)" stroke="#4b6370" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M108 58L151 54L226 57L269 44L263 63L220 75L158 68L111 73Z" fill="url(#front)" stroke="#4b6370" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M97 40L143 30L203 34L250 24L269 44L226 57L151 54L108 58Z" fill="none" stroke="#fbebc7" stroke-width="1.9" opacity="0.43"/>
+  <path d="M127 43l22-5m25 3 24 1m20-6 28-1" stroke="#445663" stroke-width="2.5" opacity=".69" fill="none"/><path d="M138 69l15-13 16 12m41 0 13-9m-6-4 11 11" stroke="#e1d0b8" stroke-width="2.5" opacity=".52" fill="none"/><path d="M257 66l12 15-15 2M111 64l7 14" fill="none" stroke="#7f8e90" stroke-width="4"/>
+  </g></g><g data-orange-landing="right-3" transform="translate(0 86)"><g clip-path="url(#cell)">
+  <path d="M300 85L300 66L281 56L264 41L243 55L227 67L257 79L272 85Z" fill="url(#front)" stroke="#4b6370" stroke-width="4"/><path d="M298 70L277 59L261 48L246 56" stroke="#fbebc7" opacity=".57" stroke-width="3" fill="none"/><path d="M267 54L258 70L278 84" stroke="#445663" stroke-width="4" fill="none"/>
+  <path d="M103 45L151 31L222 38L254 33L272 50L245 61L169 54L115 66Z" fill="url(#top)" stroke="#4b6370" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M115 66L169 54L245 61L272 50L267 69L219 76L167 74L120 79Z" fill="url(#front)" stroke="#4b6370" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M103 45L151 31L222 38L254 33L272 50L245 61L169 54L115 66Z" fill="none" stroke="#fbebc7" stroke-width="1.9" opacity="0.62"/>
+  <path d="M127 43l22-5m25 3 24 1m20-6 28-1" stroke="#445663" stroke-width="2.5" opacity=".69" fill="none"/><path d="M138 69l15-13 16 12m41 0 13-9m-6-4 11 11" stroke="#e1d0b8" stroke-width="2.5" opacity=".52" fill="none"/><path d="M236 64l15 17m-93-7-8 10" fill="none" stroke="#a69d92" stroke-width="3.2"/>
+  </g></g><g data-orange-landing="right-2" transform="translate(0 172)"><g clip-path="url(#cell)">
+  <path d="M300 85L300 69L281 58L264 38L243 57L227 67L257 79L272 85Z" fill="url(#front)" stroke="#4b6370" stroke-width="4"/><path d="M298 70L277 59L261 48L246 56" stroke="#fbebc7" opacity=".57" stroke-width="3" fill="none"/><path d="M267 54L258 70L278 84" stroke="#445663" stroke-width="4" fill="none"/>
+  <path d="M87 47L139 27L189 39L247 29L268 45L226 62L157 55L99 66Z" fill="url(#top)" stroke="#4b6370" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M99 66L157 55L226 62L268 45L265 68L219 78L151 70L106 83Z" fill="url(#front)" stroke="#4b6370" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M87 47L139 27L189 39L247 29L268 45L226 62L157 55L99 66Z" fill="none" stroke="#fbebc7" stroke-width="1.9" opacity="0.37"/>
+  <path d="M127 43l22-5m25 3 24 1m20-6 28-1" stroke="#445663" stroke-width="2.5" opacity=".69" fill="none"/><path d="M138 69l15-13 16 12m41 0 13-9m-6-4 11 11" stroke="#e1d0b8" stroke-width="2.5" opacity=".52" fill="none"/><path d="M252 68l-10 12m-136-9 10 10" fill="none" stroke="#9eaa9d" stroke-width="3.2"/>
+  </g></g><g data-orange-landing="right-1" transform="translate(0 258)"><g clip-path="url(#cell)">
+  <path d="M300 85L300 72L281 60L264 35L243 59L227 67L257 79L272 85Z" fill="url(#front)" stroke="#4b6370" stroke-width="4"/><path d="M298 70L277 59L261 48L246 56" stroke="#fbebc7" opacity=".57" stroke-width="3" fill="none"/><path d="M267 54L258 70L278 84" stroke="#445663" stroke-width="4" fill="none"/>
+  <path d="M100 42L149 35L210 25L262 40L269 54L224 59L157 59L109 62Z" fill="url(#top)" stroke="#4b6370" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M109 62L157 59L224 59L269 54L256 72L212 77L166 74L116 79Z" fill="url(#front)" stroke="#4b6370" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M100 42L149 35L210 25L262 40L269 54L224 59L157 59L109 62Z" fill="none" stroke="#fbebc7" stroke-width="1.9" opacity="0.55"/>
+  <path d="M127 43l22-5m25 3 24 1m20-6 28-1" stroke="#445663" stroke-width="2.5" opacity=".69" fill="none"/><path d="M138 69l15-13 16 12m41 0 13-9m-6-4 11 11" stroke="#e1d0b8" stroke-width="2.5" opacity=".52" fill="none"/><path d="M265 62l14 13-7 9" fill="none" stroke="#778b8b" stroke-width="4"/>
+  </g></g></svg>

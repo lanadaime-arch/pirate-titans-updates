@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="60 0 240 344" preserveAspectRatio="none" role="img" aria-label="Marineford : quatre consoles de glace et pierre sur la rive left"><defs><linearGradient id="slab" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#f3eee4"/><stop offset=".39" stop-color="#a8c0ca"/><stop offset=".75" stop-color="#67889b"/><stop offset="1" stop-color="#3b596c"/></linearGradient><linearGradient id="frost" x1="0" y1="0" x2=".5" y2="1"><stop stop-color="#ecf5ec"/><stop offset=".48" stop-color="#a0d2df"/><stop offset="1" stop-color="#497b9b"/></linearGradient></defs><!-- PT_MARINEFORD_LANDINGS_V80 --><g data-marine-landing="left-4" transform="translate(0 0)">
+ <path d="M56 47L91 24 133 19 163 26 200 21 248 44 245 60Q198 82 157 73L119 75 79 71 54 64Z" fill="url(#slab)" stroke="#3d5b70" stroke-width="5"/>
+ <path d="M62 46Q113 25 163 27L236 44M71 65l33 6 44-4 53 8 36-12" stroke="#e8f2e8" stroke-width="4" fill="none"/>
+ <path d="M89 32l2 38m36-39v41m39-39 1 40m39-33 5 30" stroke="#49687e" stroke-width="4"/>
+ <path d="M79 76l-12 16m141-15 14 18" stroke="#607a8d" stroke-width="7"/>
+ <path d="M95 23l-16-18 16-11 20 29Z" fill="url(#frost)" stroke="#c3e0df" stroke-width="3"/>
+ <path d="M197 27l17-22 20 21Z" fill="url(#frost)" stroke="#c4dfdc" stroke-width="3"/>
+ <path d="M67 50l23 1 19-7m60 11 21 0 20 8" stroke="#365970" stroke-width="3" fill="none"/>
+ <circle cx="68" cy="21" r="3" fill="#dae9e3" stroke="#64899f" stroke-width="2"/>
+ 
+ <!-- left-4: couronne gélive et éclats de corniche de quai -->
+ <path d="M72 46l15-10 16 7 19-13 15 5 19-9 26 9 20-7" fill="none" stroke="#eff5e9" stroke-width="4"/>
+ <path d="M69 60l20 7 23-5 19 9 22-10 32 8 23-5 25 0" fill="none" stroke="#587e90" stroke-width="5"/>
+ <path d="M150 29l-6-21 17-9 13 23Z" fill="url(#frost)" stroke="#b7dadc" stroke-width="3"/>
+ <path d="M86 52l12 13-4 7m39-20 8 9-7 7m53-16 8 15" fill="none" stroke="#426b83" stroke-width="4"/>
+ <path d="M211 35l14-22 14 14-3 16Z" fill="url(#frost)" stroke="#c1dddd" stroke-width="3"/>
+ <path d="M79 50l10-3m71 7 22-5m22 12 18-7" fill="none" stroke="#f7f7e9" stroke-width="3"/>
+</g><g data-marine-landing="left-3" transform="translate(6 86)">
+ <path d="M59 49L99 34 112 22 150 25 174 18 202 32 248 45 245 61Q204 77 164 71L119 76 88 72 54 65Z" fill="url(#slab)" stroke="#3d5b70" stroke-width="5"/>
+ <path d="M62 46Q113 25 163 27L236 44M71 65l33 6 44-4 53 8 36-12" stroke="#e8f2e8" stroke-width="4" fill="none"/>
+ <path d="M89 32l2 38m36-39v41m39-39 1 40m39-33 5 30" stroke="#49687e" stroke-width="4"/>
+ <path d="M79 76l-12 16m141-15 14 18" stroke="#607a8d" stroke-width="7"/>
+ <path d="M101 23l-16-18 16-11 20 29Z" fill="url(#frost)" stroke="#c3e0df" stroke-width="3"/>
+ <path d="M197 27l17-22 20 21Z" fill="url(#frost)" stroke="#c4dfdc" stroke-width="3"/>
+ <path d="M67 50l23 1 19-7m60 11 21 0 20 8" stroke="#365970" stroke-width="3" fill="none"/>
+ <circle cx="79" cy="21" r="4" fill="#dae9e3" stroke="#64899f" stroke-width="2"/>
+ 
+ <!-- left-3: tourelle ruinée, garde-corps déformé et pierres disjointes -->
+ <path d="M82 32l22-5 23 7 31-9 17 8m-100 27 33 4 20-10 28 11 31-6" fill="none" stroke="#f4efe1" stroke-width="4"/>
+ <path d="M113 24l7-27 15-1 13 30" fill="url(#slab)" stroke="#718a97" stroke-width="4"/>
+ <path d="M119 16h20m-14-9h12m-16 19v16" fill="none" stroke="#304a60" stroke-width="4"/>
+ <path d="M181 29l10-14 21 4 8 19" fill="url(#frost)" stroke="#b1d5dc" stroke-width="3"/>
+ <path d="M94 46l17 10-8 13 22-6m36-16 11 11 14-3" fill="none" stroke="#4d6f85" stroke-width="4"/>
+ <path d="M69 60l14 8 16-8m121 4 13 7 11-12" fill="none" stroke="#9aafb3" stroke-width="4"/>
+</g><g data-marine-landing="left-2" transform="translate(-3 172)">
+ <path d="M56 48L96 25 128 29 165 19 195 28 248 44 245 60Q193 80 137 72L110 79 71 69 54 64Z" fill="url(#slab)" stroke="#3d5b70" stroke-width="5"/>
+ <path d="M62 46Q113 25 163 27L236 44M71 65l33 6 44-4 53 8 36-12" stroke="#e8f2e8" stroke-width="4" fill="none"/>
+ <path d="M89 32l2 38m36-39v41m39-39 1 40m39-33 5 30" stroke="#49687e" stroke-width="4"/>
+ <path d="M79 76l-12 16m141-15 14 18" stroke="#607a8d" stroke-width="7"/>
+ <path d="M107 23l-16-18 16-11 20 29Z" fill="url(#frost)" stroke="#c3e0df" stroke-width="3"/>
+ <path d="M197 27l17-22 20 21Z" fill="url(#frost)" stroke="#c4dfdc" stroke-width="3"/>
+ <path d="M67 50l23 1 19-7m60 11 21 0 20 8" stroke="#365970" stroke-width="3" fill="none"/>
+ <circle cx="90" cy="21" r="5" fill="#dae9e3" stroke="#64899f" stroke-width="2"/>
+ 
+ <!-- left-2: bordure brisée, glacier soulevé et blocs du bombardement -->
+ <path d="M70 43l23-10 21 5 22-13 34 1 24 11 31-2" fill="none" stroke="#f4f5ea" stroke-width="4"/>
+ <path d="M87 29l-9-26 22-7 20 31" fill="url(#frost)" stroke="#bbdfe1" stroke-width="3"/>
+ <path d="M166 22l-5-22 23-15 10 37" fill="url(#frost)" stroke="#b1d9dc" stroke-width="4"/>
+ <path d="M64 61l30 10 19-9 18 9 23-12 17 8 23-9 35 2" fill="none" stroke="#507f94" stroke-width="5"/>
+ <path d="M105 45l13 10-7 16m42-20 15 9 14-4m34-10 9 14" fill="none" stroke="#3b657c" stroke-width="4"/>
+ <path d="M73 55l22-3m38-7 22 4m41 4 19-3" fill="none" stroke="#eaf0e8" stroke-width="4"/>
+</g><g data-marine-landing="left-1" transform="translate(3 258)">
+ <path d="M59 49L102 26 132 20 167 23 199 29 248 45 245 60Q190 77 152 76L119 72 90 79 54 64Z" fill="url(#slab)" stroke="#3d5b70" stroke-width="5"/>
+ <path d="M62 46Q113 25 163 27L236 44M71 65l33 6 44-4 53 8 36-12" stroke="#e8f2e8" stroke-width="4" fill="none"/>
+ <path d="M89 32l2 38m36-39v41m39-39 1 40m39-33 5 30" stroke="#49687e" stroke-width="4"/>
+ <path d="M79 76l-12 16m141-15 14 18" stroke="#607a8d" stroke-width="7"/>
+ <path d="M113 23l-16-18 16-11 20 29Z" fill="url(#frost)" stroke="#c3e0df" stroke-width="3"/>
+ <path d="M197 27l17-22 20 21Z" fill="url(#frost)" stroke="#c4dfdc" stroke-width="3"/>
+ <path d="M67 50l23 1 19-7m60 11 21 0 20 8" stroke="#365970" stroke-width="3" fill="none"/>
+ <circle cx="101" cy="21" r="3" fill="#dae9e3" stroke="#64899f" stroke-width="2"/>
+ 
+ <!-- left-1: débord de batterie de marine, rails, givre et amarres -->
+ <path d="M76 43l25-13 33-7 21 7 25-1 24 12 29-2" fill="none" stroke="#edeadf" stroke-width="4"/>
+ <path d="M91 32l-8-25 18-7 16 25" fill="url(#frost)" stroke="#bedcdd" stroke-width="3"/>
+ <path d="M173 26l10-28 24-7 15 24" fill="url(#slab)" stroke="#6d8795" stroke-width="4"/>
+ <path d="M179 13l27-6m-21 12 25-4m-18-17 2 32" fill="none" stroke="#405668" stroke-width="4"/>
+ <path d="M67 61l25 7 18-6 25 9 26-6 19 6 29-12 25 4" fill="none" stroke="#6d8796" stroke-width="5"/>
+ <path d="M109 43l13 15-6 14m47-25 15 14 13-8m20-9 11 12" fill="none" stroke="#42687e" stroke-width="4"/>
+ <path d="M74 54l16-3m48-1 14 5m55-1 18-4" fill="none" stroke="#eff1e5" stroke-width="4"/>
+</g></svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650" preserveAspectRatio="none" role="img" aria-label="Ambition de Z : deux rives et huit ancrages">
+<defs><linearGradient id="basalt" x1="0%" y1="0%" x2="12%" y2="100%"><stop offset="0" stop-color="#92958d"/><stop offset="0.4" stop-color="#686f6e"/><stop offset="1" stop-color="#333f49"/></linearGradient><linearGradient id="iron" x1="0%" y1="0%" x2="12%" y2="100%"><stop offset="0" stop-color="#d0b796"/><stop offset="0.4" stop-color="#827d70"/><stop offset="1" stop-color="#484b50"/></linearGradient><linearGradient id="timber" x1="0%" y1="0%" x2="12%" y2="100%"><stop offset="0" stop-color="#b69c7c"/><stop offset="0.42" stop-color="#8b7060"/><stop offset="1" stop-color="#4e4546"/></linearGradient></defs><!-- PT_Z_ANCHORED_SEATS_V88B: no decorative false deck above the real landing --><path d="M-20-15H68L93 54 77 108 121 176 99 229 139 305 94 366 116 446 79 511 113 579 105 675H-20Z" fill="url(#basalt)" />
+<path d="M920-15H827L806 67 825 125 782 195 805 262 775 331 813 405 784 477 816 548 792 675H920Z" fill="url(#basalt)" />
+<path d="M2 45l49 24-15 67 60 63-31 83 43 74-34 64 26 76-55 80M898 40l-47 29 14 76-62 64 34 76-44 74 30 67-33 83 52 72" fill="none" stroke="#adb0a3" stroke-width="7" opacity=".5"/>
+<g data-z-bracket="left-4" data-z-seat-y="184" transform="">
+<path d="M47 167L70 172 122 179 114 196 97 202 64 221 32 207Z" fill="url(#basalt)" stroke="#4a5357" stroke-width="4"/>
+<path d="M59 189L112 188 97 201 64 215Z" fill="#555c5e"/>
+<path d="M50 177L75 182 114 184" fill="none" stroke="#a8a28d" stroke-width="4" stroke-linecap="round"/>
+<path d="M62 196l32 2 -17 12" fill="none" stroke="#827d6d" stroke-width="4"/>
+</g><g data-z-bracket="right-4" data-z-seat-y="184" transform="translate(900 0) scale(-1 1)">
+<path d="M54 167L77 172 122 179 114 196 97 202 71 221 39 207Z" fill="url(#basalt)" stroke="#4a5357" stroke-width="4"/>
+<path d="M66 189L112 188 97 201 71 215Z" fill="#555c5e"/>
+<path d="M57 177L82 182 114 184" fill="none" stroke="#a8a28d" stroke-width="4" stroke-linecap="round"/>
+<path d="M69 196l25 2 -17 12" fill="none" stroke="#827d6d" stroke-width="4"/>
+</g><g data-z-bracket="left-3" data-z-seat-y="308" transform="">
+<path d="M54 291L77 296 125 303 117 320 100 326 71 345 39 331Z" fill="url(#basalt)" stroke="#4a5357" stroke-width="4"/>
+<path d="M66 313L115 312 100 325 71 339Z" fill="#555c5e"/>
+<path d="M57 301L82 306 117 308" fill="none" stroke="#a8a28d" stroke-width="4" stroke-linecap="round"/>
+<path d="M69 320l28 2 -17 12" fill="none" stroke="#827d6d" stroke-width="4"/>
+</g><g data-z-bracket="right-3" data-z-seat-y="308" transform="translate(900 0) scale(-1 1)">
+<path d="M61 291L84 296 125 303 117 320 100 326 78 345 46 331Z" fill="url(#basalt)" stroke="#4a5357" stroke-width="4"/>
+<path d="M73 313L115 312 100 325 78 339Z" fill="#555c5e"/>
+<path d="M64 301L89 306 117 308" fill="none" stroke="#a8a28d" stroke-width="4" stroke-linecap="round"/>
+<path d="M76 320l21 2 -17 12" fill="none" stroke="#827d6d" stroke-width="4"/>
+</g><g data-z-bracket="left-2" data-z-seat-y="432" transform="">
+<path d="M61 415L84 420 128 427 120 444 103 450 78 469 46 455Z" fill="url(#basalt)" stroke="#4a5357" stroke-width="4"/>
+<path d="M73 437L118 436 103 449 78 463Z" fill="#555c5e"/>
+<path d="M64 425L89 430 120 432" fill="none" stroke="#a8a28d" stroke-width="4" stroke-linecap="round"/>
+<path d="M76 444l24 2 -17 12" fill="none" stroke="#827d6d" stroke-width="4"/>
+</g><g data-z-bracket="right-2" data-z-seat-y="432" transform="translate(900 0) scale(-1 1)">
+<path d="M47 415L70 420 128 427 120 444 103 450 64 469 32 455Z" fill="url(#basalt)" stroke="#4a5357" stroke-width="4"/>
+<path d="M59 437L118 436 103 449 64 463Z" fill="#555c5e"/>
+<path d="M50 425L75 430 120 432" fill="none" stroke="#a8a28d" stroke-width="4" stroke-linecap="round"/>
+<path d="M62 444l38 2 -17 12" fill="none" stroke="#827d6d" stroke-width="4"/>
+</g><g data-z-bracket="left-1" data-z-seat-y="556" transform="">
+<path d="M47 539L70 544 131 551 123 568 106 574 64 593 32 579Z" fill="url(#basalt)" stroke="#4a5357" stroke-width="4"/>
+<path d="M59 561L121 560 106 573 64 587Z" fill="#555c5e"/>
+<path d="M50 549L75 554 123 556" fill="none" stroke="#a8a28d" stroke-width="4" stroke-linecap="round"/>
+<path d="M62 568l41 2 -17 12" fill="none" stroke="#827d6d" stroke-width="4"/>
+</g><g data-z-bracket="right-1" data-z-seat-y="556" transform="translate(900 0) scale(-1 1)">
+<path d="M54 539L77 544 131 551 123 568 106 574 71 593 39 579Z" fill="url(#basalt)" stroke="#4a5357" stroke-width="4"/>
+<path d="M66 561L121 560 106 573 71 587Z" fill="#555c5e"/>
+<path d="M57 549L82 554 123 556" fill="none" stroke="#a8a28d" stroke-width="4" stroke-linecap="round"/>
+<path d="M69 568l34 2 -17 12" fill="none" stroke="#827d6d" stroke-width="4"/>
+</g>
+</svg>

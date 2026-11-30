@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 580" preserveAspectRatio="none" role="img" aria-label="Reverse Mountain, les quatre courants contraires gravissant les falaises rouge ocre">
+<defs>
+<linearGradient id="sky" x1=".1" y1="0" x2=".7" y2="1"><stop stop-color="#426b8c"/><stop offset=".51" stop-color="#c3cbd0"/><stop offset="1" stop-color="#f5d6a7"/></linearGradient>
+<linearGradient id="redrock" x1="0" y1="0" x2=".82" y2="1"><stop stop-color="#deaa85"/><stop offset=".33" stop-color="#b87362"/><stop offset=".72" stop-color="#834f50"/><stop offset="1" stop-color="#4d5067"/></linearGradient>
+<linearGradient id="rightrock" x1=".9" y1="0" x2="0" y2="1"><stop stop-color="#edbf94"/><stop offset=".39" stop-color="#ad6965"/><stop offset="1" stop-color="#5d5267"/></linearGradient>
+<linearGradient id="water" x1=".2" y1="0" x2=".65" y2="1"><stop stop-color="#d4faf3"/><stop offset=".26" stop-color="#70c4d1"/><stop offset=".68" stop-color="#367f9b"/><stop offset="1" stop-color="#21475e"/></linearGradient>
+<linearGradient id="nearwater" x1="0" y1="0" x2=".1" y2="1"><stop stop-color="#7ec4cd"/><stop offset="1" stop-color="#225b77"/></linearGradient>
+<linearGradient id="mist" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff9e9" stop-opacity=".78"/><stop offset="1" stop-color="#fff4e1" stop-opacity="0"/></linearGradient>
+</defs>
+<!-- PT_REVERSE_MOUNTAIN_SCENE_V56 : quatre courants ascendants, montagne rouge, cap des deux phares ; illustration originale. -->
+<rect width="900" height="580" fill="url(#sky)"/>
+<ellipse cx="440" cy="130" rx="195" ry="100" fill="#fff0ce" opacity=".16"/>
+<g data-reverse="high-clouds" fill="#f7eee2" opacity=".45"><path d="M-25 161Q62 109 152 150Q236 95 336 159L348 187H-25Z"/><path d="M556 149Q667 102 753 139Q855 93 934 156V190H556Z"/><path d="M288 108q76-36 139 3t140-4" fill="none" stroke="#f8efde" stroke-width="14" opacity=".6"/></g>
+<path d="M0 315Q122 294 206 307Q344 274 444 300Q598 260 730 296Q813 273 900 291V580H0Z" fill="url(#nearwater)"/>
+<g data-reverse="red-cliff-left">
+<path d="M-22 139L71 119 127 160 176 134 225 178 278 159 339 210 382 235 397 323 368 416 341 521 309 603H-22Z" fill="url(#redrock)" stroke="#724f56" stroke-width="9"/>
+<path d="M0 182l66-40 45 28 59-13 47 46 60-19 55 40 26 100-25 129-44 142H-15Z" fill="#f1bd91" opacity=".22"/>
+<path d="M-16 249Q92 217 136 252T276 270l96 48m-398 62q138-38 220 24t166 11m-365 88q119-41 250 20" fill="none" stroke="#f6c59d" stroke-width="12" opacity=".57"/>
+<path d="M62 130l32 129-26 90 41 115-25 92M178 166l-14 122 31 115-40 103M269 178l-20 93 44 79-35 99 25 102" fill="none" stroke="#795b5d" stroke-width="9" opacity=".55"/>
+<path d="M314 231Q330 257 338 291L350 373 317 468" fill="none" stroke="#f2c69d" stroke-width="15" opacity=".55"/>
+</g>
+<g data-reverse="red-cliff-right">
+<path d="M923 123L851 112 797 152 737 135 696 174 633 162 585 205 530 226 506 324 536 421 567 510 601 604H923Z" fill="url(#rightrock)" stroke="#774e57" stroke-width="10"/>
+<path d="M921 177l-74-37-55 31-45-12-49 47-64-18-52 48-34 96 27 141 47 129h304Z" fill="#e8a680" opacity=".22"/>
+<path d="M926 242q-91-36-143-1t-131 12l-93 74m364 52q-127-35-216 20t-155 15m378 97q-117-39-250 26" fill="none" stroke="#f1bb99" stroke-width="11" opacity=".54"/>
+<path d="M837 140l-32 101 29 119-51 109 38 92M739 173l20 91-38 123 45 120M636 176l24 98-40 90 27 101-21 90" stroke="#694d5b" stroke-width="9" fill="none" opacity=".59"/>
+<path d="M557 231Q540 273 532 308L521 375 556 479" stroke="#e9b59a" stroke-width="14" fill="none" opacity=".52"/>
+</g>
+<g data-reverse="ascending-waterway">
+<path d="M394 242Q423 174 429 88L453 53 472 87Q474 182 508 246Q483 335 525 407L588 580H298L357 403Q398 320 394 242Z" fill="url(#water)" stroke="#426d81" stroke-width="8"/>
+<path d="M442 58Q456 143 446 219Q423 297 453 345Q467 397 441 483" fill="none" stroke="#e6ffef" stroke-width="20" opacity=".68" stroke-linecap="round"/>
+<path d="M408 258Q420 217 433 188m-39 113q15-18 26-25m-37 79q18-20 33-25m41-91q19 25 30 53m-27 40 20 30m-93 52q43-20 76 9m-93 41q62-19 103 5" stroke="#f5fff5" stroke-width="12" fill="none" opacity=".72" stroke-linecap="round"/>
+<path d="M377 391Q413 372 448 386T513 393m-159 70q86-31 174 6m-198 46q124-35 222 8" fill="none" stroke="#b5f1e6" opacity=".72" stroke-width="8"/>
+<path d="M363 460q-32 53-45 120m194-134q33 70 50 136" fill="none" stroke="#dbf7ec" opacity=".55" stroke-width="10"/>
+</g>
+<g data-reverse="four-feeder-channels" fill="none" stroke-linecap="round">
+<path d="M-20 472Q152 445 248 388T382 341" stroke="#5daec0" stroke-width="49"/><path d="M917 453Q752 440 653 380T514 341" stroke="#509eaf" stroke-width="46"/>
+<path d="M-20 472Q152 448 248 392T382 345M917 453Q752 443 653 384T514 346" stroke="#c7f6ee" stroke-width="13" opacity=".78"/>
+<path d="M20 473l74-10m40-7 62-20m-17-9 51-18m595 51-62-13m-32-12-62-22" stroke="#fff8e9" stroke-width="8" opacity=".68"/>
+</g>
+<g data-reverse="twin-cape-lighthouse">
+<path d="M690 314q29-35 65-26l55 21 12 57h-153Z" fill="#77616b" stroke="#625568" stroke-width="6"/>
+<path d="M723 300l7-83 27-1 8 89Z" fill="#eee0bb" stroke="#866e74" stroke-width="5"/>
+<path d="M719 223l15-16h22l15 16Z" fill="#ab6859" stroke="#785057" stroke-width="5"/>
+<rect x="737" y="227" width="13" height="22" fill="#fff0b5"/><path d="M743 225l-64-33m73 35 56-31" stroke="#fff2c9" stroke-width="16" opacity=".21"/>
+<path d="M693 321q60-28 116-5" stroke="#e1a888" stroke-width="6" fill="none"/>
+</g>
+<g data-reverse="foam-and-spray">
+<path d="M349 304q45-22 75 10t70-8l34 17" stroke="#fffcec" stroke-width="15" opacity=".63" fill="none"/>
+<path d="M327 375q67-39 122-5t121-1" stroke="#c8f4ec" stroke-width="13" opacity=".65" fill="none"/>
+<ellipse cx="446" cy="288" rx="66" ry="31" fill="url(#mist)" opacity=".48"/>
+<path d="M302 548q147-40 298 5m-230-47q89-21 177 3m-210-69q90-31 188-3" fill="none" stroke="#e7fff5" stroke-width="7" opacity=".53"/>
+</g>
+<g data-reverse="cliff-vegetation" fill="#64715f" opacity=".73">
+<path d="M31 246q34-21 69 0l-11 23-59 4Z"/><path d="M198 332q25-17 53 3l-14 18-46 4Z"/>
+<path d="M820 260q28-19 63 0l-8 23-64 1Z"/><path d="M637 354q22-20 48-9l-4 20-50 10Z"/>
+</g>
+</svg>

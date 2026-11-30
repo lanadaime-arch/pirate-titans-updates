@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 86" preserveAspectRatio="none" role="img" aria-label="passerelle de pierre et ferronnerie du canal">
+<defs>
+ <linearGradient id="top" x1="0" y1="0" x2=".1" y2="1"><stop stop-color="#fff7db"/><stop offset=".32" stop-color="#e8e0c2"/><stop offset=".77" stop-color="#9caeb0"/><stop offset="1" stop-color="#5d7f8f"/></linearGradient>
+ <linearGradient id="side" x1=".12" y1="0" x2=".2" y2="1"><stop stop-color="#5d7f8f"/><stop offset=".62" stop-color="#394b60"/><stop offset="1" stop-color="#394b60"/></linearGradient>
+ <linearGradient id="bracket" x1="0" y1="0" x2=".9" y2=".95"><stop stop-color="#fff7db"/><stop offset=".3" stop-color="#9caeb0"/><stop offset=".8" stop-color="#5d7f8f"/><stop offset="1" stop-color="#394b60"/></linearGradient>
+</defs>
+<g data-material="city">
+<path d="M12 48L348 35L344 74L9 83Z" fill="#0e162c" opacity=".23"/>
+<g fill="url(#bracket)" stroke="#394b60" stroke-width="3" stroke-linejoin="round">
+ <path d="M35 43L48 42L43 84L26 84Z"/><path d="M318 33L333 32L342 80L325 79Z"/>
+ <path d="M37 72L105 39L113 44L39 82Z"/><path d="M327 71L247 34L242 42L333 83Z"/>
+</g>
+<path d="M5 24L349 11L356 39L10 54Z" fill="url(#top)" stroke="#394b60" stroke-width="4.5" stroke-linejoin="round"/>
+<path d="M10 54L356 39L352 66Q186 83 13 76Z" fill="url(#side)" stroke="#394b60" stroke-width="4" stroke-linejoin="round"/>
+<path d="M8 24L349 11" stroke="#fff7db" stroke-width="3" fill="none"/>
+<path d="M15 53Q180 44 352 38" stroke="#fff7db" stroke-opacity=".35" stroke-width="2" fill="none"/>
+<path d="M0 22L353 8" stroke="#b2ede9" stroke-width="3.6" fill="none"/><path d="M15 27L15 12M68 26L68 10M121 24L121 8M177 22L177 7M234 20L234 5M287 18L287 3M343 16L343 1" fill="none" stroke="#396d81" stroke-width="5"/><path d="M10 13L346 0" stroke="#93c5c6" stroke-width="4.7" fill="none"/><path d="M9 57q18-15 35 0t35-1t35-2t35-3t35-2t35-2t35-3t35-3t35-4" stroke="#bde8df" stroke-width="4" fill="none"/><g fill="#b5d8d5" stroke="#305c6a" stroke-width="2"><circle cx="46" cy="37" r="4"/><circle cx="127" cy="34" r="4"/><circle cx="222" cy="31" r="4"/><circle cx="309" cy="27" r="4"/></g>
+<path d="M18 69Q111 70 192 62T349 54" stroke="#fff7db" stroke-width="2" fill="none" opacity=".3"/>
+</g>
+</svg>

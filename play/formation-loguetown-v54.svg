@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650" preserveAspectRatio="none" role="img" aria-label="Loguetown, façades de pierre et consoles portuaires des huit héros">
+<defs><linearGradient id="wall" x1=".12" y1="0" x2=".78" y2="1"><stop stop-color="#d9c6ac"/><stop offset=".52" stop-color="#9a9597"/><stop offset="1" stop-color="#465e72"/></linearGradient><linearGradient id="shadow" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#7b7f8b"/><stop offset="1" stop-color="#334d60"/></linearGradient><linearGradient id="top" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#ebd7bc"/><stop offset="1" stop-color="#9d9aa0"/></linearGradient></defs>
+<!-- PT_LOGUETOWN_FACADES_V54 : deux structures asymétriques, zone centrale du duel vide. -->
+<g data-loguetown-support="left">
+<path d="M-20 82Q36 68 116 98L171 159 163 255 187 334 162 431 195 528 180 663H-20Z" fill="url(#wall)" stroke="#516475" stroke-width="8"/>
+<path d="M-20 135l105-17 56 64-19 114 33 91-16 101 23 162H-20Z" fill="url(#shadow)" opacity=".4"/>
+<path d="M4 153h130m-145 119h150m-149 119h163m-142 116h147m-137 73h138" stroke="#edd6b9" stroke-width="7" opacity=".55"/>
+<path d="M85 122l16 42m-49 26 18 44m58 35-22 55m26 102-37 41m48 81-19 39" stroke="#516377" stroke-width="5" fill="none" opacity=".72"/>
+<path d="M5 196q33-23 68 0v51H5Z" fill="#4d6277" stroke="#cfbaa4" stroke-width="6"/>
+<path d="M17 200v42m35-43v44m-43-21h61" stroke="#9db0b5" stroke-width="3" opacity=".6"/>
+<path d="M-6 457h118v32H-6Z" fill="#746d77" stroke="#d9c0a7" stroke-width="5"/>
+<path d="M24 456v34m28-34v34m27-34v34" stroke="#d0b39d" stroke-width="3"/>
+</g>
+<g data-loguetown-support="right">
+<path d="M920 73Q867 82 806 112L750 179 764 271 723 354 755 439 708 545 748 663H920Z" fill="url(#wall)" stroke="#4a6175" stroke-width="9"/>
+<path d="M917 155Q851 123 811 195L784 304 773 390 743 507 776 653H917Z" fill="url(#shadow)" opacity=".43"/>
+<path d="M824 98h88m-138 122h144m-162 125h155m-156 121h163m-180 96h166" stroke="#f0d1ad" stroke-width="7" opacity=".48"/>
+<path d="M809 164l-29 61 35 67-53 94 40 100-63 100" stroke="#536376" stroke-width="7" fill="none" opacity=".72"/>
+<path d="M842 222q35-32 71 0v51h-71Z" fill="#41576c" stroke="#d2bba2" stroke-width="6"/>
+<path d="M859 219v51m25-52v54m-38-28h64" stroke="#9db4b5" stroke-width="3" opacity=".8"/>
+<path d="M800 449h116v25H800Z" fill="#796975" stroke="#ddbea5" stroke-width="5"/>
+<path d="M821 449v25m35-25v25m34-25v25" stroke="#d2bca4" stroke-width="3"/>
+</g>
+<g data-loguetown-corbel-bank="left">
+<g data-loguetown-corbel="4">
+<path d="M128 159Q158 130 220 134L236 148 215 168Q177 168 151 198Z" fill="url(#wall)" stroke="#56687a" stroke-width="7" stroke-linejoin="round"/>
+<path d="M144 163L220 140" stroke="#f7ddbf" stroke-width="5" opacity=".68"/>
+<path d="M151 190q14-22 36-29l-4 25-16 28" fill="url(#shadow)" stroke="#506476" stroke-width="4"/>
+<path d="M177 166l18 24m9-43 14 20" stroke="#667080" stroke-width="4" opacity=".72"/>
+</g>
+<g data-loguetown-corbel="3">
+<path d="M128 283Q158 254 207 258L223 272 202 292Q177 292 151 322Z" fill="url(#wall)" stroke="#56687a" stroke-width="7" stroke-linejoin="round"/>
+<path d="M144 287L207 264" stroke="#f7ddbf" stroke-width="5" opacity=".68"/>
+<path d="M151 314q14-22 36-29l-4 25-16 28" fill="url(#shadow)" stroke="#506476" stroke-width="4"/>
+<path d="M177 290l18 24m9-43 14 20" stroke="#667080" stroke-width="4" opacity=".72"/>
+</g>
+<g data-loguetown-corbel="2">
+<path d="M128 404Q158 375 231 379L247 393 226 413Q177 413 151 443Z" fill="url(#wall)" stroke="#56687a" stroke-width="7" stroke-linejoin="round"/>
+<path d="M144 408L231 385" stroke="#f7ddbf" stroke-width="5" opacity=".68"/>
+<path d="M151 435q14-22 36-29l-4 25-16 28" fill="url(#shadow)" stroke="#506476" stroke-width="4"/>
+<path d="M177 411l18 24m9-43 14 20" stroke="#667080" stroke-width="4" opacity=".72"/>
+</g>
+<g data-loguetown-corbel="1">
+<path d="M128 530Q158 501 213 505L229 519 208 539Q177 539 151 569Z" fill="url(#wall)" stroke="#56687a" stroke-width="7" stroke-linejoin="round"/>
+<path d="M144 534L213 511" stroke="#f7ddbf" stroke-width="5" opacity=".68"/>
+<path d="M151 561q14-22 36-29l-4 25-16 28" fill="url(#shadow)" stroke="#506476" stroke-width="4"/>
+<path d="M177 537l18 24m9-43 14 20" stroke="#667080" stroke-width="4" opacity=".72"/>
+</g>
+</g><g data-loguetown-corbel-bank="right">
+<g data-loguetown-corbel="4">
+<path d="M767 161Q737 131 675 139L660 153 683 175Q718 172 751 201Z" fill="url(#wall)" stroke="#566879" stroke-width="7" stroke-linejoin="round"/>
+<path d="M752 167L677 144" stroke="#f4d7bb" stroke-width="5" opacity=".68"/>
+<path d="M748 194q-16-22 -40-29l5 26 18 25" fill="url(#shadow)" stroke="#526577" stroke-width="4"/>
+<path d="M724 168l-18 24m-9-43-14 20" stroke="#637586" stroke-width="4" opacity=".72"/>
+</g>
+<g data-loguetown-corbel="3">
+<path d="M767 278Q737 248 692 256L677 270 700 292Q718 289 751 318Z" fill="url(#wall)" stroke="#566879" stroke-width="7" stroke-linejoin="round"/>
+<path d="M752 284L694 261" stroke="#f4d7bb" stroke-width="5" opacity=".68"/>
+<path d="M748 311q-16-22 -40-29l5 26 18 25" fill="url(#shadow)" stroke="#526577" stroke-width="4"/>
+<path d="M724 285l-18 24m-9-43-14 20" stroke="#637586" stroke-width="4" opacity=".72"/>
+</g>
+<g data-loguetown-corbel="2">
+<path d="M767 410Q737 380 673 388L658 402 681 424Q718 421 751 450Z" fill="url(#wall)" stroke="#566879" stroke-width="7" stroke-linejoin="round"/>
+<path d="M752 416L675 393" stroke="#f4d7bb" stroke-width="5" opacity=".68"/>
+<path d="M748 443q-16-22 -40-29l5 26 18 25" fill="url(#shadow)" stroke="#526577" stroke-width="4"/>
+<path d="M724 417l-18 24m-9-43-14 20" stroke="#637586" stroke-width="4" opacity=".72"/>
+</g>
+<g data-loguetown-corbel="1">
+<path d="M767 531Q737 501 690 509L675 523 698 545Q718 542 751 571Z" fill="url(#wall)" stroke="#566879" stroke-width="7" stroke-linejoin="round"/>
+<path d="M752 537L692 514" stroke="#f4d7bb" stroke-width="5" opacity=".68"/>
+<path d="M748 564q-16-22 -40-29l5 26 18 25" fill="url(#shadow)" stroke="#526577" stroke-width="4"/>
+<path d="M724 538l-18 24m-9-43-14 20" stroke="#637586" stroke-width="4" opacity=".72"/>
+</g>
+</g><g data-loguetown-anchors="left"><path d="M57 320l49-34-2 79M42 556l77-43-17 77" fill="none" stroke="#776f77" stroke-width="9"/></g>
+<g data-loguetown-anchors="right"><path d="M846 304l-44-26 2 78m77 183-83-24 19 72" fill="none" stroke="#6f707c" stroke-width="9"/></g></svg>

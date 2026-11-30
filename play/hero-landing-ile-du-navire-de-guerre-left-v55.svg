@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="60 0 240 344" preserveAspectRatio="none" role="img" aria-label="Île du navire de guerre, quatre terrasses rocheuses distincts">
+<defs><linearGradient id="surface" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#d8dfbc"/><stop offset=".58" stop-color="#8fb19c"/><stop offset="1" stop-color="#657a87"/></linearGradient><linearGradient id="front" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#779b91"/><stop offset="1" stop-color="#3c5d70"/></linearGradient><clipPath id="cell"><rect width="360" height="86"/></clipPath></defs>
+<!-- PT_WARSHIP_ISLAND_LANDINGS_V55 : quatre cellules de 86 px pour chaque atlas. -->
+<g data-warship-landing="left-4" transform="translate(0 0)"><g clip-path="url(#cell)">
+<path d="M62 70q31-11 59-7l50 -8 63 9-13 23-84-6-54-2Z" fill="url(#front)" stroke="#56717d" stroke-width="5"/>
+<path d="M71 41L124 27 182 29 248 47 236 57 177 49 120 45 60 53Z" fill="url(#surface)" stroke="#557180" stroke-width="4.5"/>
+<path d="M80 41L124 31 182 33 238 50" stroke="#f4e1c3" stroke-width="3" fill="none"/>
+<path d="M81 55q32-16 61-3m24 3q30-11 59-3" stroke="#527581" stroke-width="3" fill="none" opacity=".63"/>
+<path d="M110 35l17 14m167 -14 12 17m-43 -8 -13 18" stroke="#8d938a" stroke-width="3.5" fill="none"/>
+<path d="M85 43q-12-17 3-27m-10 20-21-12m27 14 15-23M214 47q5-13 20-12" stroke="#6d9f83" stroke-width="6" fill="none" stroke-linecap="round"/>
+</g></g>
+<g data-warship-landing="left-3" transform="translate(0 86)"><g clip-path="url(#cell)">
+<path d="M74 70q31-11 59-7l58 -8 63 9-13 23-84-6-54-2Z" fill="url(#front)" stroke="#56717d" stroke-width="5"/>
+<path d="M83 46L129 32 195 34 243 52 231 62 190 54 125 50 72 58Z" fill="url(#surface)" stroke="#557180" stroke-width="4.5"/>
+<path d="M92 46L129 36 195 38 233 55" stroke="#f4e1c3" stroke-width="3" fill="none"/>
+<path d="M93 60q32-16 61-3m24 3q30-11 59-3" stroke="#527581" stroke-width="3" fill="none" opacity=".63"/>
+<path d="M115 40l17 14m180 -14 12 17m-51 -8 -13 18" stroke="#8d938a" stroke-width="3.5" fill="none"/>
+<path d="M97 48q-12-17 3-27m-10 20-21-12m27 14 15-23M209 52q5-13 20-12" stroke="#6d9f83" stroke-width="6" fill="none" stroke-linecap="round"/>
+</g></g>
+<g data-warship-landing="left-2" transform="translate(0 172)"><g clip-path="url(#cell)">
+<path d="M59 70q31-11 59-7l42 -8 63 9-13 23-84-6-54-2Z" fill="url(#front)" stroke="#56717d" stroke-width="5"/>
+<path d="M68 43L137 29 187 31 255 49 243 59 182 51 133 47 57 55Z" fill="url(#surface)" stroke="#557180" stroke-width="4.5"/>
+<path d="M77 43L137 33 187 35 245 52" stroke="#f4e1c3" stroke-width="3" fill="none"/>
+<path d="M78 57q32-16 61-3m24 3q30-11 59-3" stroke="#527581" stroke-width="3" fill="none" opacity=".63"/>
+<path d="M123 37l17 14m172 -14 12 17m-35 -8 -13 18" stroke="#8d938a" stroke-width="3.5" fill="none"/>
+<path d="M82 45q-12-17 3-27m-10 20-21-12m27 14 15-23M221 49q5-13 20-12" stroke="#6d9f83" stroke-width="6" fill="none" stroke-linecap="round"/>
+</g></g>
+<g data-warship-landing="left-1" transform="translate(0 258)"><g clip-path="url(#cell)">
+<path d="M71 70q31-11 59-7l71 -8 63 9-13 23-84-6-54-2Z" fill="url(#front)" stroke="#56717d" stroke-width="5"/>
+<path d="M80 40L125 26 204 28 246 46 234 56 199 48 121 44 69 52Z" fill="url(#surface)" stroke="#557180" stroke-width="4.5"/>
+<path d="M89 40L125 30 204 32 236 49" stroke="#f4e1c3" stroke-width="3" fill="none"/>
+<path d="M90 54q32-16 61-3m24 3q30-11 59-3" stroke="#527581" stroke-width="3" fill="none" opacity=".63"/>
+<path d="M111 34l17 14m189 -14 12 17m-64 -8 -13 18" stroke="#8d938a" stroke-width="3.5" fill="none"/>
+<path d="M94 42q-12-17 3-27m-10 20-21-12m27 14 15-23M212 46q5-13 20-12" stroke="#6d9f83" stroke-width="6" fill="none" stroke-linecap="round"/>
+</g></g>
+</svg>

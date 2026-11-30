@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650" preserveAspectRatio="none" role="img" aria-label="Masses porteuses originales, racines et roche"><defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#274e67"/><stop offset=".53" stop-color="#a9c7b6"/><stop offset="1" stop-color="#f2d9a3"/></linearGradient>
+<linearGradient id="wood" x2=".8" y2="1"><stop stop-color="#a68a58"/><stop offset=".35" stop-color="#71573b"/><stop offset="1" stop-color="#363b31"/></linearGradient>
+<linearGradient id="top" x2="0" y2="1"><stop stop-color="#c3ad73"/><stop offset=".55" stop-color="#947b4e"/><stop offset="1" stop-color="#60583b"/></linearGradient>
+<linearGradient id="moss" x2="0" y2="1"><stop stop-color="#b2b96b"/><stop offset=".4" stop-color="#6b8951"/><stop offset="1" stop-color="#374e3f"/></linearGradient>
+<linearGradient id="stone" x2=".5" y2="1"><stop stop-color="#b6b7a1"/><stop offset=".55" stop-color="#727f77"/><stop offset="1" stop-color="#3d514d"/></linearGradient>
+<radialGradient id="haze"><stop stop-color="#f8eac0" stop-opacity=".8"/><stop offset="1" stop-color="#f8eac0" stop-opacity="0"/></radialGradient>
+</defs>
+<g stroke="#38493c" stroke-width="3" stroke-linejoin="round">
+<path d="M0 0H31L47 54 35 111 66 167 51 235 94 299 80 354 118 415 108 487 155 563 187 650H0Z" fill="url(#wood)"/>
+<path d="M0 96L30 67 49 121 35 172 0 193ZM0 251L52 221 79 277 67 325 0 347ZM0 391L83 360 110 419 95 474 0 495ZM0 554L116 515 155 575 172 631 0 650Z" fill="url(#stone)"/>
+<path d="M900 0H863L843 86 860 151 818 219 836 280 787 346 801 401 752 479 770 532 710 650H900Z" fill="url(#wood)"/>
+<path d="M900 118L860 91 846 151 861 197 900 214ZM900 267L833 236 813 292 827 331 900 357ZM900 407L800 369 781 418 800 468 900 491ZM900 557L768 512 754 559 725 623 900 650Z" fill="url(#stone)"/>
+<g fill="url(#moss)"><path d="M0 185L43 171 69 190 52 211 0 224ZM0 331L73 308 95 329 79 350 0 369ZM0 470L108 448 131 469 111 493 0 517ZM0 606L143 576 169 603 155 625 0 650Z"/><path d="M900 182L860 169 831 195 853 216 900 230ZM900 324L830 301 808 324 834 350 900 369ZM900 465L795 435 765 461 790 489 900 515ZM900 604L759 571 724 604 750 628 900 650Z"/></g>
+<g fill="none" stroke="#c5a571" opacity=".5" stroke-width="4"><path d="M17 40L25 149 13 221 45 316 31 387 71 486 52 558 92 638M885 37L873 126 887 237 854 336 868 427 824 519 846 583 804 649"/></g>
+<g fill="none" stroke="#4f6246" stroke-width="10"><path d="M12 207Q53 218 21 265M66 353Q91 365 58 404M112 493Q140 509 97 552M884 215Q851 241 879 274M832 351Q807 369 841 401M793 491Q763 509 804 556"/></g></g></svg>

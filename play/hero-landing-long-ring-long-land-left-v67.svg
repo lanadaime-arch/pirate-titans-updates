@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="60 0 240 344" preserveAspectRatio="none" role="img" aria-label="Long Ring Long Land, quatre mottes d'herbes distinctes left">
+<defs><clipPath id="cell"><rect width="360" height="86"/></clipPath><linearGradient id="turf" x2=".15" y2="1"><stop stop-color="#d5d799"/><stop offset=".45" stop-color="#8cab70"/><stop offset="1" stop-color="#94784e"/></linearGradient></defs>
+<!-- PT_LONG_RING_LANDINGS_V67 -->
+<g data-long-ring-landing="left-4" transform="translate(0 0)"><g clip-path="url(#cell)">
+<path d="M51 47q27 -20 58-10 37-24 84-7 51-15 96 8l-13 23q-46 6-86 1-47 8-84 1-33 2-55-6Z" fill="url(#turf)" stroke="#557957" stroke-width="6"/>
+<path d="M59 44q38-12 73-9 38-13 75-7t61 7" fill="none" stroke="#d4d38e" stroke-width="8" stroke-linecap="round"/>
+<path d="M70 63q23 6 48-1t50 1q24-8 54 1l26-4" fill="none" stroke="#675f45" stroke-width="4" opacity=".72"/>
+<path d="M92 65q-10 12-3 21m56-24q10 15 4 23m58-25q-6 15 5 24" stroke="#886f4b" stroke-width="5" fill="none"/>
+<path d="M90 39q-10-14-10-19m9 20q3-17 11-20m62 12q-9-13-9-19m7 19q8-14 20-17m38 16q-8-11-6-18" stroke="#769c61" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M109 49l12-3m60-5 12-4" stroke="#f4dfaa" stroke-width="4" opacity=".85"/>
+<path d="M248 51q12 2 25 0" stroke="#5f8067" stroke-width="4" fill="none"/>
+</g></g>
+<g data-long-ring-landing="left-3" transform="translate(0 86)"><g clip-path="url(#cell)">
+<path d="M59 47q30 -20 58-10 37-24 84-7 51-15 91 8l-13 23q-46 6-86 1-47 8-84 1-33 2-55-6Z" fill="url(#turf)" stroke="#557957" stroke-width="6"/>
+<path d="M67 44q38-12 73-9 38-13 75-7t56 7" fill="none" stroke="#d4d38e" stroke-width="8" stroke-linecap="round"/>
+<path d="M78 63q23 6 48-1t50 1q24-8 54 1l26-4" fill="none" stroke="#675f45" stroke-width="4" opacity=".72"/>
+<path d="M100 65q-10 12-3 21m56-24q10 15 4 23m58-25q-6 15 5 24" stroke="#886f4b" stroke-width="5" fill="none"/>
+<path d="M98 39q-10-14-10-19m9 20q3-17 11-20m62 12q-9-13-9-19m7 19q8-14 20-17m38 16q-8-11-6-18" stroke="#769c61" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M117 49l12-3m60-5 12-4" stroke="#f4dfaa" stroke-width="4" opacity=".85"/>
+<path d="M256 51q12 2 25 0" stroke="#5f8067" stroke-width="4" fill="none"/>
+</g></g>
+<g data-long-ring-landing="left-2" transform="translate(0 172)"><g clip-path="url(#cell)">
+<path d="M48 47q33 -20 58-10 37-24 84-7 51-15 103 8l-13 23q-46 6-86 1-47 8-84 1-33 2-55-6Z" fill="url(#turf)" stroke="#557957" stroke-width="6"/>
+<path d="M56 44q38-12 73-9 38-13 75-7t68 7" fill="none" stroke="#d4d38e" stroke-width="8" stroke-linecap="round"/>
+<path d="M67 63q23 6 48-1t50 1q24-8 54 1l26-4" fill="none" stroke="#675f45" stroke-width="4" opacity=".72"/>
+<path d="M89 65q-10 12-3 21m56-24q10 15 4 23m58-25q-6 15 5 24" stroke="#886f4b" stroke-width="5" fill="none"/>
+<path d="M87 39q-10-14-10-19m9 20q3-17 11-20m62 12q-9-13-9-19m7 19q8-14 20-17m38 16q-8-11-6-18" stroke="#769c61" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M106 49l12-3m60-5 12-4" stroke="#f4dfaa" stroke-width="4" opacity=".85"/>
+<path d="M245 51q12 2 25 0" stroke="#5f8067" stroke-width="4" fill="none"/>
+</g></g>
+<g data-long-ring-landing="left-1" transform="translate(0 258)"><g clip-path="url(#cell)">
+<path d="M55 47q36 -20 58-10 37-24 84-7 51-15 94 8l-13 23q-46 6-86 1-47 8-84 1-33 2-55-6Z" fill="url(#turf)" stroke="#557957" stroke-width="6"/>
+<path d="M63 44q38-12 73-9 38-13 75-7t59 7" fill="none" stroke="#d4d38e" stroke-width="8" stroke-linecap="round"/>
+<path d="M74 63q23 6 48-1t50 1q24-8 54 1l26-4" fill="none" stroke="#675f45" stroke-width="4" opacity=".72"/>
+<path d="M96 65q-10 12-3 21m56-24q10 15 4 23m58-25q-6 15 5 24" stroke="#886f4b" stroke-width="5" fill="none"/>
+<path d="M94 39q-10-14-10-19m9 20q3-17 11-20m62 12q-9-13-9-19m7 19q8-14 20-17m38 16q-8-11-6-18" stroke="#769c61" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M113 49l12-3m60-5 12-4" stroke="#f4dfaa" stroke-width="4" opacity=".85"/>
+<path d="M252 51q12 2 25 0" stroke="#5f8067" stroke-width="4" fill="none"/>
+</g></g>
+</svg>

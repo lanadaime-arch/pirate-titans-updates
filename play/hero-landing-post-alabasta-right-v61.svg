@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="60 0 240 344" preserveAspectRatio="none" role="img" aria-label="Post-Alabasta : quatre plates-formes de quai rocailleux aux pieds des héros">
+<defs><linearGradient id="top"><stop stop-color="#f5e2c2"/><stop offset=".5" stop-color="#b1a89c"/><stop offset="1" stop-color="#7d8d8e"/></linearGradient><linearGradient id="base"><stop stop-color="#8f958b"/><stop offset="1" stop-color="#4b5e6e"/></linearGradient><clipPath id="cell"><rect width="360" height="86"/></clipPath></defs>
+<!-- PT_POST_ALABASTA_LANDINGS_V61 : atlas 4x1 ; consoles visuellement différentes, aucun déplacement de personnage --><g data-post-alabasta-landing="right-4" transform="translate(0 0)"><g clip-path="url(#cell)">
+<path d="M67 68Q139 78 243 67L229 86H85Z" fill="url(#base)" stroke="#566977" stroke-width="5"/>
+<path d="M64 60L98 42Q166 35 208 47L251 57L234 73Q164 61 56 71Z" fill="url(#top)" stroke="#647178" stroke-width="5"/>
+<path d="M75 61L103 49Q165 42 209 54L241 62" fill="none" stroke="#ffeac2" stroke-width="5"/>
+<path d="M80 77l20 7m64 -12l-11 12M203 72l15 11" fill="none" stroke="#627884" stroke-width="4"/>
+<path d="M109 56l18 -3m33 7l16-4" fill="none" stroke="#a6a6a0" stroke-width="3"/><path d="M90 56q17-9 36-7m12 7 22-5m12 13 24-7" fill="none" stroke="#888e86" stroke-width="4"/>
+ <path d="M101 74l-6 10m70-15 11 15m29-15 2 9" fill="none" stroke="#d5caba" stroke-width="4"/>
+ <path d="M125 61l11 8 12-4m28-9 9 4" fill="none" stroke="#687a7d" stroke-width="3"/>
+ <path d="M215 62q16-9 24-4" stroke="#e9d6b5" stroke-width="3" fill="none"/></g></g><g data-post-alabasta-landing="right-3" transform="translate(0 86)"><g clip-path="url(#cell)">
+<path d="M82 68Q154 70 258 67L244 86H100Z" fill="url(#base)" stroke="#566977" stroke-width="5"/>
+<path d="M79 60L113 46Q181 38 223 47L266 57L249 73Q179 63 71 71Z" fill="url(#top)" stroke="#647178" stroke-width="5"/>
+<path d="M90 61L118 49Q180 44 224 54L256 62" fill="none" stroke="#ffeac2" stroke-width="5"/>
+<path d="M95 77l22 7m60 -12l-12 12M218 72l15 11" fill="none" stroke="#627884" stroke-width="4"/>
+<path d="M124 56l20 -3m30 7l16-4" fill="none" stroke="#a6a6a0" stroke-width="3"/><path d="M105 56q17-9 36-7m12 7 22-5m12 13 24-7" fill="none" stroke="#888e86" stroke-width="4"/>
+ <path d="M116 74l-6 10m70-15 11 15m29-15 2 9" fill="none" stroke="#d5caba" stroke-width="4"/>
+ <path d="M140 61l11 8 12-4m28-9 9 4" fill="none" stroke="#687a7d" stroke-width="3"/>
+ <path d="M230 62q16-9 24-4" stroke="#e9d6b5" stroke-width="3" fill="none"/></g></g><g data-post-alabasta-landing="right-2" transform="translate(0 172)"><g clip-path="url(#cell)">
+<path d="M59 68Q131 79 235 67L221 86H77Z" fill="url(#base)" stroke="#566977" stroke-width="5"/>
+<path d="M56 60L90 42Q158 41 200 47L243 57L226 73Q156 65 48 71Z" fill="url(#top)" stroke="#647178" stroke-width="5"/>
+<path d="M67 61L95 49Q157 46 201 54L233 62" fill="none" stroke="#ffeac2" stroke-width="5"/>
+<path d="M72 77l24 7m56 -12l-13 12M195 72l15 11" fill="none" stroke="#627884" stroke-width="4"/>
+<path d="M101 56l22 -3m27 7l16-4" fill="none" stroke="#a6a6a0" stroke-width="3"/><path d="M82 56q17-9 36-7m12 7 22-5m12 13 24-7" fill="none" stroke="#888e86" stroke-width="4"/>
+ <path d="M93 74l-6 10m70-15 11 15m29-15 2 9" fill="none" stroke="#d5caba" stroke-width="4"/>
+ <path d="M117 61l11 8 12-4m28-9 9 4" fill="none" stroke="#687a7d" stroke-width="3"/>
+ <path d="M207 62q16-9 24-4" stroke="#e9d6b5" stroke-width="3" fill="none"/></g></g><g data-post-alabasta-landing="right-1" transform="translate(0 258)"><g clip-path="url(#cell)">
+<path d="M76 68Q148 69 252 67L238 86H94Z" fill="url(#base)" stroke="#566977" stroke-width="5"/>
+<path d="M73 60L107 46Q175 35 217 47L260 57L243 73Q173 67 65 71Z" fill="url(#top)" stroke="#647178" stroke-width="5"/>
+<path d="M84 61L112 49Q174 48 218 54L250 62" fill="none" stroke="#ffeac2" stroke-width="5"/>
+<path d="M89 77l26 7m52 -12l-14 12M212 72l15 11" fill="none" stroke="#627884" stroke-width="4"/>
+<path d="M118 56l24 -3m24 7l16-4" fill="none" stroke="#a6a6a0" stroke-width="3"/><path d="M99 56q17-9 36-7m12 7 22-5m12 13 24-7" fill="none" stroke="#888e86" stroke-width="4"/>
+ <path d="M110 74l-6 10m70-15 11 15m29-15 2 9" fill="none" stroke="#d5caba" stroke-width="4"/>
+ <path d="M134 61l11 8 12-4m28-9 9 4" fill="none" stroke="#687a7d" stroke-width="3"/>
+ <path d="M224 62q16-9 24-4" stroke="#e9d6b5" stroke-width="3" fill="none"/></g></g></svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650" preserveAspectRatio="none" role="img" aria-label="Fondations côtières : pilotis de bois à gauche et roche naturelle à droite, sans étagères">
+<defs>
+  <linearGradient id="timber" x1="0" y1="0" x2="1" y2=".25">
+    <stop stop-color="#302e3d"/><stop offset=".28" stop-color="#695146"/><stop offset=".55" stop-color="#ae7954"/><stop offset=".8" stop-color="#79574a"/><stop offset="1" stop-color="#3c4148"/>
+  </linearGradient>
+  <linearGradient id="rock" x1="0" y1="0" x2="1" y2=".4">
+    <stop stop-color="#344b53"/><stop offset=".36" stop-color="#607773"/><stop offset=".69" stop-color="#9b9784"/><stop offset="1" stop-color="#465960"/>
+  </linearGradient>
+  <linearGradient id="edgeLight" x1="0" y1="0" x2=".8" y2="1">
+    <stop stop-color="#f4d4a0" stop-opacity=".83"/><stop offset="1" stop-color="#b3b9a0" stop-opacity=".14"/>
+  </linearGradient>
+  <pattern id="woodGrain" width="27" height="68" patternUnits="userSpaceOnUse">
+    <path d="M7 0Q17 18 8 37T6 68M20 4q-8 16 0 28t-4 25" stroke="#322f39" stroke-width="1.8" fill="none" opacity=".34"/>
+  </pattern>
+  <pattern id="slate" width="63" height="43" patternUnits="userSpaceOnUse">
+    <path d="M2 20q21-9 34 4t25-4M11 40l12-7m25-22 12 6" stroke="#263e46" stroke-width="2.5" fill="none" opacity=".34"/>
+  </pattern>
+</defs>
+<!-- PT_ROMANCE_DAWN_COASTAL_FOUNDATIONS_V24. UNIQUEMENT deux arêtes
+     verticales naturelles avec irrégularités, PAS quatre planchers superposés.
+     Le champ central reste transparent pour le combat et les fonds d'arc. -->
+<!-- PT_ROMANCE_DAWN_OPEN_COAST_V26 : deux minces racines de rive ajourees, sans murs, ni quatre étages. -->
+<!-- PT_ROMANCE_DAWN_SHORT_PILINGS_V27 : suppressions des trois grands pieux quasi parallèles à gauche ; supports inégaux et fragmentés. -->
+<!-- Rive gauche : pilotis ajoures d'un vieux debarcadere. -->
+<g data-coastal-foundation="left-wood-pilings">
+ <path d="M0 144L17 151L26 129L38 135L45 116L54 133L60 168L52 225L66 283L53 337L75 400L61 470L72 531L65 650H0Z" fill="url(#timber)" stroke="#354049" stroke-width="7" stroke-linejoin="round"/>
+ <path d="M0 144L17 151L26 129L38 135L45 116L54 133L60 168L52 225L66 283L53 337L75 400L61 470L72 531L65 650H0Z" fill="url(#woodGrain)" opacity=".75"/>
+ <!-- PT_ROMANCE_DAWN_SHORT_PILINGS_V27 : ni cloison de pieux, ni colonne identique à chaque niveau.
+      Une bitte courbe de ponton, un appui médian cassé, un sabot bas incomplet. -->
+ <path d="M24 173L43 158L57 275L53 386L75 528L69 650H47L51 531L38 393L37 269Z" fill="#514849" stroke="#2c3640" stroke-width="4" stroke-linejoin="round"/>
+ <path d="M30 175L41 165L48 270L45 379L65 522L61 640" fill="none" stroke="#d8b58a" stroke-width="3.7" opacity=".64" stroke-linecap="round"/>
+ <path d="M77 337L94 336L110 462L101 504L86 493L91 457Z" fill="#86644e" stroke="#363b42" stroke-width="4" stroke-linejoin="round"/>
+ <path d="M82 343L100 458L94 486" fill="none" stroke="#deb58a" stroke-width="2.8" opacity=".48"/>
+ <path d="M110 522L127 514L143 650H122Z" fill="#50484a" stroke="#323a41" stroke-width="4" stroke-linejoin="round"/>
+ <path d="M115 523L132 636" fill="none" stroke="#d4af85" stroke-width="2.8" opacity=".45"/>
+ <path d="M26 182L49 205M42 361L89 405" stroke="url(#edgeLight)" stroke-width="4" opacity=".37" fill="none"/>
+ <!-- Des arcs obliques, jamais des plateformes horizontales sous les personnages. -->
+ <path d="M27 223Q59 233 91 269M42 363L87 392L116 406M64 521Q78 555 128 585" fill="none" stroke="#3c373d" stroke-width="9" stroke-linecap="round" opacity=".77"/>
+ <path d="M29 224Q61 236 88 265M44 363L89 390L114 405M67 522Q81 552 125 582" fill="none" stroke="#c5a27f" stroke-width="2.7" opacity=".56"/>
+ <path d="M64 212q19 14 32-5m-11 160q26-16 35 9m-23 180q22-12 42 0" fill="none" stroke="#d9bd92" stroke-width="3" opacity=".7"/>
+ <circle cx="81" cy="224" r="5" fill="#d6b681" stroke="#46424a" stroke-width="2"/>
+ <circle cx="119" cy="401" r="5" fill="#d6b681" stroke="#46424a" stroke-width="2"/>
+</g>
+<!-- Rive droite : arete rocheuse etroite, ajouree, sans falaise pleine. -->
+<g data-coastal-foundation="right-rock-face">
+ <path d="M900 128L880 138L868 115L851 124L838 113L829 142L840 205L830 270L842 335L828 400L840 463L822 524L834 580L820 650H900Z" fill="url(#rock)" stroke="#364c53" stroke-width="7" stroke-linejoin="round"/>
+ <path d="M900 128L880 138L868 115L851 124L838 113L829 142L840 205L830 270L842 335L828 400L840 463L822 524L834 580L820 650H900Z" fill="url(#slate)" opacity=".95"/>
+ <!-- Pentes verticales et strates DIAGONALES : aucune dalle de 4 niveaux. -->
+ <path d="M842 129L813 216L823 303L792 375L803 488L777 610L766 650" fill="none" stroke="#cbbba0" stroke-width="9" opacity=".38" stroke-linecap="round"/>
+ <path d="M892 178L846 248L867 337L826 419L856 534L830 650" fill="none" stroke="#2c4650" stroke-width="13" opacity=".58"/>
+ <path d="M824 224L853 190L889 207M815 467L858 430L899 448" fill="none" stroke="#394e54" stroke-width="9" stroke-linejoin="round" opacity=".5"/>
+ <path d="M826 220L850 194M821 464L854 433" fill="none" stroke="#d4bda0" stroke-width="4" stroke-linecap="round" opacity=".56"/>
+ <path d="M810 194l15-18m-43 174 12-21m-39 165 16-20m-11 130 24-21" fill="none" stroke="#263f4a" stroke-width="4" opacity=".75"/>
+ <path d="M894 364l-22 23-30 4M886 603l-18-12-35 12" fill="none" stroke="#c0d1b9" stroke-width="5" opacity=".36"/>
+ <!-- Herbes et filets d'écume irréguliers à la base pour relier au quai. -->
+ <path d="M729 638q12-11 21 0t18-1m25 4q16-13 30-2t26 0" fill="none" stroke="#b9c9b3" stroke-width="4" opacity=".6"/>
+</g>
+</svg>

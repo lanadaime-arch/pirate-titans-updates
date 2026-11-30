@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650" preserveAspectRatio="none" role="img" aria-label="Retour à Sabaody, racines de mangrove à gauche, berge végétale à droite, centre transparent"><defs>
+<linearGradient id="stem" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#c3b494"/><stop offset=".38" stop-color="#827b69"/><stop offset="1" stop-color="#3b5c5c"/></linearGradient>
+<linearGradient id="root" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#90a98a"/><stop offset=".53" stop-color="#5a8b77"/><stop offset="1" stop-color="#2a6467"/></linearGradient>
+<linearGradient id="dock" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#e6cea7"/><stop offset=".52" stop-color="#ac9d7e"/><stop offset="1" stop-color="#617e77"/></linearGradient>
+</defs><!-- PT_RETURN_SABAODY_FORMATION_V84: rives asymétriques, pas de plateau central -->
+<g data-return-bank="left">
+<path d="M-30-20H88L103 56 79 137 113 201 77 279 124 347 95 414 120 477 87 568 112 678H-30Z" fill="url(#stem)" stroke="#4e6663" stroke-width="10" />
+<path d="M12 2l37 85-24 95 43 89-24 82 32 109-21 98m38-554-21 91 26 77-35 95 46 91-19 100" fill="none" stroke="#c4b28f" stroke-width="7" />
+<path d="M0 139l89 18m-79 103 98 17m-97 102 89 22m-92 101 99 22" fill="none" stroke="#52756e" stroke-width="8" />
+<path d="M27 77l46-30-19-24 32 13 15 36Z" fill="url(#root)" stroke="#548377" stroke-width="4" />
+<path d="M19 260l40-25-16-27 48 23 17 30Z" fill="url(#root)" stroke="#46786e" stroke-width="5" />
+</g>
+<g data-return-bank="right">
+<path d="M930-20H801L818 75 784 148 812 220 769 300 808 367 774 438 808 503 773 567 800 679H930Z" fill="url(#root)" stroke="#426968" stroke-width="10" />
+<path d="M853 0l-21 91 11 77-38 80 24 82-43 94 32 89-39 103m116-604-38 93 21 80-42 91 27 83-43 97 43 93" fill="none" stroke="#b7b091" stroke-width="8" />
+<path d="M891 127l-78 27m90 108-93 28m93 111-98 24m105 104-99 24" fill="none" stroke="#3b6b66" stroke-width="9" />
+<path d="M881 115l-43-40 24-20-47 4-29 38Z" fill="url(#stem)" stroke="#668474" stroke-width="5" />
+<path d="M902 330l-50-37 17-22-48 18-19 28Z" fill="url(#stem)" stroke="#62877d" stroke-width="5" />
+</g>
+<g data-return-bracket="left-4" transform="translate(-4 93)">
+<path d="M70 16L104 5 154 10 207 6 249 31 229 49 184 44 136 52 88 46Z" fill="url(#dock)" stroke="#597574" stroke-width="6" />
+<path d="M77 26l53 15 66-8 43 7" fill="none" stroke="#f1e0b8" stroke-width="5" />
+<path d="M75 37l69 60 45-60M91 45l69 67 69-70" fill="none" stroke="#55746b" stroke-width="12" />
+<path d="M82 37l60 61 47-60m-29 74 69-70" fill="none" stroke="#b8b996" stroke-width="4" />
+<path d="M91 11l8-29 22 3 15 26" fill="url(#root)" stroke="#528076" stroke-width="4" />
+<path d="M197 8l18-26 15 8 17 25" fill="url(#root)" stroke="#648577" stroke-width="4" />
+<path d="M93 29v20m41-20 2 22m38-22 0 18m40-18-2 21" fill="none" stroke="#728876" stroke-width="4" />
+<path d="M74 45l-11 15 18 11m160-24 10 13-13 15" fill="none" stroke="#49675f" stroke-width="5" />
+<path d="M103 52l19 8 29-5 28 7 25-5" fill="none" stroke="#8ea48a" stroke-width="4" />
+</g>
+<g data-return-bracket="right-4" transform="translate(3 93)">
+<path d="M833 10L793 1 755 14 712 11 660 30 679 47 727 42 783 52 833 43Z" fill="url(#root)" stroke="#49746b" stroke-width="6" />
+<path d="M827 21l-64 16-68-2" fill="none" stroke="#d8cfaa" stroke-width="5" />
+<path d="M838 37l-67 59-47-54M809 45l-64 65-70-66" fill="none" stroke="#456a62" stroke-width="13" />
+<path d="M830 36l-59 60-47-55m21 68-69-66" fill="none" stroke="#a8b398" stroke-width="4" />
+<path d="M805 8l-7-29-23-8-13 43" fill="url(#stem)" stroke="#51685e" stroke-width="5" />
+<path d="M713 12l-14-24-20 0-20 33" fill="url(#stem)" stroke="#587e70" stroke-width="4" />
+<path d="M814 29v21m-38-17 0 18m-39-16-3 18m-41-17-3 14" fill="none" stroke="#647f71" stroke-width="4" />
+<path d="M840 45l13 14-16 13m-168-26-14 13 12 14" fill="none" stroke="#578173" stroke-width="5" />
+<path d="M803 50l-20 9-31-7-31 6-26-6" fill="none" stroke="#93ae94" stroke-width="4" />
+</g>
+<g data-return-bracket="left-3" transform="translate(5 222)">
+<path d="M70 16L107 6 154 12 207 6 249 31 229 49 184 44 136 52 88 46Z" fill="url(#dock)" stroke="#597574" stroke-width="6" />
+<path d="M77 26l53 15 66-8 43 7" fill="none" stroke="#f1e0b8" stroke-width="5" />
+<path d="M75 37l69 60 45-60M91 45l69 67 69-70" fill="none" stroke="#55746b" stroke-width="12" />
+<path d="M82 37l60 61 47-60m-29 74 69-70" fill="none" stroke="#b8b996" stroke-width="4" />
+<path d="M91 11l8-29 22 3 15 26" fill="url(#root)" stroke="#528076" stroke-width="4" />
+<path d="M197 8l18-26 15 8 17 25" fill="url(#root)" stroke="#648577" stroke-width="4" />
+<path d="M93 29v20m41-20 2 22m38-22 0 18m40-18-2 21" fill="none" stroke="#728876" stroke-width="4" />
+<path d="M74 45l-11 15 18 11m160-24 10 13-13 15" fill="none" stroke="#49675f" stroke-width="5" />
+<path d="M103 52l19 8 29-5 28 7 25-5" fill="none" stroke="#8ea48a" stroke-width="4" />
+</g>
+<g data-return-bracket="right-3" transform="translate(-6 222)">
+<path d="M833 10L791 2 755 15 712 11 660 30 679 47 727 42 783 52 833 43Z" fill="url(#root)" stroke="#49746b" stroke-width="6" />
+<path d="M827 21l-64 16-68-2" fill="none" stroke="#d8cfaa" stroke-width="5" />
+<path d="M838 37l-67 59-47-54M809 45l-64 65-70-66" fill="none" stroke="#456a62" stroke-width="13" />
+<path d="M830 36l-59 60-47-55m21 68-69-66" fill="none" stroke="#a8b398" stroke-width="4" />
+<path d="M805 8l-7-29-23-8-13 43" fill="url(#stem)" stroke="#51685e" stroke-width="5" />
+<path d="M713 12l-14-24-20 0-20 33" fill="url(#stem)" stroke="#587e70" stroke-width="4" />
+<path d="M814 29v21m-38-17 0 18m-39-16-3 18m-41-17-3 14" fill="none" stroke="#647f71" stroke-width="4" />
+<path d="M840 45l13 14-16 13m-168-26-14 13 12 14" fill="none" stroke="#578173" stroke-width="5" />
+<path d="M803 50l-20 9-31-7-31 6-26-6" fill="none" stroke="#93ae94" stroke-width="4" />
+</g>
+<g data-return-bracket="left-2" transform="translate(-4 352)">
+<path d="M70 16L110 7 154 14 207 6 249 31 229 49 184 44 136 52 88 46Z" fill="url(#dock)" stroke="#597574" stroke-width="6" />
+<path d="M77 26l53 15 66-8 43 7" fill="none" stroke="#f1e0b8" stroke-width="5" />
+<path d="M75 37l69 60 45-60M91 45l69 67 69-70" fill="none" stroke="#55746b" stroke-width="12" />
+<path d="M82 37l60 61 47-60m-29 74 69-70" fill="none" stroke="#b8b996" stroke-width="4" />
+<path d="M91 11l8-29 22 3 15 26" fill="url(#root)" stroke="#528076" stroke-width="4" />
+<path d="M197 8l18-26 15 8 17 25" fill="url(#root)" stroke="#648577" stroke-width="4" />
+<path d="M93 29v20m41-20 2 22m38-22 0 18m40-18-2 21" fill="none" stroke="#728876" stroke-width="4" />
+<path d="M74 45l-11 15 18 11m160-24 10 13-13 15" fill="none" stroke="#49675f" stroke-width="5" />
+<path d="M103 52l19 8 29-5 28 7 25-5" fill="none" stroke="#8ea48a" stroke-width="4" />
+</g>
+<g data-return-bracket="right-2" transform="translate(3 352)">
+<path d="M833 10L789 3 755 16 712 11 660 30 679 47 727 42 783 52 833 43Z" fill="url(#root)" stroke="#49746b" stroke-width="6" />
+<path d="M827 21l-64 16-68-2" fill="none" stroke="#d8cfaa" stroke-width="5" />
+<path d="M838 37l-67 59-47-54M809 45l-64 65-70-66" fill="none" stroke="#456a62" stroke-width="13" />
+<path d="M830 36l-59 60-47-55m21 68-69-66" fill="none" stroke="#a8b398" stroke-width="4" />
+<path d="M805 8l-7-29-23-8-13 43" fill="url(#stem)" stroke="#51685e" stroke-width="5" />
+<path d="M713 12l-14-24-20 0-20 33" fill="url(#stem)" stroke="#587e70" stroke-width="4" />
+<path d="M814 29v21m-38-17 0 18m-39-16-3 18m-41-17-3 14" fill="none" stroke="#647f71" stroke-width="4" />
+<path d="M840 45l13 14-16 13m-168-26-14 13 12 14" fill="none" stroke="#578173" stroke-width="5" />
+<path d="M803 50l-20 9-31-7-31 6-26-6" fill="none" stroke="#93ae94" stroke-width="4" />
+</g>
+<g data-return-bracket="left-1" transform="translate(5 482)">
+<path d="M70 16L113 8 154 16 207 6 249 31 229 49 184 44 136 52 88 46Z" fill="url(#dock)" stroke="#597574" stroke-width="6" />
+<path d="M77 26l53 15 66-8 43 7" fill="none" stroke="#f1e0b8" stroke-width="5" />
+<path d="M75 37l69 60 45-60M91 45l69 67 69-70" fill="none" stroke="#55746b" stroke-width="12" />
+<path d="M82 37l60 61 47-60m-29 74 69-70" fill="none" stroke="#b8b996" stroke-width="4" />
+<path d="M91 11l8-29 22 3 15 26" fill="url(#root)" stroke="#528076" stroke-width="4" />
+<path d="M197 8l18-26 15 8 17 25" fill="url(#root)" stroke="#648577" stroke-width="4" />
+<path d="M93 29v20m41-20 2 22m38-22 0 18m40-18-2 21" fill="none" stroke="#728876" stroke-width="4" />
+<path d="M74 45l-11 15 18 11m160-24 10 13-13 15" fill="none" stroke="#49675f" stroke-width="5" />
+<path d="M103 52l19 8 29-5 28 7 25-5" fill="none" stroke="#8ea48a" stroke-width="4" />
+</g>
+<g data-return-bracket="right-1" transform="translate(-6 482)">
+<path d="M833 10L787 4 755 17 712 11 660 30 679 47 727 42 783 52 833 43Z" fill="url(#root)" stroke="#49746b" stroke-width="6" />
+<path d="M827 21l-64 16-68-2" fill="none" stroke="#d8cfaa" stroke-width="5" />
+<path d="M838 37l-67 59-47-54M809 45l-64 65-70-66" fill="none" stroke="#456a62" stroke-width="13" />
+<path d="M830 36l-59 60-47-55m21 68-69-66" fill="none" stroke="#a8b398" stroke-width="4" />
+<path d="M805 8l-7-29-23-8-13 43" fill="url(#stem)" stroke="#51685e" stroke-width="5" />
+<path d="M713 12l-14-24-20 0-20 33" fill="url(#stem)" stroke="#587e70" stroke-width="4" />
+<path d="M814 29v21m-38-17 0 18m-39-16-3 18m-41-17-3 14" fill="none" stroke="#647f71" stroke-width="4" />
+<path d="M840 45l13 14-16 13m-168-26-14 13 12 14" fill="none" stroke="#578173" stroke-width="5" />
+<path d="M803 50l-20 9-31-7-31 6-26-6" fill="none" stroke="#93ae94" stroke-width="4" />
+</g></svg>

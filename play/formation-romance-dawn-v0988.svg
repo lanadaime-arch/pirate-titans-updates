@@ -1,0 +1,523 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650" preserveAspectRatio="none" role="img" aria-label="Romance Dawn: maisons de village maritime et charpentes de passerelles portant les héros">
+<defs>
+<linearGradient id="shoreWall" x1="0" y1="0" x2=".83" y2="1"><stop stop-color="#f4dfbc"/><stop offset=".38" stop-color="#c5b8a2"/><stop offset=".74" stop-color="#928f86"/><stop offset="1" stop-color="#525e68"/></linearGradient>
+<linearGradient id="warmWood" x1="0" y1="0" x2=".86" y2="1"><stop stop-color="#f8d19c"/><stop offset=".23" stop-color="#c28b64"/><stop offset=".64" stop-color="#825846"/><stop offset="1" stop-color="#3e3641"/></linearGradient>
+<linearGradient id="weatherWood" x1="0" y1="0" x2=".75" y2="1"><stop stop-color="#bcaa86"/><stop offset=".4" stop-color="#6f6e67"/><stop offset="1" stop-color="#364757"/></linearGradient>
+<linearGradient id="terraRoof" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#f9ce96"/><stop offset=".21" stop-color="#c88160"/><stop offset=".73" stop-color="#88505a"/><stop offset="1" stop-color="#403948"/></linearGradient>
+<linearGradient id="sailCloth" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#fff7e1"/><stop offset=".45" stop-color="#dacfb8"/><stop offset="1" stop-color="#9caeaa"/></linearGradient>
+<pattern id="wallGrain" width="67" height="48" patternUnits="userSpaceOnUse"><path d="M5 14q23-8 50-4M13 38q16-7 38-2" fill="none" stroke="#f4e5ca" stroke-width="2" opacity=".18"/><path d="M28 14l12-2M41 35l16-4" stroke="#68787b" opacity=".18" stroke-width="2"/></pattern>
+<pattern id="plankLines" width="38" height="64" patternUnits="userSpaceOnUse"><path d="M0 0V64M2 0V64M19 9q9 14 0 23m5 13q-6 12-3 18" fill="none" stroke="#e2b78b" stroke-width="2.1" opacity=".31"/></pattern>
+<pattern id="roofShingles" width="36" height="21" patternUnits="userSpaceOnUse"><path d="M1 7q9 8 18 0t18 0M-14 17q9 8 18 0t18 0t18 0" fill="none" stroke="#503d4b" stroke-width="2" opacity=".31"/></pattern>
+<!-- Matiere irreguliere, claire a petite echelle, sans bruit GPU. -->
+<pattern id="saltPlaster" width="117" height="101" patternUnits="userSpaceOnUse">
+ <path d="M8 13q17-10 32-3M76 29q11-3 22-12M25 81q17-8 27-4M85 92l18-7" stroke="#fff7da" stroke-width="4" fill="none" opacity=".16"/>
+ <path d="M12 40q9 7 20 1m37 15q15 9 29 0M38 97l13-9" stroke="#516a68" stroke-width="2.5" fill="none" opacity=".15"/>
+ <path d="M60 10l6 12-5 9M15 72l7-5 10 8" stroke="#806f65" stroke-width="2" fill="none" opacity=".21"/>
+ <circle cx="94" cy="72" r="3" fill="#f9dfb6" opacity=".16"/>
+</pattern>
+<linearGradient id="eavesShade" x1="0" y1="0" x2=".14" y2="1">
+ <stop stop-color="#302f40" stop-opacity=".62"/>
+ <stop offset=".46" stop-color="#52464b" stop-opacity=".22"/>
+ <stop offset="1" stop-color="#473948" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="sailShade" x1="0" y1="0" x2="1" y2=".8">
+ <stop stop-color="#fff0c4"/><stop offset=".46" stop-color="#c5ab86"/><stop offset="1" stop-color="#757c76"/>
+</linearGradient>
+</defs>
+<!-- Silhouette decoupee : cheminee en briques et lucarne de pecheur. -->
+<path d="M28 179L27 112L61 107L67 174Z" fill="#986957" stroke="#4e4650" stroke-width="7"/>
+<path d="M22 113L65 106L67 118L23 127Z" fill="#e6b582" stroke="#554650" stroke-width="4"/>
+<path d="M34 143l23-5m-23 23l26-4m-12-43l3 28" stroke="#edbf93" stroke-width="3.5" opacity=".6"/>
+<!-- A gauche, maison de pêcheurs en torchis et charpente continue. -->
+<path d="M-20 206Q17 180 73 191L137 189L199 211L209 315L188 344L205 428L182 460L199 535L217 650H-18Z" fill="url(#shoreWall)" stroke="#505965" stroke-width="8"/>
+<path d="M-12 225L137 202L195 222L200 319L181 349L198 426L175 453L192 533L204 651H-9Z" fill="url(#wallGrain)"/>
+<path d="M-12 225L137 202L195 222L200 319L181 349L198 426L175 453L192 533L204 651H-9Z" fill="url(#saltPlaster)" opacity=".85"/>
+<path d="M-5 225L193 222L192 272L-5 280Z" fill="url(#eavesShade)" opacity=".8"/>
+<path d="M-15 201L49 151L140 149L212 208L190 224L126 175L47 176L-14 227Z" fill="url(#terraRoof)" stroke="#533f4e" stroke-width="8" stroke-linejoin="round"/>
+<path d="M-12 201L49 151L140 149L212 208L190 224L126 175L47 176L-14 227Z" fill="url(#roofShingles)" opacity=".85"/>
+<path d="M12 196L57 157L131 158L189 203" fill="none" stroke="#fbe7b4" stroke-width="3.8" opacity=".82"/>
+<path d="M3 206l27-10m26-23 28-4m18 1 30 2m24 7 28 16" stroke="#6f4c50" stroke-width="4" opacity=".52"/>
+<path d="M31 196l24-16m11 12 19-10m37 1 23 12m20 4 14 6" stroke="#e8a777" stroke-width="3" opacity=".77"/>
+<path d="M-17 216L48 164L133 162L210 216" fill="none" stroke="#ffe0a9" stroke-width="4.2" opacity=".82"/>
+<path d="M16 222L11 650M114 198L116 650M186 217L193 650" stroke="#493d45" stroke-width="15" fill="none"/>
+<path d="M21 228L19 648M119 206L120 648M190 232L195 648" stroke="#deae7c" stroke-width="4" fill="none" opacity=".62"/>
+<!-- PT_ROMANCE_DAWN_BROKEN_FACADE_RHYTHM_V20 : conserver le relief mural,
+     mais supprimer les trois faux planchers répétitifs V10 derrière les héros.
+     Les consoles de pose restent dessinées séparément dans les atlas V17. -->
+<path data-romance-facade="left-discontinuous-bracing-v20" d="M-4 309L37 292L72 310L91 335M145 443L172 413L200 407M8 561L50 548L77 572" stroke="#4a414b" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".56"/>
+<path d="M6 300L34 293L64 308M150 434L170 416M19 557L43 550" stroke="#ffdfaa" stroke-width="2.9" fill="none" opacity=".45"/>
+<!-- Volets et vitrages réels, enfoncés dans la façade et à petits carreaux. -->
+<g fill="#3c6470" stroke="#f6e3bd" stroke-width="6">
+<path d="M32 269v-35q0-18 20-18t20 18v35Z"/><path d="M125 269v-35q0-18 20-18t20 18v35Z"/>
+<path d="M29 401v-45q0-19 21-19t21 19v45Z"/><path d="M126 401v-45q0-19 21-19t21 19v45Z"/>
+<path d="M30 529v-43q0-19 21-19t21 19v43Z"/><path d="M126 529v-43q0-19 21-19t21 19v43Z"/>
+<path d="M48 645v-41q0-24 28-24t28 24v41Z"/>
+</g>
+<g stroke="#efce99" stroke-width="3" opacity=".72">
+<path d="M51 224v41M31 244h41M145 224v41m-20-20h40M50 341v55m-21-31h42M147 341v55m-21-31h42M51 472v53m-22-26h43M147 472v53m-21-26h42"/>
+</g>
+<!-- Petites volets et patine : elements de village, pas de faux personnages. -->
+<g fill="#765a56" stroke="#423f4a" stroke-width="3">
+ <path d="M25 347l-15 8v46l15-7Z"/><path d="M79 349l15-5 1 51-16 3Z"/>
+ <path d="M118 485l-14 7v39l15-5Z"/><path d="M171 488l15-2v40l-15 4Z"/>
+</g>
+<g stroke="#d3a57b" stroke-width="2.7" fill="none" opacity=".76">
+ <path d="M17 361l2 34M85 357l3 34M111 500l2 25M177 499l2 26"/>
+ <path d="M12 377l11-5M81 377l12-3m11 139 14-4m54 3 13-4"/>
+</g>
+<path d="M0 429Q34 418 69 426T141 423Q176 419 202 426" fill="none" stroke="#433f4a" stroke-width="10" opacity=".18"/>
+<path d="M9 557q20-6 36 5m38 10q14-10 33-1m39 15q11-8 25-5" fill="none" stroke="#5b7168" stroke-width="4" opacity=".36"/>
+<path d="M152 192v-22l19-2 1 26m-11-24 10-12" fill="none" stroke="#6c514f" stroke-width="5"/>
+<path d="M155 161l41-6-2 27-39 5Z" fill="#4e7280" stroke="#443e4b" stroke-width="4"/>
+<path d="M163 168h25m-24 8h18" stroke="#e9d2aa" stroke-width="2.5"/>
+<!-- Pêche: filets, flotteurs, panneau et lanterne; hors du centre de combat. -->
+<path d="M6 252Q36 294 15 338Q-3 359 13 389M154 280Q193 321 174 381" fill="none" stroke="#f0d4a8" stroke-width="4" opacity=".75"/>
+<g stroke="#e4c7a0" stroke-width="2" opacity=".42">
+<path d="M7 277l34 62M5 296l30 45M4 317l19 25M23 276L4 315M40 286L4 345M19 320l-18 25"/>
+</g>
+<path d="M43 193L99 189L111 228L44 231Z" fill="#4a6671" stroke="#d1bd91" stroke-width="5"/>
+<path d="M53 204H99M60 216h27" stroke="#f6e8c6" stroke-width="3.5"/>
+<path d="M118 291h44m-17-7v41" stroke="#6d4a42" stroke-width="5"/>
+<path d="M129 309h32v27h-32Z" fill="#eac37d" stroke="#694e46" stroke-width="5"/>
+<path d="M141 313h7m-3-7v21" stroke="#fff3ca" stroke-width="2"/>
+<g fill="#af5d52" stroke="#563d43" stroke-width="2.5"><circle cx="10" cy="344" r="9"/><circle cx="35" cy="353" r="8"/><circle cx="24" cy="365" r="7"/></g>
+
+<!-- PT_ROMANCE_DAWN_ASYMMETRIC_SILHOUETTES_V7 : un appentis de pêcheur
+     en retrait, non un quatrième étage répétitif. Sous les vraies consoles. -->
+<g data-romance-detail="left-lean-to" stroke-linejoin="round" opacity=".83">
+ <path d="M-13 539L61 515L124 536L130 654H-13Z" fill="url(#weatherWood)" stroke="#414651" stroke-width="6"/>
+ <path d="M-13 541L61 499L146 527L134 549L61 521L-13 563Z" fill="url(#terraRoof)" stroke="#473d49" stroke-width="7"/>
+ <path d="M-8 546L64 511L135 533" stroke="#ffe0a9" stroke-width="3.8" opacity=".77" fill="none"/>
+ <path d="M6 553l5 91m38-123 4 131m54-113 4 111" stroke="#d4a77d" stroke-width="4" opacity=".73"/>
+ <path d="M19 573l30-3 2 61-31 4Z" fill="#395c68" stroke="#f3d7a6" stroke-width="4"/>
+ <path d="M21 584l26-3m-25 20 26-4m-14-24 2 56" stroke="#d1b38e" stroke-width="2.8" opacity=".7"/>
+ <path d="M76 568l31-1 6 48-35 4Z" fill="#665f5c" stroke="#b69876" stroke-width="4"/>
+ <path d="M80 581l29-2m-28 17 29-3m-27-20 2 40" stroke="#efc994" stroke-width="2.6" opacity=".58"/>
+</g>
+<!-- PT_ROMANCE_DAWN_COASTAL_MASSING_V8 : galerie de séchage décalée,
+     adossée à la maison de gauche, sous le palier des vrais héros. -->
+<g data-romance-detail="left-drying-gallery" stroke-linejoin="round" opacity=".83">
+ <path d="M-15 395L13 379L97 369L112 399L107 486L-16 498Z"
+       fill="url(#weatherWood)" stroke="#404854" stroke-width="6"/>
+ <path d="M-20 397L8 355L75 345L125 387L107 402L72 365L16 374L-15 414Z"
+       fill="url(#terraRoof)" stroke="#4e4050" stroke-width="7"/>
+ <path d="M-9 395L15 366L73 357L111 389"
+       stroke="#ffe4b0" stroke-width="3.4" fill="none" opacity=".79"/>
+ <path d="M11 399L15 483M93 396l3 87" stroke="#dcb081" stroke-width="7" opacity=".76"/>
+ <path d="M22 416l23-6 1 57-25 6Z" fill="#365966" stroke="#efd3a9" stroke-width="4"/>
+ <path d="M60 408l28-7 2 59-30 10Z" fill="#465b60" stroke="#efd3a9" stroke-width="4"/>
+ <path d="M24 429l21-5m16-1 27-7M23 451l22-6m15-1 28-7"
+       stroke="#d7c19a" stroke-width="2.5" fill="none" opacity=".74"/>
+ <path d="M15 477Q55 488 95 469M14 485Q48 497 98 481"
+       stroke="#d4b98d" stroke-width="3" fill="none" opacity=".71"/>
+ <path d="M17 480l17 10m3-7 14 10m2-10 17 9m5-16 17 10"
+       stroke="#c8b388" stroke-width="1.8" fill="none" opacity=".65"/>
+</g>
+<!-- PT_ROMANCE_DAWN_STRUCTURAL_MASSING_V10: a real offset boathouse breaks the
+     continuous left facade behind the fixed hero decks; no extra character. -->
+<g data-romance-structure="left-offset-boathouse" stroke-linejoin="round" opacity=".83">
+ <path d="M132 378L158 351L200 358L214 414L187 446L139 430Z" fill="url(#weatherWood)" stroke="#424853" stroke-width="7"/>
+ <path d="M125 374L159 326L202 336L224 367L210 384L166 354L140 393Z" fill="url(#terraRoof)" stroke="#4b404d" stroke-width="7"/>
+ <path d="M135 373L159 334L199 344L213 366" fill="none" stroke="#f5d7a7" stroke-width="4" opacity=".78"/>
+ <path d="M153 394L178 383L181 423L153 433Z" fill="#365864" stroke="#d7bd92" stroke-width="5"/>
+ <path d="M151 423L181 414M165 392L165 426" fill="none" stroke="#b79e7e" stroke-width="3"/>
+ <path d="M190 381L200 384L201 421L190 432Z" fill="url(#warmWood)" stroke="#48414a" stroke-width="4"/>
+</g>
+<!-- PT_ROMANCE_DAWN_CANTILEVER_MASSING_V11 : huit consoles de profils differents, rattachees aux facades, aucune hitbox deplacee. -->
+<!-- Quatre appuis diagonaux du quai GAUCHE : bois relié physiquement à la maison. -->
+<!-- PT_ROMANCE_DAWN_ARCHITECTURAL_DEPTH_V13: ancienne serrurerie V9 derriere les nouveaux volumes V12.
+     Les appuis V12 restent au premier plan des facades, sans masquer les huit emplacements. -->
+<g data-quay-detail="asymmetric-braces" data-structural-revision="v9-coastal-corbel" stroke-linejoin="round" opacity=".28">
+ <!-- PT_ROMANCE_DAWN_DOCK_JOINERY_V9 : quatre types de consoles au lieu
+      de triangles clones par palier. Les pontons et les slots ne bougent pas. -->
+ <!-- Pêcheurs : cintre de soutien sous le quai supérieur. -->
+ <path d="M190 248Q179 284 151 306L137 299Q159 272 164 251Z"
+       fill="url(#weatherWood)" stroke="#453e48" stroke-width="5"/>
+ <path d="M180 258Q169 285 146 301" stroke="#f2d4a5" stroke-width="3.2" fill="none" opacity=".7"/>
+ <!-- Palier moyen : tenon vertical et écharpe courte, non un X. -->
+ <path d="M130 388l21-6-4 59-18 8Z" fill="url(#warmWood)" stroke="#49404a" stroke-width="5"/>
+ <path d="M139 391q26 6 48 18l-8 15q-18-13-40-15Z" fill="url(#weatherWood)" stroke="#49404a" stroke-width="4"/>
+ <path d="M136 397l3 39m8-31 29 12" stroke="#f3d19d" stroke-width="2.7" opacity=".64"/>
+ <!-- Palier bas : deux jambes de bois, posées sur la façade. -->
+ <path d="M156 503l15-3-7 60-16 4Z" fill="url(#weatherWood)" stroke="#443e48" stroke-width="5"/>
+ <path d="M170 504l22-5-8 54-19 5Z" fill="url(#warmWood)" stroke="#443e48" stroke-width="5"/>
+ <path d="M159 514l-6 39m25-43-5 36" stroke="#f5d6ac" stroke-width="3" opacity=".69"/>
+ <!-- Maison du maître de port : pied cintré en pierre et bois. -->
+ <path d="M690 239Q716 266 744 298L758 289Q733 252 720 238Z"
+       fill="url(#warmWood)" stroke="#49414a" stroke-width="5"/>
+ <path d="M702 243Q720 264 749 290" fill="none" stroke="#ecd3a9" stroke-width="3.2" opacity=".71"/>
+ <!-- Niveau atelier : courte potence avec sabot et rivets. -->
+ <path d="M750 374l-22-7 4 66 18 5Z" fill="url(#weatherWood)" stroke="#47414b" stroke-width="5"/>
+ <path d="M742 389q-27 6-51 30l8 12q26-19 45-23Z" fill="url(#warmWood)" stroke="#47414b" stroke-width="4"/>
+ <path d="M737 380l5 44m-36-2 28-21" stroke="#f5d4a5" stroke-width="2.7" opacity=".65"/>
+ <!-- Niveau inférieur : semelle doublée, sans traverser la vue centrale. -->
+ <path d="M709 491l17 4 8 64-19-6Z" fill="url(#weatherWood)" stroke="#453d47" stroke-width="5"/>
+ <path d="M733 500l16 4 6 57-19-5Z" fill="url(#warmWood)" stroke="#453d47" stroke-width="5"/>
+ <path d="M718 503l8 45m14-36 5 39" stroke="#f8d7a4" stroke-width="3" opacity=".68"/>
+ <g fill="#dec495" stroke="#594a4c" stroke-width="2.4">
+  <circle cx="145" cy="392" r="4"/><circle cx="167" cy="512" r="4"/>
+  <circle cx="743" cy="386" r="4"/><circle cx="723" cy="508" r="4"/>
+ </g>
+</g>
+
+<!-- PT_ROMANCE_DAWN_ARCHITECTURAL_MASSES_V12: a true slipway below the
+     fisher balconies, not another stack of four identical platform arms. -->
+<g data-romance-architecture="left-boathouse-slipway" stroke-linejoin="round">
+ <path d="M81 479L106 413L153 373L207 391L226 445L209 650H87Z"
+       fill="url(#weatherWood)" stroke="#3c4851" stroke-width="8"/>
+ <path d="M87 433L148 343L196 353L239 410L220 430L178 384L150 370L105 462Z"
+       fill="url(#terraRoof)" stroke="#4b3e4b" stroke-width="8"/>
+ <path d="M94 431L149 356L190 365L224 414" fill="none"
+       stroke="#f5ce97" stroke-width="4.5" opacity=".86"/>
+ <path d="M107 468L150 410L193 418L200 649H107Z"
+       fill="url(#plankLines)" opacity=".6"/>
+ <path d="M138 648L138 554Q138 525 169 521Q199 525 197 555L196 649Z"
+       fill="#334a50" stroke="#e0be91" stroke-width="7"/>
+ <path d="M148 644L149 557Q153 535 170 534M173 531L174 645"
+       fill="none" stroke="#9d8f77" stroke-width="4.2" opacity=".72"/>
+ <path d="M94 592L123 582L203 594L230 584L221 622L195 644L108 650L88 634Z"
+       fill="url(#warmWood)" stroke="#4b3d43" stroke-width="6"/>
+ <path d="M97 599Q165 610 224 594M100 628L213 613M116 589L119 640M184 596L185 639"
+       fill="none" stroke="#f1c895" stroke-width="3.8" opacity=".63"/>
+</g>
+<!-- PT_ROMANCE_DAWN_INTEGRATED_MASSING_V15 : un atelier de cale et son ossature
+     forment une silhouette continue derriere les pontons, sans huit plateaux flottants.
+     Les pieds, la position et les hitboxes des heros restent inchanges. -->
+<g data-romance-architecture="left-integrated-boathouse-v15" stroke-linejoin="round" opacity=".58">
+ <path d="M188 257L208 252L211 330L199 376L223 425L205 496L223 560L217 649L183 649L189 558L176 496L186 428L179 368Z"
+       fill="url(#weatherWood)" stroke="#41454d" stroke-width="7" opacity=".92"/>
+ <path d="M183 264L196 264L197 369L188 414L194 494L190 557L195 640"
+       stroke="#f1d1a0" stroke-width="4.2" fill="none" opacity=".57"/>
+ <path d="M122 376L164 341L196 349L213 373L194 386L164 362L134 398Z"
+       fill="url(#terraRoof)" stroke="#4d414d" stroke-width="6.5"/>
+ <path d="M126 374L165 352L195 358" fill="none" stroke="#f8dbac" stroke-width="3.5" opacity=".76"/>
+ <path d="M139 405Q174 399 189 419L191 472Q168 485 143 472Z"
+       fill="#536a68" stroke="#423f49" stroke-width="5" opacity=".87"/>
+ <path d="M149 410L149 470M170 406L174 477M147 447L190 440"
+       fill="none" stroke="#e4c69d" stroke-width="3" opacity=".73"/>
+ <path d="M181 477Q207 514 211 561L197 574Q191 526 170 503Z"
+       fill="url(#warmWood)" stroke="#443f49" stroke-width="5.5"/>
+ <path d="M189 542L216 554L201 582L177 569Z"
+       fill="url(#weatherWood)" stroke="#493e47" stroke-width="5"/>
+</g>
+<!-- V12: four DIFFERENT physical anchors with continuous house/slipway
+     support, retaining the exact hero-deck and feet coordinates in CSS. -->
+<g data-romance-support="left-port-varied" stroke-linejoin="round" opacity=".12">
+ <path d="M108 259L160 235L220 230L223 246L169 257L120 287Z"
+       fill="url(#warmWood)" stroke="#453a44" stroke-width="6"/>
+ <path d="M112 261L176 300L162 315L103 282Z"
+       fill="url(#weatherWood)" stroke="#453a44" stroke-width="5"/>
+ <path d="M112 390L179 358L224 359L225 381L176 383L123 416Z"
+       fill="url(#warmWood)" stroke="#473d47" stroke-width="6"/>
+ <path d="M158 374L178 386L153 437L137 428Z"
+       fill="url(#weatherWood)" stroke="#443f49" stroke-width="5"/>
+ <path d="M115 506Q161 494 211 483L228 506L177 517L124 541Z"
+       fill="url(#warmWood)" stroke="#453c45" stroke-width="6"/>
+ <path d="M132 525Q168 550 185 575L170 587Q148 557 111 540Z"
+       fill="url(#weatherWood)" stroke="#453c45" stroke-width="5"/>
+ <path d="M110 631L168 604L220 602L230 621L172 632L112 650Z"
+       fill="url(#warmWood)" stroke="#4b404a" stroke-width="6"/>
+ <path d="M131 632L155 638L159 648L112 650Z"
+       fill="url(#weatherWood)" stroke="#453f47" stroke-width="5"/>
+</g>
+<!-- PT_ROMANCE_DAWN_CONTINUOUS_FRONTS_V17 : ossature de cale verticale,
+     elle absorbe les quatre grands supports anciens sans déplacer les appuis. -->
+<g data-romance-architecture="left-vertical-harbour-front-v17" stroke-linejoin="round">
+ <path d="M150 244Q182 232 217 248L229 313L218 375L232 426L217 487L234 558L226 650L144 650L157 570L143 500L160 439L144 373L155 311Z" fill="url(#weatherWood)" stroke="#3f4650" stroke-width="7"/>
+ <path d="M163 257L185 249L197 251L200 329L190 375L203 432L191 492L205 557L200 646" fill="none" stroke="#dfba91" stroke-width="5" opacity=".61"/>
+ <path d="M205 254L220 263L222 310L211 374L225 424L207 482L222 564L215 647" fill="none" stroke="#343c48" stroke-width="9" opacity=".6"/>
+ <path d="M156 310L166 287L188 282L199 298L195 342L165 347Z" fill="#364f5a" stroke="#d5b48b" stroke-width="4.3"/>
+ <path d="M161 456Q166 419 186 413L202 436L197 489L166 490Z" fill="#385660" stroke="#e2c29a" stroke-width="5"/>
+ <path d="M169 593L174 547L196 539L206 593L198 642L164 646Z" fill="#364b53" stroke="#d2b18a" stroke-width="4.5"/>
+ <path d="M165 288l-4 52m8 78 2 66m6 65-3 90" stroke="#e8d1a7" stroke-width="2.8" opacity=".56"/>
+ <path d="M139 299L166 269L191 276L216 292L198 303L183 288L167 292L149 323Z" fill="url(#terraRoof)" stroke="#4b3f49" stroke-width="5.5"/>
+ <path d="M147 302l20-27 24 4m-42 161 24-16 22 2m-34 111 34-7" stroke="#f0d4a5" stroke-width="3.3" opacity=".7" fill="none"/>
+ <path d="M138 372Q175 352 210 368L209 380Q171 372 146 400Z" fill="url(#warmWood)" stroke="#4b434b" stroke-width="4"/>
+ <path d="M149 499L179 475L206 488L215 510L188 505L158 526Z" fill="url(#weatherWood)" stroke="#43434e" stroke-width="4.5"/>
+</g>
+<!-- PT_ROMANCE_DAWN_HIERARCHY_CLEANUP_V19 : anciennes consoles V9/V12 et
+     doublages architecturaux V15/V18 attenues, silhouettes V17 au premier plan.
+     Pas de changement DOM, 8 ancrages, pieds, PV ou interaction. -->
+<!-- PT_ROMANCE_DAWN_BROKEN_FACADE_RHYTHM_V18 : les 4 filets lumineux
+     superposes ont ete retires. Volume de sechoir en retrait, toiture oblique
+     et un seul grand pan vertical, sans nouvelle plateforme ni faux heros. -->
+<g data-romance-massing="left-offset-drying-loft-v18" stroke-linejoin="round" opacity=".58">
+ <path d="M91 416L132 365L171 377L192 416L178 435L148 399L116 453Z"
+       fill="url(#terraRoof)" stroke="#483e49" stroke-width="6.2"/>
+ <path d="M102 442L141 401L176 438L176 519L154 561L104 550L113 490Z"
+       fill="url(#weatherWood)" stroke="#46505a" stroke-width="5.5"/>
+ <path d="M118 451L143 420L159 444L153 491L117 508Z"
+       fill="#3c5962" stroke="#e2bc8d" stroke-width="4.3"/>
+ <path d="M107 420L134 376L170 386M108 546L154 554L168 522"
+       fill="none" stroke="#ebc997" stroke-width="3.5" opacity=".69"/>
+ <path d="M123 467L149 452M128 485L150 475M118 519L155 522"
+       fill="none" stroke="#8da49c" stroke-width="2.7" opacity=".67"/>
+</g>
+<!-- A droite, maison du maître de port sur une jetée en pierre et bois. -->
+<path d="M702 202L757 188L810 194L854 179L920 206V655H706L700 581L684 536L712 453L704 397L724 334L702 308Z" fill="url(#shoreWall)" stroke="#4e5d64" stroke-width="8"/>
+<path d="M726 212L760 198L805 205L854 192L915 216V655H726L727 578L711 537L738 454L727 397L742 334L726 315Z" fill="url(#wallGrain)"/>
+<path d="M726 212L760 198L805 205L854 192L915 216V655H726L727 578L711 537L738 454L727 397L742 334L726 315Z" fill="url(#saltPlaster)" opacity=".8"/>
+<path d="M727 214L918 215L918 267L729 272Z" fill="url(#eavesShade)" opacity=".72"/>
+<path d="M692 206L740 151L827 134L908 162L925 212L885 194L816 160L749 179L714 227Z" fill="url(#terraRoof)" stroke="#504353" stroke-width="9" stroke-linejoin="round"/>
+<path d="M692 206L740 151L827 134L908 162L925 212L885 194L816 160L749 179L714 227Z" fill="url(#roofShingles)"/>
+<path d="M711 207L747 161L827 144L904 174" fill="none" stroke="#ffe4b0" stroke-width="3.7" opacity=".84"/>
+<path d="M758 162l35-10m27-6 30 4m23 12 23 17m-165 34 21-14m72-22 24 6" fill="none" stroke="#704c53" stroke-width="4.2" opacity=".51"/>
+<path d="M730 204l26-17m26-7 30-8m38 5 25 13" fill="none" stroke="#f0b37f" stroke-width="3" opacity=".73"/>
+<path d="M710 204L744 160L826 148L896 172" stroke="#ffe0a7" stroke-width="4" fill="none" opacity=".73"/>
+<!-- Une tour de vigie rustique, pas une forteresse médiévale. -->
+<path d="M812 146L812 91L841 77L875 91L879 159Z" fill="url(#warmWood)" stroke="#4f4248" stroke-width="6"/>
+<path d="M801 98L837 55L883 96L881 108L839 78L809 112Z" fill="url(#terraRoof)" stroke="#493d47" stroke-width="7"/>
+<path d="M838 78v-37" stroke="#735c52" stroke-width="5"/>
+<path d="M838 42q28-8 40 11l-13 14 15 12q-31-9-42 0Z" fill="#b25757" stroke="#604d51" stroke-width="3"/>
+<path d="M836 124v-25q0-12 11-12t11 12v25Z" fill="#395868" stroke="#f5d9a5" stroke-width="4"/>
+<g fill="url(#weatherWood)" stroke="#45515a" stroke-width="6">
+<path d="M735 217l10-1 2 436h-12Z"/><path d="M808 203l12-4 2 455h-13Z"/><path d="M900 215l12 6v432h-12Z"/>
+</g>
+<path d="M744 220v427M816 209v441M905 232v413" stroke="#e3cda6" stroke-width="3.4" opacity=".48"/>
+<!-- V20 : les contreforts suivent les angles de la jetée au lieu de
+     traverser chaque étage avec deux linteaux horizontaux semblables. -->
+<path data-romance-facade="right-asymmetric-buttress-v20" d="M725 307L760 283L799 292M875 370L903 399M720 469L747 444L778 454M733 564L770 535L799 551M873 605L906 576" stroke="#51606a" stroke-width="8.5" fill="none" stroke-linejoin="round" stroke-linecap="round" opacity=".54"/>
+<path d="M736 299l25-16 30 8M732 559l34-23 27 12M878 597l21-17" stroke="#f9e4bd" stroke-width="3" fill="none" opacity=".47"/>
+<g fill="#365e6a" stroke="#f3deb4" stroke-width="6">
+<path d="M758 278v-37q0-20 21-20t21 20v37Z"/>
+<path d="M834 276v-37q0-20 22-20t22 20v37Z"/>
+<path d="M759 408v-45q0-20 22-20t22 20v45Z"/>
+<path d="M835 408v-45q0-20 22-20t22 20v45Z"/>
+<path d="M757 537v-48q0-20 23-20t23 20v48Z"/>
+<path d="M837 537v-48q0-20 23-20t23 20v48Z"/>
+<path d="M787 652v-52q0-27 31-27t31 27v52Z"/>
+</g>
+<g fill="none" stroke="#ecd3a9" stroke-width="3" opacity=".62">
+<path d="M779 222v55M759 244h42M856 222v54m-22-31h44M780 350v56m-21-29h44M856 351v56m-22-29h44M780 476v61m-23-30h46M858 476v61m-21-30h44"/>
+</g>
+<!-- Parement de pierre, niches et ferrures d'un port habite. -->
+<g stroke="#62727a" stroke-width="3" fill="none" opacity=".45">
+ <path d="M727 329q24-8 42-4m59 2q20-11 35-5m-136 140q21-8 38 1m64-9q21-9 46 0"/>
+ <path d="M754 572l15-10m89 15 21-10M745 635l28-8"/>
+</g>
+<g fill="#785a50" stroke="#4d424c" stroke-width="3">
+ <path d="M893 282h17v41h-17Z"/><path d="M734 552h19v35h-19Z"/>
+</g>
+<path d="M899 286v30M740 556v26" stroke="#eed1a1" stroke-width="2.5" opacity=".67"/>
+<path d="M865 187q21-11 40 1" stroke="#ffdeac" stroke-width="2.5" fill="none" opacity=".68"/>
+<!-- Empilement de cordages et bouées sur le balcon, lisible à l'échelle mobile. -->
+<path d="M745 300Q780 288 814 301T883 299M744 421Q788 410 818 421T893 418" fill="none" stroke="#e5c79d" stroke-width="4.2" opacity=".67"/>
+<path d="M892 314l-15 52q-9 26 5 49" fill="none" stroke="#6b5550" stroke-width="6"/>
+<g fill="#e5ad7c" stroke="#4a4149" stroke-width="3">
+<circle cx="881" cy="372" r="10"/><circle cx="899" cy="392" r="10"/>
+<circle cx="744" cy="451" r="8"/>
+</g>
+<path d="M746 545l49 30m51 0l44-26" stroke="#c6b292" stroke-width="4" opacity=".48"/>
+
+<!-- V7 : séchoir et auvent d'atelier du maître de port; pas de mirroring. -->
+<g data-romance-detail="right-port-awning" stroke-linejoin="round" opacity=".83">
+ <path d="M745 418Q800 397 865 410L919 402L915 438Q854 444 812 435L745 448Z" fill="url(#sailShade)" stroke="#615c5b" stroke-width="5"/>
+ <path d="M747 424Q809 409 858 419L915 410M750 440q45-11 85-6t79-1" fill="none" stroke="#fff0c6" stroke-width="3" opacity=".7"/>
+ <path d="M757 435l-6 75m145-80 8 94M750 510q34-12 54-4" stroke="#594849" stroke-width="5" fill="none"/>
+ <path d="M748 509L792 493L800 513L749 527Z" fill="url(#warmWood)" stroke="#504249" stroke-width="4.3"/>
+ <path d="M757 505l34-9m-31 17 34-10" stroke="#e1bc8b" stroke-width="2.5" opacity=".73"/>
+ <path d="M881 533l18-7 4 52-22 7Z" fill="#826e5d" stroke="#4c454f" stroke-width="4"/>
+ <path d="M884 541l16-5m-16 20 17-5" stroke="#efcea1" stroke-width="2.4" opacity=".72"/>
+</g>
+<!-- V8 : treuil à filets du port, arrimé à la façade droite.
+     La suspension reste à l'extérieur du couloir de combat. -->
+<g data-romance-detail="right-net-hoist" stroke-linejoin="round" opacity=".83">
+ <path d="M885 298l-4 116 13 3 6-123Z"
+       fill="url(#warmWood)" stroke="#473d49" stroke-width="5"/>
+ <path d="M886 300L831 319L823 307L884 282L908 295L905 309Z"
+       fill="url(#weatherWood)" stroke="#46404a" stroke-width="5"/>
+ <path d="M885 302l-43 42 8 8 47-40Z"
+       fill="url(#warmWood)" stroke="#49414b" stroke-width="4"/>
+ <path d="M830 319v51" stroke="#e6d0a6" stroke-width="4.2" fill="none"/>
+ <path d="M831 342q18-10 36-2l-5 37q-19 14-37 1Z"
+       fill="#4a635e" fill-opacity=".21" stroke="#e2d2ac" stroke-width="2.9"/>
+ <path d="M833 348l30 28m-27-36 29 25m-33-4 30-21m-25 32 29-27"
+       stroke="#e5cca0" stroke-width="1.8" opacity=".66" fill="none"/>
+ <path d="M887 314l9-2m-10 42 9-2m-7 39 7-2"
+       stroke="#e8bc87" stroke-width="2.8" fill="none" opacity=".7"/>
+ <circle cx="830" cy="319" r="6" fill="#c9a77a" stroke="#52424a" stroke-width="2.8"/>
+</g>
+<!-- V10: stepped masonry quay foundation instead of a second wooden
+     four-storey mirror. It ends behind the three existing hero consoles. -->
+<g data-romance-structure="right-stepped-quay" stroke-linejoin="round" opacity=".83">
+ <path d="M737 459L761 449L775 523L751 556L765 652L701 652L695 572L713 530Z" fill="url(#shoreWall)" stroke="#4e5961" stroke-width="7"/>
+ <path d="M717 533L761 518L751 559L700 578Z" fill="url(#wallGrain)" stroke="#69777a" stroke-width="5"/>
+ <path d="M693 569L744 553L758 572L712 599Z" fill="url(#weatherWood)" stroke="#46464d" stroke-width="6"/>
+ <path d="M719 606L756 594L761 648L717 650Z" fill="#536c6d" stroke="#e4cca4" stroke-width="5"/>
+ <path d="M714 589L750 573M723 619L751 610M710 634L759 624" stroke="#e8d3ac" stroke-width="3" fill="none" opacity=".65"/>
+</g>
+<!-- Quatre consoles de passerelles à DROITE ; supports lisibles et solidaires. -->
+<!-- PT_ROMANCE_DAWN_INTEGRATED_MASSING_V15 : front de quai en pierre d'un seul
+     tenant, adosse a l'ancienne douane; silhouettes non symetriques entre les rives. -->
+<g data-romance-architecture="right-continuous-customs-v15" stroke-linejoin="round" opacity=".58">
+ <path d="M772 269L736 264L713 291L709 341L688 368L697 416L678 458L699 504L687 558L704 651L801 651L788 562L777 491L790 426L776 352Z"
+       fill="url(#shoreWall)" stroke="#4b5a62" stroke-width="8" opacity=".94"/>
+ <path d="M765 285L737 281L726 308L726 352L711 374L721 426L703 460L724 503L715 553L726 637"
+       fill="none" stroke="#f7dfb8" stroke-width="4.3" opacity=".62"/>
+ <path d="M703 380Q724 351 751 351Q779 356 780 388L773 439L698 446Z"
+       fill="#465d64" stroke="#d5c6a7" stroke-width="7"/>
+ <path d="M715 422L717 392Q731 366 748 367Q765 372 764 399L762 428"
+       fill="none" stroke="#79938b" stroke-width="3.8" opacity=".68"/>
+ <path d="M698 455Q734 432 777 444L787 464L765 487L708 491Z"
+       fill="url(#weatherWood)" stroke="#4d5458" stroke-width="6"/>
+ <path d="M713 467Q748 454 774 462" fill="none" stroke="#f0d8b1" stroke-width="3.5" opacity=".79"/>
+ <path d="M696 519L720 506L757 513L772 531L760 547L716 537L692 545Z"
+       fill="url(#shoreWall)" stroke="#4c575d" stroke-width="6"/>
+ <path d="M709 556L695 594L705 628M778 556L795 614"
+       fill="none" stroke="#d9c9aa" stroke-width="4" opacity=".6"/>
+</g>
+<!-- PT_ROMANCE_DAWN_ARCHITECTURAL_MASSES_V12: the stone customs quay
+     has one recessed arched vault and an irregular sea-wall, not timber shelves. -->
+<g data-romance-architecture="right-stone-arch-quay" stroke-linejoin="round">
+ <path d="M714 387L793 367L832 409L825 650L672 650L679 571L696 532L686 466Z"
+       fill="url(#shoreWall)" stroke="#43535a" stroke-width="9"/>
+ <path d="M679 398L779 364L819 379L823 398L711 426L682 422Z"
+       fill="url(#weatherWood)" stroke="#46505a" stroke-width="7"/>
+ <path d="M692 407L781 379L814 389" stroke="#f8e0ae" stroke-width="4.5"
+       fill="none" opacity=".78"/>
+ <path d="M705 649L705 554Q710 523 743 514Q783 507 794 550L794 649Z"
+       fill="#394e55" stroke="#e7cda4" stroke-width="9"/>
+ <path d="M718 649L718 557Q726 532 746 531Q772 529 780 559L781 647"
+       fill="none" stroke="#759089" stroke-width="4.5" opacity=".7"/>
+ <path d="M680 572L703 551M790 547L825 538M677 601L703 587M795 593L823 587M680 628L700 616M794 626L825 614"
+       fill="none" stroke="#44575d" stroke-width="6"/>
+ <path d="M684 568L706 549M791 541L825 532M679 596L703 581M794 587L825 581"
+       fill="none" stroke="#f2d9b1" stroke-width="2.6" opacity=".7"/>
+ <path d="M678 647Q729 625 793 645L824 639" fill="none" stroke="#ead4b0"
+       stroke-width="5" opacity=".57"/>
+</g>
+<!-- V12: upper timber weather-vane balcony, middle stone corbel, lower
+     workshop loggia and grounded retaining ledge. No CSS slot shifts. -->
+<g data-romance-support="right-customs-varied" stroke-linejoin="round" opacity=".12">
+ <path d="M791 250Q748 227 686 235L665 250L728 262L785 273Z"
+       fill="url(#weatherWood)" stroke="#41434a" stroke-width="6"/>
+ <path d="M777 264L722 295L736 313L795 286Z"
+       fill="url(#warmWood)" stroke="#44414a" stroke-width="5"/>
+ <path d="M793 369L727 359L674 366L666 388L737 387L799 397Z"
+       fill="url(#shoreWall)" stroke="#4d5960" stroke-width="7"/>
+ <path d="M785 387L730 421L745 440L798 402Z"
+       fill="url(#weatherWood)" stroke="#4d5155" stroke-width="5"/>
+ <path d="M795 496L725 483L666 490L663 511L711 520L787 528Z"
+       fill="url(#shoreWall)" stroke="#4d5a60" stroke-width="7"/>
+ <path d="M775 516Q739 533 730 572L746 578Q759 544 799 532Z"
+       fill="url(#weatherWood)" stroke="#43454c" stroke-width="5"/>
+ <path d="M792 622L728 610L685 611L668 630L724 643L785 649Z"
+       fill="url(#shoreWall)" stroke="#4c585d" stroke-width="7"/>
+</g>
+<!-- PT_ROMANCE_DAWN_CONTINUOUS_FRONTS_V17 : douane en pierre continue,
+     avec loggia et arcade. Aucune quatrième tablette de même longueur. -->
+<g data-romance-architecture="right-stone-portico-v17" stroke-linejoin="round">
+ <path d="M770 233L730 250L700 298L705 345L674 395L688 449L663 506L681 568L664 648L768 649L778 572L764 506L786 439L765 369L784 317Z" fill="url(#shoreWall)" stroke="#495b61" stroke-width="9"/>
+ <path d="M735 257L713 305L720 352L693 396L710 445L685 511L701 570L693 643" stroke="#f5dec0" stroke-width="5" fill="none" opacity=".67"/>
+ <path d="M759 255L747 320L754 376L737 451L751 509L733 562L745 645" stroke="#607778" stroke-width="15" fill="none" opacity=".63"/>
+ <path d="M703 387L709 348Q713 325 731 327Q752 331 753 355L749 398Z" fill="#3b555e" stroke="#e0cbaa" stroke-width="5"/>
+ <path d="M708 393L711 357Q718 339 730 341Q744 344 746 362" stroke="#7f9a90" stroke-width="3.2" fill="none"/>
+ <path d="M683 646L683 577Q691 535 718 530Q750 537 754 574L752 647Z" fill="#3b515a" stroke="#dbc9aa" stroke-width="8"/>
+ <path d="M700 641L700 575Q703 549 720 547Q737 553 738 574V646" stroke="#738c85" stroke-width="4" fill="none"/>
+ <path d="M681 451Q705 432 752 433L763 450L739 474L693 477Z" fill="url(#shoreWall)" stroke="#4f5a60" stroke-width="5"/>
+ <path d="M680 455Q718 444 750 445m-55 30 45-4M681 521l35-7 24 8m-45 71 16-9" stroke="#f0dbb8" stroke-width="3.5" opacity=".71" fill="none"/>
+ <path d="M764 260L738 252L708 279L696 321L719 310L740 280L772 283Z" fill="url(#shoreWall)" stroke="#50626a" stroke-width="6"/>
+ <path d="M707 279L737 256L759 264M714 315l24-34M681 514l25 4m35-9 20 6" fill="none" stroke="#f6e3bf" stroke-width="3.3" opacity=".7"/>
+</g>
+<!-- V18 : le mur douanier ne souligne plus quatre plateaux paralleles.
+     Un contrefort excentre et une grande arche continue cassent la cadence. -->
+<g data-romance-massing="right-customs-arched-buttress-v18" stroke-linejoin="round" opacity=".62">
+ <path d="M689 448L715 416L739 437L750 479L730 515L754 575L740 648L681 648L693 578L671 525Z"
+       fill="url(#shoreWall)" stroke="#4c5e63" stroke-width="7"/>
+ <path d="M683 647L685 575Q690 540 711 532Q737 541 742 580L740 647Z"
+       fill="#3b535b" stroke="#d6c6a8" stroke-width="6"/>
+ <path d="M698 642L700 577Q705 555 716 554Q729 562 728 586L728 643"
+       fill="none" stroke="#849994" stroke-width="3.7" opacity=".82"/>
+ <path d="M678 452L712 422L739 439M689 521L709 512L728 519"
+       fill="none" stroke="#f0dbba" stroke-width="3.5" opacity=".72"/>
+ <path d="M681 528L694 541M741 479L730 513M746 576L753 600"
+       fill="none" stroke="#647a78" stroke-width="4.3" opacity=".78"/>
+</g>
+<!-- V7 : les anciennes fenêtres identiques sont volontairement dépareillées ;
+     volets rabattus et panneau de bois vieillissant, sans fausses silhouettes. -->
+<g data-romance-detail="irregular-shutters" stroke-linejoin="round">
+ <path d="M119 476l21-8 4 61-23 8Z" fill="#94755f" stroke="#4e454a" stroke-width="3.6"/>
+ <path d="M163 475l22-6-3 60-21 7Z" fill="#6f6e64" stroke="#4e494d" stroke-width="3.6"/>
+ <path d="M122 490l18-7m-18 24 19-7m21-13 20-5m-20 23 19-6" fill="none" stroke="#efc89b" stroke-width="2.3" opacity=".8"/>
+ <path d="M829 348l15-11 3 69-17 3Z" fill="#795e52" stroke="#4a454e" stroke-width="3.6"/>
+ <path d="M874 345l20-8 1 73-18-5Z" fill="#a68262" stroke="#4a454e" stroke-width="3.6"/>
+ <path d="M834 352l9-7m-8 18 10-7m33-5 13-5m-11 17 13-7" stroke="#efd09e" stroke-width="2.3" fill="none"/>
+</g>
+<!-- Renforts de quais non interchangeables, marques de sel et bois use. -->
+<g fill="none" stroke="#f3d4a0" stroke-width="2.6" opacity=".67">
+ <path d="M123 279q34-8 61-12m-60 130q33-7 63-13m-58 136q30-11 59-13"/>
+ <path d="M672 249q31 3 64 9m-66 122q35 0 65 13m-63 116q32 8 61 13"/>
+</g>
+<g stroke="#3f464b" stroke-width="2.4" fill="none" opacity=".55">
+ <path d="M147 271l12-6m17-3 14-5m-50 134 16-5m16-4 13-3m-37 126 25-5"/>
+ <path d="M684 239l13 5m26 6 18 3m-60 113 21 6m-16 122 20 6m23 5 14 2"/>
+</g>
+<path d="M9 612q25-10 43 2m40-18q22-6 43 9m608-14q28-14 43-4m58 25q22-13 35 0" stroke="#47746d" stroke-width="5" fill="none" opacity=".38"/>
+<!-- PT_ROMANCE_DAWN_STRUCTURAL_VARIETY : consoles en vraie charpente asymetrique.
+     Les quatre paliers et huit emplacements restent aux memes coordonnees.
+     Haut : traverse croisee ; milieu : contrefort courbe ; bas : poutre renforcee. -->
+<!-- Un filet et une corde enroulee a deux niveaux seulement.
+     Leur lecture casse la repetition sans fabriquer de faux occupants. -->
+<g data-quay-detail="fishing-net" fill="none" stroke="#dec79e" stroke-width="3.5" opacity=".8">
+ <path d="M124 414Q165 428 209 406L213 451Q164 468 128 449Z"/>
+ <path d="M134 421l18 31m2-29 21 31m0-34 20 26m-68-10q45 17 81-3"/>
+ <path d="M127 445q45 17 82-4"/>
+</g>
+<g data-quay-detail="port-ropes" fill="none" stroke="#ebc695" stroke-width="6" stroke-linecap="round" opacity=".8">
+ <path d="M763 506q-18 3-15 20t22 9q15-12-3-25q-18-12-33 2q-14 17 9 31"/>
+ <path d="M152 624q-19-18-35 3t13 23q20-5 15-20"/>
+</g>
+<g fill="#c2a177" stroke="#524b50" stroke-width="3">
+ <circle cx="128" cy="419" r="5"/><circle cx="206" cy="412" r="5"/>
+ <circle cx="760" cy="506" r="6"/><circle cx="128" cy="630" r="6"/>
+</g>
+
+<!-- PT_ROMANCE_DAWN_PORT_LIFE_V3 : vie de village sans faux occupants.
+     Ornamental seulement, sur l'image de fond z=1, derrière les vrais héros.
+     Les quatre hauteurs de quais et leurs huit emplacements ne bougent pas. -->
+<g data-romance-detail="fisher-canvas" stroke-linejoin="round">
+ <!-- Bâche de pêcheur irrégulière sur la façade gauche, tendue par des cordes. -->
+ <path d="M11 318Q45 311 85 319L129 310L123 334Q92 341 62 332Q36 345 6 333Z"
+       fill="url(#sailShade)" stroke="#6b6a65" stroke-width="4" opacity=".83"/>
+ <path d="M12 320Q49 323 83 319L121 313M8 334q28 8 53-2t62 1"
+       stroke="#fae3b6" stroke-width="2.8" fill="none" opacity=".69"/>
+ <path d="M13 318L9 296M124 315l23-27" stroke="#57474a" stroke-width="3.8"/>
+ <!-- Filet accroché à droite, ombre irrégulière sur le mur, pas sur un sprite. -->
+ <path d="M850 434q24-8 48 0l-5 39q-20 12-43 0Z"
+       fill="#253f50" opacity=".21"/>
+ <path d="M850 433q25-10 48 0l-5 40q-22 10-44-3Z"
+       fill="none" stroke="#ddc79d" stroke-width="2.6" opacity=".78"/>
+ <path d="M855 439l36 32m-27-34 29 24m-37-1 35-23m-29 34 34-32m-47 11 48 3"
+       fill="none" stroke="#e5cda1" stroke-width="1.9" opacity=".53"/>
+</g>
+<!-- Lattes reprises, patines et fixations non symétriques à chaque étage. -->
+<g data-romance-detail="house-wear" fill="none" stroke-linecap="round">
+ <path d="M23 443q20-7 38-2m38 0 13-3M30 571l27-5m73 13 38-7"
+       stroke="#fff0c9" stroke-width="3.6" opacity=".48"/>
+ <path d="M169 336l20-5M12 472l23-3m141 46 17-6M732 353l18-4m120 107 28-4"
+       stroke="#48505a" stroke-width="4" opacity=".42"/>
+ <path d="M729 335q15-4 27 1m94 105q24-11 46-4m-163 119 33-10"
+       stroke="#f8e0ac" stroke-width="3.3" opacity=".44"/>
+ <path d="M6 596q26-15 41-1m67 3q20-14 36-2M829 603q22-12 50-7"
+       stroke="#668276" stroke-width="5" opacity=".53"/>
+</g>
+<!-- Accessoires de travail : corde enroulée, flotteurs, petites caisses. -->
+<g data-romance-detail="port-supplies" fill="url(#warmWood)" stroke="#4a4049" stroke-width="3.5">
+ <path d="M23 607l35-4 4 29-39 3Z"/>
+ <path d="M60 615l31-3 2 23-30 2Z"/>
+ <path d="M856 587l31-5 5 35-34 3Z"/>
+</g>
+<g fill="none" stroke="#e2bf8d" stroke-width="2.7">
+ <path d="M24 616l35-5M31 607l-1 23m17-24 7 26M64 619l26-3m-19-1-2 19"/>
+ <path d="M861 591l26-4m-23 9 23-3m-26 12 27-3"/>
+ <path d="M99 598q-17-8-21 9t19 18q23-6 13-23q-12-13-24-2"/>
+</g>
+<g fill="#b45f4d" stroke="#503e46" stroke-width="2.6">
+ <circle cx="93" cy="590" r="7"/><circle cx="115" cy="608" r="5.5"/>
+ <circle cx="837" cy="586" r="6"/>
+</g>
+
+<!-- Pierre au pied des deux maisons et éléments d'usage maritime. -->
+<path d="M0 645Q39 622 88 638T177 629L209 641M700 640Q765 624 809 640T903 634" stroke="#e9d8b4" stroke-width="7" opacity=".64" fill="none"/>
+<path d="M0 639l182 0 35-19M683 628l46 13 180-4" stroke="#48585f" stroke-width="5" opacity=".55" fill="none"/>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="60 0 240 344" preserveAspectRatio="none" role="img" aria-label="Marineford : quatre plateformes rocheuses, glacées et indépendantes sur la rive droite"><defs>
+<linearGradient id="slate" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#e1e6e2"/><stop offset=".44" stop-color="#9badba"/><stop offset="1" stop-color="#425e79"/></linearGradient>
+<linearGradient id="ice" x1=".1" y1="0" x2=".8" y2="1"><stop stop-color="#f1faf3"/><stop offset=".4" stop-color="#b3dde3"/><stop offset=".78" stop-color="#6ba5bd"/><stop offset="1" stop-color="#426c90"/></linearGradient>
+<linearGradient id="metal" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#d1d8d2"/><stop offset=".44" stop-color="#869eae"/><stop offset="1" stop-color="#435870"/></linearGradient>
+<linearGradient id="oldStone" x1="0" y1="0" x2=".65" y2="1"><stop stop-color="#d9d5ca"/><stop offset=".48" stop-color="#939ba5"/><stop offset="1" stop-color="#495b75"/></linearGradient>
+</defs><!-- PT_MARINEFORD_LANDINGS_V80_RIGHT_ASYMMETRIC --><g data-marine-landing="right-4" transform="translate(7 0)">
+<!-- Four : corniche gelée déchirée sur un bastion effondré, arête asymétrique. -->
+<path d="M55 40L89 27 105 20 138 24 163 17 197 27 236 28 251 47 237 64 192 70 149 68 113 80 72 68 52 56Z" fill="url(#slate)" stroke="#455e73" stroke-width="5"/>
+<path d="M53 38L89 25 105 18 139 21 163 14 196 24 239 24 251 43 236 50 204 49 167 46 125 51 91 46 56 51Z" fill="url(#ice)" stroke="#d8efea" stroke-width="4"/>
+<path d="M59 51l28-4 23 6 26-6 35 2 37-6 24 7" fill="none" stroke="#f4f7eb" stroke-width="4"/>
+<path d="M81 61l-7 23 26-13m23-17 5 18m38-23-7 19m49-21 7 20" fill="none" stroke="#3d627c" stroke-width="5"/>
+<path d="M96 25l13-30 20 25 17-17 17 17" fill="url(#ice)" stroke="#b7dce1" stroke-width="3"/>
+<path d="M186 28l22-16 15 15" fill="url(#ice)" stroke="#c1dedf" stroke-width="3"/>
+<path d="M83 50l13 3-8 9 18-3m43-10 18 6 11-8m23 7 18-2" fill="none" stroke="#537e97" stroke-width="3"/>
+<path d="M72 67l12 13 15-4m93-7 23 10 14-15" fill="none" stroke="#8ba7b7" stroke-width="5"/>
+<path d="M227 31l8-23 10 1 8 24" fill="#7a8e9b" stroke="#3f5970" stroke-width="3"/>
+<path d="M228 31l-4-4m24 4 5-4" stroke="#e2e4d9" stroke-width="3"/>
+</g><g data-marine-landing="right-3" transform="translate(4 86)">
+<!-- Trois : ancienne maçonnerie en gradins et épaves de garde-corps. -->
+<path d="M53 50L69 38 111 29 137 31 157 16 195 18 228 34 250 44 246 65 209 75 182 67 157 80 111 71 77 79 53 62Z" fill="url(#oldStone)" stroke="#435b70" stroke-width="5"/>
+<path d="M58 48l19-12 36-9 28 2 18-15 35 1 32 18 23 8-22 10-55-1-29 9-39-5-29 8-20-5Z" fill="url(#slate)" stroke="#e4e6dd" stroke-width="3"/>
+<path d="M63 47l25 0 19-7 27 8m26-2 25-13 38 8m-144 28 30-7 23 3 21-9 29 3" stroke="#5c7686" stroke-width="5" fill="none"/>
+<path d="M88 33v29m36-32v38m48-42v34m45-25v27" stroke="#51697a" stroke-width="4"/>
+<path d="M93 21l17-15 30 17 17-10 17-8 25 14" fill="url(#ice)" stroke="#acd4dc" stroke-width="3"/>
+<path d="M64 62l20 8-6 17 28-16m66-1 19 13 21-13" fill="none" stroke="#486b85" stroke-width="6"/>
+<path d="M117 28l-12-20h10l11 18m67 0 12-19h11l-12 26" stroke="#2e495f" stroke-width="5" fill="none"/>
+<path d="M103 7l17-10 19 12m64-7 18-8 21 14" stroke="#d2dcd7" stroke-width="4" fill="none"/>
+<path d="M76 50l9-5m57 10 20-7m50 10 19 0" stroke="#e8eee7" stroke-width="4"/>
+<path d="M230 51l12 14-18 7" fill="url(#ice)" stroke="#9fc6d2" stroke-width="3"/>
+</g><g data-marine-landing="right-2" transform="translate(8 172)">
+<!-- Deux : rampe côtière éclatée, blocs de glace sur remblai concave. -->
+<path d="M52 55Q76 34 105 37L130 23 155 29 182 16 210 25 248 37 256 53Q223 67 191 66L161 80 131 70 101 77 69 73Z" fill="url(#slate)" stroke="#3a5b75" stroke-width="5"/>
+<path d="M55 48Q77 29 101 32L133 17 153 25 183 11 213 19 251 34 226 43 196 44 169 50 128 47 103 56 77 54Z" fill="url(#ice)" stroke="#d7efed" stroke-width="4"/>
+<path d="M58 56l27-4 20 4 31-11 25 4 29-8 30 2 25-7" stroke="#f4f8ed" stroke-width="4" fill="none"/>
+<path d="M65 69l19 13 19-14 25-1 26 11 32-14 24 10 23-16" stroke="#597d91" stroke-width="6" fill="none"/>
+<path d="M78 34l8-25 18 19 16-15 14 5" fill="url(#ice)" stroke="#a6d1db" stroke-width="3"/>
+<path d="M152 23l6-35 15 16 13-10 8 22" fill="url(#ice)" stroke="#bfdee0" stroke-width="3"/>
+<path d="M215 27l11-25 18 31" fill="url(#ice)" stroke="#c1dfdd" stroke-width="3"/>
+<path d="M107 52l13 9 19-11m38-4 8 14 16-10" fill="none" stroke="#487c9a" stroke-width="4"/>
+<path d="M92 68l-7 16m47-18 8 16m53-18-5 18" stroke="#7d9db0" stroke-width="4"/>
+<path d="M221 43l17 10-12 14" fill="none" stroke="#425d73" stroke-width="4"/>
+<path d="M104 38l18-12 23 5" fill="none" stroke="#dbece8" stroke-width="3"/>
+</g><g data-marine-landing="right-1" transform="translate(3 258)">
+<!-- Un : batterie navale de pierre, appui à glace épaisse et éperon métallique. -->
+<path d="M52 46L68 33 113 22 150 27 185 21 230 30 249 45 247 60 213 73 168 66 141 77 108 73 83 80 52 60Z" fill="url(#oldStone)" stroke="#3f586f" stroke-width="5"/>
+<path d="M54 42L78 31 114 20 155 24 183 17 225 26 249 42 230 48 197 43 164 47 134 42 98 52 55 52Z" fill="url(#ice)" stroke="#e6f1e9" stroke-width="4"/>
+<path d="M58 52l31-2 28-7 23 2 29-5 31 3 27-3" fill="none" stroke="#f9faf0" stroke-width="4"/>
+<path d="M76 65l15 15 21-11m37 1 18 12 25-15 25 10" fill="none" stroke="#5a7890" stroke-width="5"/>
+<path d="M87 30v36m29-40v39m45-39v40m48-33v31" stroke="#53758b" stroke-width="3"/>
+<path d="M111 20l12-25 15 23 10-10 13 13" fill="url(#ice)" stroke="#acd3d9" stroke-width="3"/>
+<path d="M179 25l10-22 19 27" fill="url(#ice)" stroke="#a9d2da" stroke-width="3"/>
+<path d="M206 22v-25l8-6h11l7 9v28" fill="url(#metal)" stroke="#3e566c" stroke-width="4"/>
+<path d="M198-4h40m-31-5 24-1" stroke="#e7e9df" stroke-width="4" fill="none"/>
+<path d="M75 29l-14-11m11-4 18 12" stroke="#43576d" stroke-width="5"/>
+<path d="M89 51l13 6 18-8m62-1 22 7 14-8" stroke="#5f8ba4" stroke-width="3" fill="none"/>
+</g></svg>

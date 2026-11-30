@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 86" preserveAspectRatio="none" role="img" aria-label="Romance Dawn : ponton de pêche à filets et cordages">
+<defs>
+ <linearGradient id="board" x1=".1" y1="0" x2=".25" y2="1"><stop stop-color="#fff2c5"/><stop offset=".14" stop-color="#dfb688"/><stop offset=".54" stop-color="#a57759"/><stop offset="1" stop-color="#614f49"/></linearGradient>
+ <linearGradient id="front" x1="0" y1="0" x2=".25" y2="1"><stop stop-color="#ae7c5c"/><stop offset=".29" stop-color="#775a50"/><stop offset=".77" stop-color="#493b46"/><stop offset="1" stop-color="#252f40"/></linearGradient>
+ <linearGradient id="brace" x1=".1" y1="0" x2=".6" y2="1"><stop stop-color="#d8ae81"/><stop offset=".5" stop-color="#786052"/><stop offset="1" stop-color="#343b48"/></linearGradient>
+ <linearGradient id="rope" x1="0" y1="0" x2=".6" y2="1"><stop stop-color="#fff0b8"/><stop offset=".44" stop-color="#c89f70"/><stop offset="1" stop-color="#8b6a5f"/></linearGradient>
+</defs>
+<!-- PT_ROMANCE_DAWN_DECK_MASSING_V11 : plancher porteur central conserve, contour et longueur distincts. -->
+<!-- Ensemble non horizontal et usé: planches en profondeur, support cohérent avec les maisons. -->
+<path d="M35 51L331 35L340 70L304 80L259 74L203 85L148 86L95 82L48 84Z" fill="#101d2f" opacity=".28"/>
+<g fill="url(#brace)" stroke="#433946" stroke-width="4" stroke-linejoin="round">
+ <path d="M34 40l15-1l-6 43l-17 2Z"/>
+ <path d="M317 30l15-1l11 49l-18-2Z"/>
+ <path d="M35 74l75-38l9 7l-81 43Z"/>
+ <path d="M323 71l-78-31l-6 8l93 35Z"/>
+</g>
+<path d="M30 34L70 26L118 28L192 17L263 18L331 14L337 38L319 47L259 46L197 52L134 55L77 56L37 59Z" fill="url(#board)" stroke="#493d48" stroke-width="4.5" stroke-linejoin="round"/>
+<path d="M37 59L77 56L134 55L197 52L259 46L319 47L337 38L333 62L301 71L257 66L206 78L147 83L99 76L51 82L36 72Z" fill="url(#front)" stroke="#3b3945" stroke-width="4" stroke-linejoin="round"/>
+<!-- PT_ROMANCE_DAWN_DECK_EDGE_V9 : joint du platelage suit le profil de pêche. -->
+<path d="M32 32L70 24L118 26L192 15L263 16L331 12" fill="none" stroke="#fff0bd" stroke-width="3.2" opacity=".83"/>
+<path d="M38 57L319 45" fill="none" stroke="#d7a878" stroke-width="2.5" opacity=".75"/>
+<path d="M18 34q22-24 39-4t-1 21q-15 8-26-7" stroke="#e1bc8f" stroke-width="6" fill="none"/>
+<path d="M18 36q26-17 41 0" stroke="#6e5a50" stroke-width="2.5" fill="none" opacity=".57"/>
+<path d="M288 20q22-13 36-1m-31 9 31-3" stroke="#9c7f65" stroke-width="5" fill="none"/>
+<!-- Planches d'épaisseurs inégales ; les joints ont une légère perspective. -->
+<g stroke="#564644" stroke-width="3" opacity=".83" fill="none">
+ <path d="M42 25L50 54M94 22L102 51M154 20L159 49M218 17L222 47M289 14L293 44"/>
+</g>
+<g stroke="#ffe4af" stroke-width="1.7" opacity=".59" fill="none">
+ <path d="M46 28L53 49M97 24L103 45M156 22L161 44M221 19L226 43M291 17L296 40"/>
+ <path d="M20 31q32-8 63-4m33-8q34 6 60 0m25-3q37 5 60-2m25-1q22-5 50-1"/>
+ <path d="M23 45q50-9 90-5m13-5q42 6 68 0m30-5q54 4 82-4"/>
+</g>
+<g stroke="#3d3b45" stroke-width="2" fill="none" opacity=".6">
+ <path d="M20 60q49-5 84-4m39-3q37 3 65-4m40-1q40 0 86-6"/>
+ <path d="M22 69q65 1 99-6m32-3q47 3 84-7m29-3q41 2 72-4"/>
+</g>
+<!-- Ferrures, écrous et têtes de clous métalliques. -->
+<g fill="#e2bf87" stroke="#503f42" stroke-width="1.6">
+ <circle cx="26" cy="37" r="3"/><circle cx="75" cy="33" r="2.8"/><circle cx="132" cy="29" r="2.8"/>
+ <circle cx="197" cy="27" r="3"/><circle cx="261" cy="23" r="2.8"/><circle cx="333" cy="20" r="3"/>
+ <circle cx="43" cy="62" r="2.5"/><circle cx="126" cy="58" r="2.5"/><circle cx="230" cy="53" r="2.7"/><circle cx="324" cy="49" r="2.6"/>
+</g>
+<g stroke="#403c45" stroke-width="1.2" opacity=".81"><path d="M25 37l3 1m46-5l3 1m55-5l3 1m61-3l3 1m62-5l3 1m69-2l3-1"/></g>
+<!-- Amarrages en corde aux extrémités, pas de garde-corps bloquant les personnages. -->
+<g fill="none" stroke="url(#rope)" stroke-width="5.5" stroke-linecap="round">
+ <path d="M21 27q-16-6-9-13q8-7 16-3q11 7 2 17l-7 13q-4 8 5 12"/>
+ <path d="M327 15q13-15 23-6q7 7-3 17l-8 12q-6 10 3 15"/>
+</g>
+<g fill="none" stroke="#6f5b52" stroke-width="1.6" opacity=".64">
+ <path d="M14 17q10-5 15 4M18 29q8-3 10 2M339 11q9 3 8 10M335 34q8 3 10 9"/>
+</g>
+<!-- Quatre supports fixés à la face. -->
+<g fill="url(#brace)" stroke="#403b45" stroke-width="2.3">
+ <path d="M49 55L64 54L66 72L52 74Z"/>
+ <path d="M126 51L140 50L143 68L127 70Z"/>
+ <path d="M215 47L230 46L234 64L218 66Z"/>
+ <path d="M300 43L315 42L319 59L303 61Z"/>
+</g>
+<path d="M52 59l12-1m64-5l12-1m77-4l12-1m73-3l12-1" stroke="#f1d4a0" stroke-width="2" opacity=".67"/>
+<!-- PT_ROMANCE_DAWN_DECK_SILHOUETTE_V7 : nez de ponton ajouré et filet en contrebas. -->
+<!-- Deux filets pendant sous l'avant du ponton, hors de la surface de marche. -->
+<path d="M123 54Q170 65 220 53L218 77Q173 88 126 75Z" fill="#7d8b83" opacity=".32"/>
+<path d="M123 54Q170 65 220 53L218 77Q173 88 126 75Z" fill="none" stroke="#f2d7ae" stroke-width="3.5"/>
+<g fill="none" stroke="#e4c89d" stroke-width="2.5" opacity=".86">
+ <path d="M133 58l14 21m10-20 15 22m10-22 17 21m10-25 5 22"/>
+ <path d="M127 65q46 12 92-2M131 73q47 14 87-1"/>
+</g>
+<path d="M123 55q-11 12-20 4m118-7q9 14 22 8" stroke="#e9ce9e" stroke-width="4.5" fill="none"/>
+<g fill="#b76f56" stroke="#654c4d" stroke-width="3">
+ <circle cx="144" cy="73" r="5"/><circle cx="186" cy="79" r="5"/><circle cx="219" cy="68" r="4"/>
+</g>
+</svg>

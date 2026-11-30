@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 580" preserveAspectRatio="none" role="img" aria-label="Arlong Park, forteresse littorale aux toits de requin, palmiers et lagon turquoise">
+<defs>
+ <linearGradient id="sky" x1="0" y1="0" x2=".2" y2="1"><stop stop-color="#a1e4d7"/><stop offset=".53" stop-color="#eddbb6"/><stop offset="1" stop-color="#e99f94"/></linearGradient>
+ <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#8dd7bc"/><stop offset=".48" stop-color="#378b91"/><stop offset="1" stop-color="#163e61"/></linearGradient>
+ <linearGradient id="stone" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e7bc90"/><stop offset=".42" stop-color="#b47c79"/><stop offset="1" stop-color="#546b81"/></linearGradient>
+ <linearGradient id="roof" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#bfe3d5"/><stop offset=".48" stop-color="#588c96"/><stop offset="1" stop-color="#2c506a"/></linearGradient>
+ <linearGradient id="coral" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#f4c3aa"/><stop offset="1" stop-color="#c77379"/></linearGradient>
+ <radialGradient id="sun"><stop stop-color="#fff1bc" stop-opacity=".85"/><stop offset="1" stop-color="#fff1bc" stop-opacity="0"/></radialGradient>
+</defs>
+<!-- PT_ARLONG_PARK_SCENE_V53 : paysage original, inspiré par une forteresse tropicale côtière, sans image copiée. -->
+<rect width="900" height="580" fill="url(#sky)"/>
+<ellipse cx="662" cy="115" rx="212" ry="128" fill="url(#sun)"/>
+<path d="M0 237Q121 202 244 227T476 230Q650 203 900 224V580H0Z" fill="#69999b" opacity=".35"/>
+<path d="M0 277Q128 254 229 271T440 260Q656 247 900 274V580H0Z" fill="#3b788c" opacity=".46"/>
+<path d="M0 380Q178 363 350 375T697 363Q814 371 900 357V580H0Z" fill="url(#sea)"/>
+<path d="M0 404Q124 398 226 409T462 404T708 393T900 403" fill="none" stroke="#d6eacb" stroke-width="9" opacity=".34"/>
+<path d="M0 453Q180 441 320 454T618 452T900 443" fill="none" stroke="#a0d9c8" stroke-width="5" opacity=".3"/>
+<g data-arlong="reef-islands"><path d="M-10 400Q74 365 136 388L207 433 188 482H-10Z" fill="#caa28e" stroke="#63818c" stroke-width="7"/>
+<path d="M-10 417Q87 387 159 432L191 459Q116 444-10 470Z" fill="#e6b99c" opacity=".65"/>
+<path d="M721 433Q782 389 907 406V525L777 506Z" fill="#9d8790" stroke="#5a7486" stroke-width="8"/>
+<path d="M756 418Q848 382 903 409V441Q808 412 756 446Z" fill="#e4b39a"/>
+<path d="M128 473q78-37 166-3l-30 34-112 4Z" fill="#456c82" opacity=".8"/>
+<path d="M614 486q75-44 174-7l-39 36-128 2Z" fill="#315d76" opacity=".86"/></g>
+<g data-arlong="fortress">
+ <!-- Monument rose-ocre en bord de mer, toitures en aileron et enceinte en mâchoire. -->
+ <path d="M283 378L292 246Q314 215 343 206L354 142 406 117 435 143 464 100 495 139 532 121 571 162 579 225 611 250 621 379Z" fill="url(#stone)" stroke="#536579" stroke-width="11" stroke-linejoin="round"/>
+ <path d="M309 377V261L353 231 567 231 598 263V378Z" fill="#e6c29a" stroke="#8f7779" stroke-width="8"/>
+ <path d="M326 255Q453 207 588 260L607 275Q462 245 314 281Z" fill="url(#roof)" stroke="#456379" stroke-width="10"/>
+ <path d="M338 219L346 164 389 131 424 166 462 112 491 157 530 132 576 180 577 219Q461 190 338 219Z" fill="url(#roof)" stroke="#46647c" stroke-width="9"/>
+ <path d="M349 176L388 143 419 179M446 168l17-38 31 43m21 7 17-30 31 44" fill="none" stroke="#cce2cc" stroke-width="6" opacity=".8"/>
+ <path d="M396 205Q424 178 451 197L460 207Q431 199 396 218Z" fill="#cbe4cf"/>
+ <path d="M505 204Q531 184 555 200L567 216Q541 205 504 216Z" fill="#d5e5c9"/>
+ <path d="M352 266V330M570 266V334" stroke="#9e7778" stroke-width="12"/>
+ <path d="M340 277Q465 251 582 281" fill="none" stroke="#f3dcb2" stroke-width="6"/>
+ <path d="M365 296q22-35 47 0v45h-47Z" fill="#335d72" stroke="#d6a785" stroke-width="7"/>
+ <path d="M501 297q22-35 47 0v45h-47Z" fill="#335d72" stroke="#d6a785" stroke-width="7"/>
+ <path d="M425 300q33-48 69 0v79h-69Z" fill="#34485d" stroke="#e2b08e" stroke-width="10"/>
+ <path d="M457 307v70M432 331h55" fill="none" stroke="#f0c5a6" stroke-width="4"/>
+ <path d="M416 224q42 9 85-2" fill="none" stroke="#f6eac8" stroke-width="5"/>
+ <path d="M372 374Q470 354 571 378L605 413 323 422Z" fill="#c09288" stroke="#536b7d" stroke-width="9"/>
+ <path d="M344 388Q454 366 580 395" fill="none" stroke="#ffe2b9" stroke-width="5" opacity=".7"/>
+ <!-- Portique stylisé en mâchoire de poisson, chaque dent est distincte -->
+ <g data-arlong="shark-gate"><path d="M349 386Q361 337 398 326Q456 306 516 328Q553 347 562 387" fill="none" stroke="#596d79" stroke-width="23"/>
+ <path d="M357 377L373 349 386 375 398 337 414 369 431 329 449 357 467 327 481 361 499 340 517 374 536 352 551 381" fill="none" stroke="#f1ddbc" stroke-width="9" stroke-linejoin="round"/>
+ <path d="M353 394Q455 380 565 398" stroke="#ac7277" stroke-width="9" fill="none"/></g>
+ <path d="M302 387L291 293 310 251 323 376M601 382l12-89-15-40-14 124" fill="#bd8982" stroke="#5d7180" stroke-width="6"/>
+ <path d="M333 293l-18-14m259 11 20-11" stroke="#f0ddbe" stroke-width="6"/>
+</g>
+<g data-arlong="palm-left"><path d="M121 409Q151 330 142 250Q134 213 148 177" fill="none" stroke="#735a5d" stroke-width="19"/><path d="M127 367l20 12m-11-47 20 11m-10-56 19 7" fill="none" stroke="#d19c80" stroke-width="5"/>
+<path d="M150 179Q87 108 31 140Q107 142 143 193Z" fill="#377f78"/><path d="M150 176Q182 104 241 113Q199 139 154 191Z" fill="#468e76"/><path d="M149 185Q100 207 71 276Q78 202 147 173Z" fill="#3d8872"/><path d="M151 182Q214 189 249 245Q197 219 149 194Z" fill="#5c9a73"/><path d="M147 178Q151 115 126 77Q160 117 163 181Z" fill="#398474"/></g>
+<g data-arlong="palm-right"><path d="M795 431Q766 329 779 240Q783 205 769 165" fill="none" stroke="#795d60" stroke-width="21"/>
+<path d="M769 173Q702 126 656 161Q716 166 772 188Z" fill="#3b8379"/><path d="M768 172Q809 99 880 130Q815 142 772 185Z" fill="#488d78"/><path d="M771 171Q730 201 715 274Q719 204 762 171Z" fill="#559677"/><path d="M769 176Q835 199 863 275Q816 226 768 192Z" fill="#3e8677"/><path d="M769 175Q778 103 751 83Q791 118 782 184Z" fill="#4b947f"/></g>
+<g data-arlong="coral-gardens"><path d="M37 468q25-55 19-104m0 61 35-41m-32 72-33-25m33 7 28-25" fill="none" stroke="#e7a19a" stroke-width="11" stroke-linecap="round"/>
+<path d="M854 482q-27-73-7-116m-5 72-37-42m42 65 24-35m-29-29 28-32" fill="none" stroke="#f1b9a4" stroke-width="13" stroke-linecap="round"/>
+<path d="M92 507q23-31 21-65m-3 33 23-24m-18 30-20-12" fill="none" stroke="#d28c91" stroke-width="7" stroke-linecap="round"/>
+<path d="M837 521q-20-38-10-69m-3 39-20-20m17 30 19-13" fill="none" stroke="#d88994" stroke-width="8" stroke-linecap="round"/></g>
+<g data-arlong="water-shimmers" fill="none" stroke="#cae8d6" stroke-linecap="round">
+<path d="M22 440q12 -6 24 0" stroke-width="2" opacity="0.17"/>
+<path d="M71 459q20 -6 40 0" stroke-width="3" opacity="0.24"/>
+<path d="M120 478q28 -6 56 0" stroke-width="4" opacity="0.31"/>
+<path d="M169 497q12 -6 24 0" stroke-width="2" opacity="0.38"/>
+<path d="M218 440q20 -6 40 0" stroke-width="3" opacity="0.17"/>
+<path d="M267 459q28 -6 56 0" stroke-width="4" opacity="0.24"/>
+<path d="M316 478q12 -6 24 0" stroke-width="2" opacity="0.31"/>
+<path d="M365 497q20 -6 40 0" stroke-width="3" opacity="0.38"/>
+<path d="M414 440q28 -6 56 0" stroke-width="4" opacity="0.17"/>
+<path d="M463 459q12 -6 24 0" stroke-width="2" opacity="0.24"/>
+<path d="M512 478q20 -6 40 0" stroke-width="3" opacity="0.31"/>
+<path d="M561 497q28 -6 56 0" stroke-width="4" opacity="0.38"/>
+<path d="M610 440q12 -6 24 0" stroke-width="2" opacity="0.17"/>
+<path d="M659 459q20 -6 40 0" stroke-width="3" opacity="0.24"/>
+<path d="M708 478q28 -6 56 0" stroke-width="4" opacity="0.31"/>
+<path d="M757 497q12 -6 24 0" stroke-width="2" opacity="0.38"/>
+<path d="M806 440q20 -6 40 0" stroke-width="3" opacity="0.17"/>
+<path d="M855 459q28 -6 56 0" stroke-width="4" opacity="0.24"/>
+<path d="M904 478q12 -6 24 0" stroke-width="2" opacity="0.31"/>
+</g><g data-arlong="flags"><path d="M456 114V66" stroke="#65566a" stroke-width="6"/><path d="M459 68q32 5 58 25l-59 8Z" fill="#eaa697" stroke="#77566a" stroke-width="4"/><path d="M478 80l19 7-21 2Z" fill="#3f7c86"/></g></svg>

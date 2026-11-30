@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="60 0 240 344" preserveAspectRatio="none" role="img" aria-label="Retour de Foxy, quatre pontons indépendants côté left">
+<defs><linearGradient id="wood" x1=".1" y1="0" x2=".85" y2="1"><stop stop-color="#e0be8c"/><stop offset=".48" stop-color="#a27457"/><stop offset="1" stop-color="#563c48"/></linearGradient><linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#a7b5b6"/><stop offset=".38" stop-color="#568b9c"/><stop offset="1" stop-color="#244d63"/></linearGradient><linearGradient id="stone" x1=".1" y1="0" x2=".8" y2="1"><stop stop-color="#839d9a"/><stop offset=".5" stop-color="#537784"/><stop offset="1" stop-color="#2b475e"/></linearGradient></defs>
+<!-- PT_FOXY_RETURN_LANDINGS_V69 -->
+<g data-foxy-landing="left-4" transform="translate(0 0)"><g>
+<path d="M52 44q34-15 76-11 53-13 83-3 40-10 73 13l-8 27-61 8q-60-8-114 0L56 64Z" fill="url(#wood)" stroke="#5a4550" stroke-width="7"/>
+<path d="M59 40q64-17 123-8t104 9" stroke="#e7c49c" stroke-width="9" fill="none" stroke-linecap="round"/>
+<path d="M80 59h187m-158-20 2 30m42-33 3 34m44-34 3 36" stroke="#714b46" stroke-width="4" fill="none"/>
+<path d="M82 70l-9 13m87-12 15 14m52-15-7 13" stroke="#4c4855" stroke-width="6" fill="none"/>
+<circle cx="115" cy="46" r="3.7" fill="#e9d29a"/><circle cx="228" cy="43" r="3.7" fill="#e9d29a"/>
+<path d="M62 43l18-9 23 4m96-8 17-8 17 14" stroke="#f2d3aa" opacity=".75" stroke-width="4" fill="none"/>
+</g></g>
+<g data-foxy-landing="left-3" transform="translate(0 86)"><g>
+<path d="M61 44q34-15 76-11 53-13 83-3 40-10 73 13l-8 27-61 8q-60-8-114 0L65 64Z" fill="url(#wood)" stroke="#5a4550" stroke-width="7"/>
+<path d="M68 40q64-17 123-8t104 9" stroke="#e7c49c" stroke-width="9" fill="none" stroke-linecap="round"/>
+<path d="M89 59h187m-158-20 2 30m42-33 3 34m44-34 3 36" stroke="#714b46" stroke-width="4" fill="none"/>
+<path d="M91 70l-9 13m87-12 15 14m52-15-7 13" stroke="#4c4855" stroke-width="6" fill="none"/>
+<circle cx="124" cy="46" r="3.7" fill="#e9d29a"/><circle cx="237" cy="43" r="3.7" fill="#e9d29a"/>
+<path d="M71 43l18-9 23 4m96-8 17-8 17 14" stroke="#f2d3aa" opacity=".75" stroke-width="4" fill="none"/>
+</g></g>
+<g data-foxy-landing="left-2" transform="translate(0 172)"><g>
+<path d="M70 44q34-15 76-11 53-13 83-3 40-10 73 13l-8 27-61 8q-60-8-114 0L74 64Z" fill="url(#wood)" stroke="#5a4550" stroke-width="7"/>
+<path d="M77 40q64-17 123-8t104 9" stroke="#e7c49c" stroke-width="9" fill="none" stroke-linecap="round"/>
+<path d="M98 59h187m-158-20 2 30m42-33 3 34m44-34 3 36" stroke="#714b46" stroke-width="4" fill="none"/>
+<path d="M100 70l-9 13m87-12 15 14m52-15-7 13" stroke="#4c4855" stroke-width="6" fill="none"/>
+<circle cx="133" cy="46" r="3.7" fill="#e9d29a"/><circle cx="246" cy="43" r="3.7" fill="#e9d29a"/>
+<path d="M80 43l18-9 23 4m96-8 17-8 17 14" stroke="#f2d3aa" opacity=".75" stroke-width="4" fill="none"/>
+</g></g>
+<g data-foxy-landing="left-1" transform="translate(0 258)"><g>
+<path d="M60 44q34-15 76-11 53-13 83-3 40-10 73 13l-8 27-61 8q-60-8-114 0L64 64Z" fill="url(#wood)" stroke="#5a4550" stroke-width="7"/>
+<path d="M67 40q64-17 123-8t104 9" stroke="#e7c49c" stroke-width="9" fill="none" stroke-linecap="round"/>
+<path d="M88 59h187m-158-20 2 30m42-33 3 34m44-34 3 36" stroke="#714b46" stroke-width="4" fill="none"/>
+<path d="M90 70l-9 13m87-12 15 14m52-15-7 13" stroke="#4c4855" stroke-width="6" fill="none"/>
+<circle cx="123" cy="46" r="3.7" fill="#e9d29a"/><circle cx="236" cy="43" r="3.7" fill="#e9d29a"/>
+<path d="M70 43l18-9 23 4m96-8 17-8 17 14" stroke="#f2d3aa" opacity=".75" stroke-width="4" fill="none"/>
+</g></g>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="60 0 240 344" preserveAspectRatio="none" role="img" aria-label="Loguetown, quatre terrasses de pierre indépendantes left">
+<defs><linearGradient id="paving" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#ead4b9"/><stop offset=".6" stop-color="#b2a8a6"/><stop offset="1" stop-color="#778695"/></linearGradient><linearGradient id="stonefront" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#998d91"/><stop offset="1" stop-color="#405d73"/></linearGradient><clipPath id="cell"><rect width="360" height="86"/></clipPath></defs>
+<!-- PT_LOGUETOWN_LANDINGS_V54 : huit appuis disjoints, quatre niveaux de 86 pixels par atlas. -->
+<g data-loguetown-landing="left-4" transform="translate(0 0)"><g clip-path="url(#cell)">
+<path d="M64 78L94 47 185 45 241 54 232 77 172 81 116 73Z" fill="url(#stonefront)" stroke="#57697a" stroke-width="4.5"/>
+<path d="M72 41L116 26 185 23 247 42 241 54 182 47 109 45 64 52Z" fill="url(#paving)" stroke="#5b6979" stroke-width="4.2" stroke-linejoin="round"/>
+<path d="M77 41L116 30 185 27 238 44" stroke="#f7e4c6" stroke-width="2.6" opacity=".8" fill="none"/>
+<path d="M87 49L82 70m44 --21 -6 22m69 --25 -8 22" stroke="#55697b" stroke-width="3" opacity=".65" fill="none"/>
+<path d="M101 31L118 44m45 -16 13 15" stroke="#756f7b" stroke-width="2.2" opacity=".7" fill="none"/>
+<path d="M94 53q30 -9 55 3m22 6q35 -10 56 0" stroke="#d2b19a" stroke-width="2.2" opacity=".6" fill="none"/>
+<path d="M65 77L84 65l9 12m229 -4 14 -8 -2 13" fill="url(#stonefront)" stroke="#56687a" stroke-width="3.2"/>
+<path d="M177 49q12-9 19 0m-68 -10q10-7 22-3" fill="none" stroke="#e5d3ba" stroke-width="2" opacity=".65"/>
+<path d="M82 39l2-12 9 9-3 10" fill="#c28e7b" stroke="#675e6c" stroke-width="2.2"/>
+</g></g>
+<g data-loguetown-landing="left-3" transform="translate(0 86)"><g clip-path="url(#cell)">
+<path d="M73 78L103 53 197 51 233 60 224 77 184 81 131 73Z" fill="url(#stonefront)" stroke="#57697a" stroke-width="4.5"/>
+<path d="M81 47L131 32 197 29 239 48 233 60 194 53 124 51 73 58Z" fill="url(#paving)" stroke="#5b6979" stroke-width="4.2" stroke-linejoin="round"/>
+<path d="M86 47L131 36 197 33 230 50" stroke="#f7e4c6" stroke-width="2.6" opacity=".8" fill="none"/>
+<path d="M96 55L91 70m50 --15 -6 22m66 --19 -8 22" stroke="#55697b" stroke-width="3" opacity=".65" fill="none"/>
+<path d="M116 37L133 50m42 -16 13 15" stroke="#756f7b" stroke-width="2.2" opacity=".7" fill="none"/>
+<path d="M103 59q30 -9 55 3m22 6q35 -10 56 0" stroke="#d2b19a" stroke-width="2.2" opacity=".6" fill="none"/>
+<path d="M74 77L93 65l9 12m221 -4 14 -8 -2 13" fill="url(#stonefront)" stroke="#56687a" stroke-width="3.2"/>
+<path d="M189 55q12-9 19 0m-70 -10q10-7 22-3" fill="none" stroke="#e5d3ba" stroke-width="2" opacity=".65"/>
+<path d="M91 45l2-12 9 9-3 10" fill="#c28e7b" stroke="#675e6c" stroke-width="2.2"/>
+</g></g>
+<g data-loguetown-landing="left-2" transform="translate(0 172)"><g clip-path="url(#cell)">
+<path d="M63 78L93 50 192 48 251 57 242 77 179 81 128 73Z" fill="url(#stonefront)" stroke="#57697a" stroke-width="4.5"/>
+<path d="M71 44L128 29 192 26 257 45 251 57 189 50 121 48 63 55Z" fill="url(#paving)" stroke="#5b6979" stroke-width="4.2" stroke-linejoin="round"/>
+<path d="M76 44L128 33 192 30 248 47" stroke="#f7e4c6" stroke-width="2.6" opacity=".8" fill="none"/>
+<path d="M86 52L81 70m57 --18 -6 22m64 --22 -8 22" stroke="#55697b" stroke-width="3" opacity=".65" fill="none"/>
+<path d="M113 34L130 47m40 -16 13 15" stroke="#756f7b" stroke-width="2.2" opacity=".7" fill="none"/>
+<path d="M93 56q30 -9 55 3m22 6q35 -10 56 0" stroke="#d2b19a" stroke-width="2.2" opacity=".6" fill="none"/>
+<path d="M64 77L83 65l9 12m239 -4 14 -8 -2 13" fill="url(#stonefront)" stroke="#56687a" stroke-width="3.2"/>
+<path d="M184 52q12-9 19 0m-73 -10q10-7 22-3" fill="none" stroke="#e5d3ba" stroke-width="2" opacity=".65"/>
+<path d="M81 42l2-12 9 9-3 10" fill="#c28e7b" stroke="#675e6c" stroke-width="2.2"/>
+</g></g>
+<g data-loguetown-landing="left-1" transform="translate(0 258)"><g clip-path="url(#cell)">
+<path d="M75 78L105 46 205 44 235 53 226 77 192 81 123 73Z" fill="url(#stonefront)" stroke="#57697a" stroke-width="4.5"/>
+<path d="M83 40L123 25 205 22 241 41 235 53 202 46 116 44 75 51Z" fill="url(#paving)" stroke="#5b6979" stroke-width="4.2" stroke-linejoin="round"/>
+<path d="M88 40L123 29 205 26 232 43" stroke="#f7e4c6" stroke-width="2.6" opacity=".8" fill="none"/>
+<path d="M98 48L93 70m40 --22 -6 22m82 --26 -8 22" stroke="#55697b" stroke-width="3" opacity=".65" fill="none"/>
+<path d="M108 30L125 43m58 -16 13 15" stroke="#756f7b" stroke-width="2.2" opacity=".7" fill="none"/>
+<path d="M105 52q30 -9 55 3m22 6q35 -10 56 0" stroke="#d2b19a" stroke-width="2.2" opacity=".6" fill="none"/>
+<path d="M76 77L95 65l9 12m223 -4 14 -8 -2 13" fill="url(#stonefront)" stroke="#56687a" stroke-width="3.2"/>
+<path d="M197 48q12-9 19 0m-73 -10q10-7 22-3" fill="none" stroke="#e5d3ba" stroke-width="2" opacity=".65"/>
+<path d="M93 38l2-12 9 9-3 10" fill="#c28e7b" stroke="#675e6c" stroke-width="2.2"/>
+</g></g>
+</svg>

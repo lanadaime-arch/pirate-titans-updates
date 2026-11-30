@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="60 0 240 344" preserveAspectRatio="none" role="img" aria-label="Romance Dawn : quatre plateformes courtes reliées au bord du terrain, sans longues étagères">
+<defs>
+ <linearGradient id="woodTop" x1=".1" y1="0" x2=".8" y2="1"><stop stop-color="#ffe4ab"/><stop offset=".24" stop-color="#cfa077"/><stop offset=".65" stop-color="#88614f"/><stop offset="1" stop-color="#514652"/></linearGradient>
+ <linearGradient id="woodFace" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#b78562"/><stop offset=".5" stop-color="#68534f"/><stop offset="1" stop-color="#33414b"/></linearGradient>
+ <linearGradient id="stoneTop" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#f5e4c3"/><stop offset=".43" stop-color="#c4bda7"/><stop offset="1" stop-color="#809496"/></linearGradient>
+ <linearGradient id="stoneFace" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#c4bda9"/><stop offset=".46" stop-color="#829190"/><stop offset="1" stop-color="#485964"/></linearGradient>
+ <linearGradient id="support" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#cba97c"/><stop offset=".48" stop-color="#856951"/><stop offset="1" stop-color="#3b414d"/></linearGradient>
+ <clipPath id="tierCell"><rect x="0" y="0" width="360" height="86"/></clipPath>
+</defs>
+<!-- PT_ROMANCE_DAWN_EDGE_LIGHT_HIERARCHY_V31 : casser la répétition des quatre lignes claires sans changer la géométrie. -->
+<!-- PT_ROMANCE_DAWN_ASYMMETRIC_ROOTS_V28 : huit raccords distincts (bois, cordages,
+     brisures de roche), sans palier horizontal, sans bouger les surfaces de pose. -->
+<!-- PT_ROMANCE_DAWN_EDGE_ANCHORS_V23 : chaque plateforme rejoint son bord
+     porteur par un contrefort DIAGONAL court, sans facade ni tablette
+     horizontale continue. Atlas et pieds des heros inchanges. -->
+<!-- PT_ROMANCE_DAWN_PLATFORMS_READABLE_V22 : cadrage des huit appuis elargi
+     horizontalement (ancien 360, visible 240), sans nouveau plancher ni
+     changement de position de personnage. L'atlas reste quatre tranches
+     verticales de 86, une plateforme distincte par tranche. -->
+<!-- PT_ROMANCE_DAWN_INTEGRATED_LANDINGS_V17 : les surfaces de pose ne font plus
+     320px de facade. Le vide du SVG est transparent; les 8 slots / pieds
+     ne sont pas deplaces. V23 les relie au bord dans ce meme atlas. -->
+<g data-romance-landing="wood-4" transform="translate(0 0)"><g clip-path="url(#tierCell)">
+<!-- PT_ROMANCE_DAWN_EDGE_ANCHORS_V23 wood-4 : contrefort du bord terrestre, NON une etagere. -->
+<g data-romance-anchor="wood-4" stroke-linejoin="round">
+<path d="M60 84L60 66L82 61L103 43L119 38L146 55L155 70L137 76L114 61L91 79Z" fill="url(#woodFace)" stroke="#403f49" stroke-width="3.5"/>
+<path d="M69 80L108 46L119 47L97 79Z" fill="url(#support)" stroke="#4c464b" stroke-width="3"/>
+<path d="M61 69L84 64L103 47L119 41" fill="none" stroke="#ddbb8a" stroke-width="2.7" opacity=".8"/>
+<path d="M80 77L118 49M110 57l9 9" fill="none" stroke="#3a3944" stroke-width="3.5"/>
+<path d="M66 56q8-10 16-1t16-8" fill="none" stroke="#c6aa80" stroke-width="2.2" stroke-linecap="round"/>
+</g>
+<!-- Vigie : petite baie posée sur une charpente oblique, pas une terrasse continue. -->
+<path d="M83 43L128 27L198 24L239 31L258 43L249 55L181 57L124 64L91 59Z" fill="url(#woodTop)" stroke="#4e444b" stroke-width="4"/>
+<path d="M91 57L127 60L185 53L249 51L244 67L180 70L135 75L94 69Z" fill="url(#woodFace)" stroke="#463e47" stroke-width="3.5"/>
+<path d="M104 65L119 64L150 83L136 84ZM216 58L230 56L222 84L207 84Z" fill="url(#support)" stroke="#4a444a" stroke-width="3"/>
+<path d="M92 43L128 29L196 26L239 33M130 42L139 65M188 30L194 55" stroke="#f6dfb0" stroke-width="2.6" fill="none" opacity=".44" data-romance-highlight="wood-4"/>
+<circle cx="116" cy="50" r="3" fill="#d9bd8f"/><circle cx="220" cy="42" r="3" fill="#d9bd8f"/><path d="M108 48l18-8m48-4 20 0m27-1 13 4" fill="none" stroke="#51464b" stroke-width="2.4" opacity=".63"/></g></g>
+<g data-romance-landing="wood-3" transform="translate(0 86)"><g clip-path="url(#tierCell)">
+<!-- PT_ROMANCE_DAWN_EDGE_ANCHORS_V23 wood-3 : contrefort du bord terrestre, NON une etagere. -->
+<g data-romance-anchor="wood-3" stroke-linejoin="round">
+<path d="M60 84L60 77L87 65L109 45L126 44L143 61L167 75L152 84L119 64L91 82Z" fill="url(#woodFace)" stroke="#3f434a" stroke-width="3.6"/>
+<path d="M75 79L113 47L127 53L116 64L103 67L90 83Z" fill="#71604f" stroke="#454147" stroke-width="3"/>
+<path d="M62 78L89 67L112 48L125 46" fill="none" stroke="#e0bf91" stroke-width="2.8" opacity=".72"/>
+<path d="M108 58q14-9 27 4t23 11M127 66l-7 14m17-10-3 12" fill="none" stroke="#d2bb91" stroke-width="2.6" opacity=".8"/>
+<path d="M84 74L100 81M118 58l13 19" fill="none" stroke="#3e4146" stroke-width="3.5"/>
+</g>
+<!-- Halle de pêche : petit ponton suspendu et un seul appui diagonal sous la poupe. -->
+<path d="M114 39L151 29L213 33L233 46L215 60L141 62L113 53Z" fill="url(#woodTop)" stroke="#56454b" stroke-width="4"/>
+<path d="M115 55L141 60L216 56L210 72L156 74L126 68Z" fill="url(#woodFace)" stroke="#493f48" stroke-width="3.5"/>
+<path d="M128 68L142 65L179 83L164 84ZM205 66L217 60L226 84L211 84Z" fill="url(#support)" stroke="#463e47" stroke-width="3.5"/>
+<path d="M114 39L151 31L212 35M152 33L160 57M202 39L208 56M136 63l58-3" fill="none" stroke="#f4d4a4" stroke-width="2.5" opacity=".67" data-romance-highlight="wood-3"/>
+<path d="M111 31q-10-9-16 1t7 18" fill="none" stroke="#d7bb90" stroke-width="4"/><path d="M141 39l11-3m19 10 19 0m-27 22 13-2" fill="none" stroke="#583f42" stroke-width="2.3" opacity=".7"/>
+<!-- PT_ROMANCE_DAWN_LOCAL_DRESSING_V30 : filet de peche suspendu, silhouette rompue sur la rive bois. -->
+<g data-romance-dressing="fishing-net-v30" opacity=".84" stroke-linecap="round">
+<path d="M110 44Q99 49 96 64Q93 74 104 81L125 78" stroke="#51454a" stroke-width="3.5" fill="none"/>
+<path d="M100 55L118 79M96 64L126 77M99 74L115 80M107 48L106 79M115 55L121 77" stroke="#cbb691" stroke-width="1.5" fill="none" opacity=".82"/>
+<path d="M96 64Q111 59 121 69M98 72Q112 66 125 74" stroke="#756553" stroke-width="1.7" fill="none"/>
+</g>
+</g></g>
+<g data-romance-landing="wood-2" transform="translate(0 172)"><g clip-path="url(#tierCell)">
+<!-- PT_ROMANCE_DAWN_EDGE_ANCHORS_V23 wood-2 : contrefort du bord terrestre, NON une etagere. -->
+<g data-romance-anchor="wood-2" stroke-linejoin="round">
+<path d="M60 85L60 68L78 65L94 46L109 43L132 55L149 76L131 85L97 70L74 85Z" fill="url(#woodFace)" stroke="#414049" stroke-width="3.6"/>
+<path d="M66 82L96 49L110 47L121 59L99 64L85 83Z" fill="#554c48" stroke="#343d46" stroke-width="3.2"/>
+<path d="M61 70L80 67L97 48L109 46M98 69l17 12" fill="none" stroke="#d9b78d" stroke-width="2.8" opacity=".75"/>
+<path d="M75 75L104 53M109 55L133 76" fill="none" stroke="#373c42" stroke-width="4.2"/>
+<path d="M67 82l-9 3m76-9 6 7" stroke="#bb9c78" stroke-width="2.4" fill="none" opacity=".72"/>
+</g>
+<!-- Atelier de réparation : sol court en biseau et console en porte-à-faux. -->
+<path d="M68 50L124 31L171 34L229 22L247 35L229 54L168 61L116 70L79 66Z" fill="url(#woodTop)" stroke="#4b424b" stroke-width="4.2"/>
+<path d="M80 65L116 70L167 60L230 53L221 70L168 79L123 80L89 76Z" fill="url(#woodFace)" stroke="#45414c" stroke-width="3.6"/>
+<path d="M100 75L115 73L143 84H119ZM195 70L209 67L218 84H202Z" fill="url(#support)" stroke="#47414b" stroke-width="3"/>
+<path d="M73 49L122 33L168 36L226 25M137 32L139 67M185 31L186 58M91 61L226 42" fill="none" stroke="#eed2a0" stroke-width="2.7" opacity=".34" data-romance-highlight="wood-2"/><path d="M101 52l21-7m31-2 16-4m33-9 17-1" fill="none" stroke="#56454a" stroke-width="2.5" opacity=".68"/></g></g>
+<g data-romance-landing="wood-1" transform="translate(0 258)"><g clip-path="url(#tierCell)">
+<!-- PT_ROMANCE_DAWN_EDGE_ANCHORS_V23 wood-1 : contrefort du bord terrestre, NON une etagere. -->
+<g data-romance-anchor="wood-1" stroke-linejoin="round">
+<path d="M60 85L60 74L85 64L107 49L119 40L137 48L162 70L155 85L125 66L92 78L78 85Z" fill="url(#woodFace)" stroke="#3e4149" stroke-width="3.7"/>
+<path d="M77 83L110 47L122 46L132 60L106 73Z" fill="url(#support)" stroke="#3c3e44" stroke-width="3.2"/>
+<path d="M60 77L87 67L113 46L123 43" fill="none" stroke="#e3c49a" stroke-width="3" opacity=".74"/>
+<path d="M98 71L112 80M113 59l24 19" fill="none" stroke="#303b44" stroke-width="4"/>
+<path d="M73 57q14-13 22 0t-3 17m39-16q13-7 21 8" fill="none" stroke="#c1a787" stroke-width="2.6" stroke-linecap="round"/>
+</g>
+<!-- Quai bas : plate-forme de débarquement unique et plus profonde, liée au terrain. -->
+<path d="M103 38L153 29L213 27L273 38L281 55L254 64L186 61L143 69L109 60Z" fill="url(#woodTop)" stroke="#50434b" stroke-width="4"/>
+<path d="M109 60L144 67L186 59L256 63L275 55L271 76L210 83L160 79L126 82L112 74Z" fill="url(#woodFace)" stroke="#483e49" stroke-width="3.8"/>
+<path d="M123 73L137 74L139 85H122ZM245 70L260 68L263 85H247Z" fill="url(#support)" stroke="#493f4a" stroke-width="3.5"/>
+<path d="M110 38L151 31L211 29L268 38M146 32L150 66M213 31L218 63M133 71l130-6" stroke="#f8dfa9" stroke-width="2.6" fill="none" opacity=".62" data-romance-highlight="wood-1"/><path d="M144 44l25-5m30 5 22 1m20 9 18 2" fill="none" stroke="#534850" stroke-width="2.4" opacity=".6"/>
+<!-- PT_ROMANCE_DAWN_LOCAL_DRESSING_V30 : amarres basses irregulieres, pas de nouveau palier. -->
+<g data-romance-dressing="low-mooring-v30" opacity=".84" stroke-linecap="round">
+<path d="M264 57Q278 56 284 67Q288 75 279 81" stroke="#4a4146" stroke-width="4.1" fill="none"/>
+<path d="M265 58Q278 61 281 71Q283 77 276 81" stroke="#dfbf8d" stroke-width="1.9" fill="none"/>
+<path d="M270 63Q273 59 278 65M278 75Q284 73 285 79" stroke="#86694e" stroke-width="2" fill="none"/>
+</g>
+</g></g>
+</svg>

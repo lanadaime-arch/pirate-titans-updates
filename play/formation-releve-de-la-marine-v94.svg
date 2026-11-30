@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650" preserveAspectRatio="none">
+<defs><linearGradient id="w" x2="1" y2=".4"><stop stop-color="#526f7b"/><stop offset=".65" stop-color="#90a29d"/><stop offset="1" stop-color="#657d86"/></linearGradient><linearGradient id="r" x2="1" y2=".5"><stop stop-color="#899b99"/><stop offset="1" stop-color="#354f60"/></linearGradient></defs>
+<!-- PT_RELEVE_MARINE_V98_ALIGNMENT: V97 review at 390x844 (JPEG 2x), console centers 475/590/710/825 vs landing centers 545/640/730/825. Formation scale ~0.77 raster px per SVG unit; translate upper three pairs +90/+65/+26, lowest pair unchanged. Candidate only; verify actual 320/390/480 rendering. -->
+<g id="PT_RELEVE_MARINE_V97_BUTTRESSES" stroke-linejoin="round">
+<path d="M0 0H63L87 52 93 92 82 133 97 185 88 245 100 290 89 347 103 399 96 457 110 520 102 586 120 650H0Z" fill="url(#w)" stroke="#344f60" stroke-width="4"/>
+<path d="M900 0H836L812 63 806 107 817 151 802 209 811 265 798 315 808 366 795 421 804 477 789 534 800 590 780 650H900Z" fill="url(#r)" stroke="#344f60" stroke-width="4"/>
+<g fill="#b6b9a5" stroke="#4c6874" stroke-width="3">
+<path d="M17 104L81 96 128 119 106 137 85 155 69 133 17 139Z" transform="translate(0 90)"/>
+<path d="M11 261L87 247 135 270 107 294 88 307 70 282 11 296Z" transform="translate(0 65)"/>
+<path d="M19 416L98 401 142 425 112 447 96 464 75 442 19 452Z" transform="translate(0 26)"/>
+<path d="M8 558L101 548 148 575 119 596 102 613 80 589 8 597Z" transform="translate(0 0)"/>
+<path d="M883 100L816 96 772 122 792 142 815 157 833 134 883 137Z" transform="translate(0 90)"/>
+<path d="M889 263L811 249 765 274 791 296 812 311 830 285 889 298Z" transform="translate(0 65)"/>
+<path d="M878 416L803 404 758 428 787 451 803 466 825 442 878 455Z" transform="translate(0 26)"/>
+<path d="M892 559L798 550 752 575 780 597 800 614 821 590 892 599Z" transform="translate(0 0)"/>
+</g>
+<g fill="none" stroke="#d4cbb1" stroke-width="3" opacity=".72"><path d="M9 109L79 103 119 122" transform="translate(0 90)"/><path d="M9 266L85 254 125 272" transform="translate(0 65)"/><path d="M9 422L95 410 132 428" transform="translate(0 26)"/><path d="M9 565L100 556 138 578" transform="translate(0 0)"/><path d="M891 108L820 103 781 124" transform="translate(0 90)"/><path d="M891 269L814 258 775 275" transform="translate(0 65)"/><path d="M891 424L806 412 768 429" transform="translate(0 26)"/><path d="M891 566L799 558 762 578" transform="translate(0 0)"/></g>
+<g fill="none" stroke="#425e6b" stroke-width="2" opacity=".8"><path d="M0 54L73 49M21 54V94M0 190L93 182M45 191V244M0 338L89 332M33 338V399M0 495L101 487M52 495V550M900 58L824 54M868 58V93M900 195L807 190M851 195V247M900 349L806 343M866 349V406M900 503L798 496M845 503V550"/></g>
+</g></svg>

@@ -1,0 +1,210 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 580" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Romance Dawn, village maritime au lever du jour, illustration originale Pirate Titans">
+<defs>
+ <linearGradient id="daybreak" x1=".12" y1="0" x2=".78" y2="1"><stop stop-color="#254b71"/><stop offset=".31" stop-color="#477f99"/><stop offset=".64" stop-color="#96c4bb"/><stop offset=".91" stop-color="#f3d5a5"/><stop offset="1" stop-color="#c8bd94"/></linearGradient>
+ <radialGradient id="morning" cx=".5" cy=".5" r=".5"><stop stop-color="#fffde0" stop-opacity=".92"/><stop offset=".14" stop-color="#fff1b7" stop-opacity=".81"/><stop offset=".39" stop-color="#f8c892" stop-opacity=".45"/><stop offset="1" stop-color="#f2b77b" stop-opacity="0"/></radialGradient>
+ <linearGradient id="bay" x1="0" y1="0" x2=".2" y2="1"><stop stop-color="#8cc8b9"/><stop offset=".07" stop-color="#458da2"/><stop offset=".51" stop-color="#23677e"/><stop offset="1" stop-color="#1b435d"/></linearGradient>
+ <linearGradient id="cliff" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#6c8e86"/><stop offset=".46" stop-color="#487767"/><stop offset="1" stop-color="#274f58"/></linearGradient>
+ <linearGradient id="plaster" x1="0" y1="0" x2=".9" y2=".8"><stop stop-color="#fff0cf"/><stop offset=".32" stop-color="#d2c7a6"/><stop offset=".74" stop-color="#b0a98f"/><stop offset="1" stop-color="#71807e"/></linearGradient>
+ <linearGradient id="roof" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f1bb83"/><stop offset=".24" stop-color="#c67857"/><stop offset=".66" stop-color="#904e52"/><stop offset="1" stop-color="#483d53"/></linearGradient>
+ <linearGradient id="wood" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#ecbb82"/><stop offset=".2" stop-color="#ad7756"/><stop offset=".64" stop-color="#765447"/><stop offset="1" stop-color="#453948"/></linearGradient>
+ <linearGradient id="windmill" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#e5d4b3"/><stop offset=".55" stop-color="#b0a791"/><stop offset="1" stop-color="#6c7e80"/></linearGradient>
+ <pattern id="linen" width="43" height="39" patternUnits="userSpaceOnUse"><path d="M3 19l10-4M24 28l9-2M12 6l4-3" stroke="#fff5d9" stroke-width="1.2" opacity=".25"/><circle cx="31" cy="10" r="1.3" fill="#fbe2be" opacity=".23"/></pattern>
+ <pattern id="masonry" width="39" height="28" patternUnits="userSpaceOnUse"><path d="M0 2H39M0 27H39M21 2V13M5 13H39M11 14V27" stroke="#596d72" stroke-width="1.4" fill="none" opacity=".22"/></pattern>
+ <pattern id="roofTiles" width="24" height="14" patternUnits="userSpaceOnUse"><path d="M0 4Q6 10 12 4T24 4M0 14Q6 8 12 14T24 14" fill="none" stroke="#4a3e4d" stroke-width="1.5" opacity=".38"/></pattern>
+ <pattern id="waterGrain" width="86" height="43" patternUnits="userSpaceOnUse"><path d="M0 12q20-7 40 0t44-2M15 32q18-5 33 0t30-2" fill="none" stroke="#e0e0c2" stroke-width="1.5" opacity=".18"/></pattern>
+ <pattern id="stone" width="80" height="49" patternUnits="userSpaceOnUse"><path d="M4 32q16-19 35-10m4 10q20-13 35-4M8 41l24-5m26 10l17-10" stroke="#f3dcb4" stroke-width="2" opacity=".24" fill="none"/></pattern>
+<!-- Trames integrees et legeres: pas de filtres SVG couteux. -->
+<pattern id="maritimeGrain" width="113" height="79" patternUnits="userSpaceOnUse">
+ <path d="M4 17q16-6 31 0m32 11q12-4 29 0M13 60q19-5 41-1m15 9 19-4" fill="none" stroke="#f6edcf" stroke-width="2.1" opacity=".17"/>
+ <path d="M31 31l12-4m48 18 12-5m-87 38 7-3" fill="none" stroke="#1e5060" stroke-width="1.5" opacity=".19"/>
+</pattern>
+<linearGradient id="harbourReflection" x1="0" y1="0" x2=".35" y2="1">
+ <stop stop-color="#e7dfbb" stop-opacity=".42"/>
+ <stop offset=".48" stop-color="#a6d0bf" stop-opacity=".12"/>
+ <stop offset="1" stop-color="#234f64" stop-opacity="0"/>
+</linearGradient>
+</defs>
+<!-- Daybreak over a sheltered maritime island, with 3 planes of landscape. -->
+<path d="M0 0H900V580H0Z" fill="url(#daybreak)"/>
+<path d="M0 0H900V580H0Z" fill="url(#linen)" opacity=".57"/>
+<ellipse cx="733" cy="115" rx="220" ry="184" fill="url(#morning)"/>
+<circle cx="736" cy="115" r="38" fill="#ffedbd" opacity=".78"/>
+<path d="M0 140q58-33 114-11q14-22 41-17q22-28 56-16q33 0 47 24q43-9 59 20q-26 18-56 15H30Z" fill="#f4e8d1" opacity=".39"/>
+<path d="M14 134q50-17 94-10m70-26q36-12 62 13m389-30q38-20 74-7" stroke="#fff4dc" stroke-width="6" fill="none" opacity=".32" stroke-linecap="round"/>
+<path d="M482 147q53-21 106 0q39-35 84-22q34-13 66 20q42-8 79 20q-120 14-335-18Z" fill="#e9e4cc" opacity=".32"/>
+<!-- Far horizon, luminous haze and vegetation silhouettes. -->
+<path d="M0 322Q92 269 164 310Q258 235 345 290Q427 244 504 287Q605 212 690 285Q800 233 900 282V403H0Z" fill="#739a9b" opacity=".73"/>
+<path d="M0 348Q113 305 207 333Q317 275 397 322Q488 270 578 310Q670 285 751 322Q828 282 900 302V419H0Z" fill="#467d83" opacity=".76"/>
+<path d="M0 354Q99 291 155 322l24-20 33 11q56-48 108-30m228 30q49-28 79-13l27-14 24 17" stroke="#d2ddc1" stroke-width="3" fill="none" opacity=".36"/>
+<path d="M0 370q141-29 239 1t217-13t225 5t219-10v76H0Z" fill="#b5c4a3" opacity=".3"/>
+<path d="M0 386H900V580H0Z" fill="url(#bay)"/>
+<path d="M0 391H900" stroke="#eff2ca" stroke-width="5" opacity=".42"/>
+<path d="M0 397H900V580H0Z" fill="url(#waterGrain)"/>
+<path d="M0 385H900V578H0Z" fill="url(#maritimeGrain)" opacity=".62"/>
+<path d="M572 390q45 73 18 171h115q-29-97 42-171Z" fill="url(#harbourReflection)" opacity=".43"/>
+<g stroke="#e4e8c9" stroke-width="2.4" stroke-linecap="round" fill="none" opacity=".32">
+ <path d="M64 441l25-3m-10 15 36-3m-92 51 39-5m199-36 35 2m-51 38 25-4"/>
+ <path d="M545 411l29-3m-11 24 49-5m70 24 43-3m-8 41 27-4m-207 70 37-5"/>
+ <path d="M818 424l33-5m-30 38 38-4m-91 83 48-7M387 521l26-2"/>
+</g>
+<path d="M0 425q85-7 170-1t190 0t188-4t163 5t189-4M34 471q107-4 192 2t176-4t187 0t181 4t128-2M0 537q84 2 157-5t158 3t173-7t205 1t207-6" fill="none" stroke="#acdcd0" stroke-width="2.2" opacity=".21"/>
+<path d="M14 407q24-5 54 0m82 20q23-5 47 0m350-12q44-4 68 1m101 16q28-6 46-1M325 510q27-5 48-2m239 4q45-4 66 1" stroke="#fff6cf" stroke-width="3" stroke-linecap="round" fill="none" opacity=".34"/>
+<!-- Petite cote boisee et toitures a mi-distance, silhouettes irregulieres. -->
+<g opacity=".65">
+ <path d="M41 350q14-30 24-52 9-3 15 5l23 43m678 7q12-41 30-56 13 6 16 16l27 43" fill="#315b62" stroke="#294d55" stroke-width="5"/>
+ <path d="M58 320q-13-26-31-23m31 23q-2-30 18-40m-16 44q29-24 46-19M805 317q-14-22-34-22m33 23q18-30 34-29m-32 27q29-8 49 5" fill="none" stroke="#3b6c65" stroke-width="10" stroke-linecap="round"/>
+ <path d="M87 345l24-25 39 9 18 27m551-1 35-28 30 9 13 24" fill="#9b927c" stroke="#526e6a" stroke-width="5"/>
+ <path d="M92 341l20-22 37 8m576 23 29-23 27 8" fill="none" stroke="#dfc1a1" stroke-width="4"/>
+</g>
+<!-- Island geology on the left and right: not geometric blocks. -->
+<path d="M0 336Q50 315 97 334Q123 324 172 352Q206 362 238 382L258 456L0 468Z" fill="url(#cliff)" stroke="#3e6d72" stroke-width="7"/>
+<path d="M0 345Q54 334 92 350Q137 334 184 374" fill="none" stroke="#acd3a5" stroke-width="14" opacity=".45"/>
+<path d="M0 398q37-12 67 6t55-4t79 7M0 450l60-14 30 17 35-9 48 14" fill="none" stroke="#274b5b" stroke-width="8" opacity=".58"/>
+<path d="M674 400Q734 337 784 353Q854 332 900 341V508l-200-30Z" fill="url(#cliff)" stroke="#325b61" stroke-width="8"/>
+<path d="M708 393q54-43 93-27t99-20" stroke="#b9d49c" stroke-width="15" fill="none" opacity=".48"/>
+<path d="M735 441l34-9 27 10 32-14 72 19" stroke="#2d545c" stroke-width="8" fill="none" opacity=".67"/>
+<!-- Distant white-walled cottages with uneven terracotta roofs. -->
+<g transform="translate(245 308) scale(.66)" opacity=".85">
+ <path d="M0 61L16 4L104-16L128 63Z" fill="url(#plaster)" stroke="#627375" stroke-width="6"/>
+ <path d="M-13 14L48-52L112-27L129 0L49-32L2 26Z" fill="url(#roof)" stroke="#6a5054" stroke-width="8"/>
+ <path d="M24 20h28v32H24ZM78 10h28v39H78Z" fill="#385a68" stroke="#ead2b0" stroke-width="5"/>
+ <path d="M6 61h130" stroke="#d4aa81" stroke-width="8"/>
+ <path d="M18 7l15-5m24-7l28-9M8 57l18-8m45 4l25-9" stroke="#fff0d3" stroke-width="4" opacity=".54"/>
+</g>
+<g transform="translate(610 301) scale(.72)" opacity=".9">
+ <path d="M0 67V1L32-14L126-2L135 69Z" fill="url(#plaster)" stroke="#5f6e70" stroke-width="6"/>
+ <path d="M-14 11L56-49L140-8L131 12L54-27L0 31Z" fill="url(#roof)" stroke="#594657" stroke-width="8"/>
+ <path d="M20 19h31v33H20ZM85 19h27v33H85Z" fill="#3d6371" stroke="#f5dbac" stroke-width="5"/>
+ <path d="M63 67V31q0-19 14-19t14 19v36" fill="#53636a" stroke="#d4bd96" stroke-width="5"/>
+ <path d="M20 57l27-5m50 8l17-4" stroke="#f3e4bd" stroke-width="4" opacity=".62"/>
+</g>
+<!-- Signature Romance Dawn: mill overlooking the village, atmospheric mid distance. -->
+<g transform="translate(324 315) scale(.72)">
+ <path d="M-24 63L-20-66L10-98L42-68L40 63Z" fill="url(#windmill)" stroke="#5f676b" stroke-width="7"/>
+ <path d="M-29-66L12-118L48-70L11-93Z" fill="url(#roof)" stroke="#5b4b53" stroke-width="5"/>
+ <path d="M-17-41L28-41M-16-1L31-1M-19 40L35 40" stroke="#eee6c9" stroke-width="3" opacity=".46"/>
+ <path d="M-3 61V24q0-19 15-19t15 19v37" fill="#43596a" stroke="#efd4a7" stroke-width="4"/>
+ <circle cx="12" cy="-54" r="8" fill="#674f4c" stroke="#fff1c6" stroke-width="3"/>
+ <g transform="translate(12-54)" fill="url(#wood)" stroke="#5f4a4f" stroke-width="3">
+  <path d="M-5-5l-16-76 18-8 13 80Z"/>
+  <path d="M5-4l78-15 7 18-77 13Z"/>
+  <path d="M4 5l17 76-18 8-13-80Z"/>
+  <path d="M-4 5l-78 13-8-18 78-12Z"/>
+ </g>
+ <g stroke="#e9dfbc" stroke-width="2.3" opacity=".75" fill="none"><path d="M-15-79L1-16M70-13L17 0M9 67L1 11M-67 14L-18 2"/></g>
+ <circle cx="12" cy="-54" r="13" fill="#8f694e" stroke="#fbe3a7" stroke-width="5"/>
+ <circle cx="12" cy="-54" r="3" fill="#fae1a8"/>
+</g>
+<!-- Palissades de peche, caisses et bois flottant en profondeur : aucune silhouette de heros. -->
+<g opacity=".67">
+ <path d="M86 438l-1-59m28 57-1-52m28 54-1-47" stroke="#513f49" stroke-width="8"/>
+ <path d="M82 397q31 9 61 1M81 421q31-9 63-3" fill="none" stroke="#c89d73" stroke-width="5"/>
+ <path d="M754 445l9-64m33 58 5-50m29 57 11-53" stroke="#534750" stroke-width="7"/>
+ <path d="M759 401q37 14 80 0m-85 26q37-11 82 0" fill="none" stroke="#be9978" stroke-width="4.5"/>
+</g>
+<!-- Foreground seaside port, breakwater and fishing boats: depth without hero cut-outs. -->
+<path d="M-15 472Q63 454 126 461Q212 451 261 469L270 496L-15 505Z" fill="#786e5b" stroke="#40585c" stroke-width="8"/>
+<path d="M0 474Q109 456 245 477" fill="none" stroke="#dfbd8f" stroke-width="9" opacity=".72"/>
+<path d="M4 497l35-13 37 9 21-7 37 13 33-6 38 13 45-9" stroke="#304c57" stroke-width="5" fill="none" opacity=".58"/>
+<path d="M682 465Q769 442 912 469L916 516L708 509Z" fill="#776c60" stroke="#38535c" stroke-width="7"/>
+<path d="M707 474q93-24 201 1" stroke="#d8b787" stroke-width="10" fill="none" opacity=".67"/>
+<path d="M703 503l23-7 23 13 34-10 38 14 28-13 32 11" fill="none" stroke="#315262" stroke-width="6" opacity=".58"/>
+<!-- PT_ROMANCE_DAWN_PIER_SHORELINE_V5 : jetée raccourcie, attachée à la côte gauche,
+     laissant le centre de l’arène libre ; transformation purement illustrative. -->
+<!-- PT_ROMANCE_DAWN_PIER_RECESS_V29 : la diagonale de decor ne doit plus
+     imiter une longue tablette sous les plateformes des heros. Reduction
+     UNIQUEMENT horizontale a partir de l'ancrage côtier, pilotis conserves. -->
+<g data-romance-detail="pier-shoreline" transform="translate(165 474) scale(.58 .72) translate(-165 -474)" opacity=".87">
+
+<!-- PT_ROMANCE_DAWN_PIER_PILINGS_V6 : pilotis REELS immerges, ombres et lignes d'eau,
+     rendus derriere le tablier pour ancrer le quai sans remplir l'arene. -->
+<g data-romance-detail="pier-pilings" stroke-linejoin="round">
+ <g fill="url(#wood)" stroke="#3b414a" stroke-width="4">
+  <path d="M207 449l-2 82 22-5 2-75Z"/>
+  <path d="M282 434l0 65 18-5-2-62Z"/>
+  <path d="M359 416l1 49 13-4-2-47Z"/>
+ </g>
+ <g fill="none" stroke="#f2cda0" stroke-width="2.5" opacity=".56">
+  <path d="M213 465l-1 52m75-68 1 40m77-64 1 29"/>
+ </g>
+ <g fill="none" stroke="#24495c" stroke-linecap="round" opacity=".38">
+  <path d="M187 529q22-7 50-2M268 499q24-7 48-5M347 465q20-5 36-3" stroke-width="7"/>
+  <path d="M196 534q23-5 38-3M277 503q18-3 32-3M357 469q13-3 25-2" stroke="#b0d5ca" stroke-width="2"/>
+ </g>
+</g>
+
+<!-- Pier foreshortening: converges toward a small distant harbour. -->
+<path d="M176 451L366 409L460 416L248 488Z" fill="url(#wood)" stroke="#413d46" stroke-width="6" opacity=".85"/>
+<path d="M196 449L368 416L436 422L234 483" fill="none" stroke="#f1cf96" stroke-width="4" opacity=".68"/>
+<g stroke="#4a3c41" stroke-width="7"><path d="M214 451L241 474M261 441L285 464M318 431L337 446M372 423l9 14"/></g>
+<path d="M194 455L236 471L447 418M214 466L418 424" fill="none" stroke="#261f2e" stroke-width="2" opacity=".43"/>
+<g fill="#b48b68" stroke="#51424b" stroke-width="2.2">
+ <path d="M248 440l19-3 5 14-18 4Z"/><path d="M304 429l12-2 3 11-13 3Z"/>
+ <path d="M377 418l10 0 3 8-11 1Z"/>
+</g>
+<g fill="url(#wood)" stroke="#49414a" stroke-width="4">
+ <path d="M203 453l14 1v40l-17 3Z"/><path d="M285 437l10-2 2 34-13 4Z"/><path d="M361 419l7-2 2 21-9 2Z"/>
+</g>
+<!-- PT_ROMANCE_DAWN_PIER_DEPTH_V3: jetee habitee, planches reparées et amarres.
+     Aucun personnage de décor; préserver le passage central pour le futur ennemi. -->
+<g data-romance-detail="pier-walkway" fill="none" stroke-linecap="round">
+ <path d="M176 465q76 1 134 14t130-12" stroke="#193e54" stroke-width="13" opacity=".25"/>
+ <path d="M173 476q76 13 153 12" stroke="#c7d4bc" stroke-width="2.3" opacity=".3"/>
+ <path d="M190 453q79-24 171-38" stroke="#ffe0aa" stroke-width="3.5" opacity=".55"/>
+ <path d="M197 462l36 12M241 448l36 15M286 438l31 17M330 429l25 13M367 422l22 11" stroke="#3b343e" stroke-width="4" opacity=".85"/>
+ <path d="M201 460l29 10M246 445l29 13M289 435l27 14M336 425l20 11" stroke="#f4d3a4" stroke-width="2.1" opacity=".61"/>
+ <path d="M204 484q32 6 63 3m6 5q34 1 60-5m9-3q25-3 46-11" stroke="#234b5a" stroke-width="5" opacity=".35"/>
+ <path d="M187 457q-5-11 2-21m50 21q-5-13 3-21M295 432q-3-12 4-18" stroke="#655448" stroke-width="3.5" opacity=".8"/>
+</g>
+<g data-romance-detail="pier-moorings" fill="url(#wood)" stroke="#463d45" stroke-width="3">
+ <path d="M182 444l10-1 3 36-12-1Z"/>
+ <path d="M230 435l9-1 3 33-10 2Z"/>
+ <path d="M297 417l8-1 1 26-9 3Z"/>
+ <path d="M170 484l25-3 8 13-28 6Z"/>
+</g>
+<g fill="none" stroke="#e2bd8e" stroke-width="2.6" opacity=".78">
+ <path d="M185 451q-17-9-17 7t16 12m51-29q12-15 19-1t-15 21"/>
+ <path d="M179 488l12-2m42-39 4-4m66-19-2 10"/>
+</g>
+</g>
+<!-- PT_ROMANCE_DAWN_BOAT_DEPTH_V4 : la barque est un accent de second plan, non un sujet central concurrent du combat. -->
+<g transform="translate(614 433) scale(.76)">
+ <path d="M-63 15Q-21 29 56 9L32 33Q-19 52-49 31Z" fill="#6c5149" stroke="#353d49" stroke-width="5"/>
+ <path d="M-50 16Q-11 21 42 13" fill="none" stroke="#f9d49a" stroke-width="3"/>
+ <path d="M-8 9l-2-82" stroke="#5a4a4b" stroke-width="5"/>
+ <path d="M-10-69Q22-46 26 8L-10 3Z" fill="#efe3c6" stroke="#a8a58f" stroke-width="3"/>
+ <path d="M-13-68Q-43-44-45 7L-13 2Z" fill="#dfd5bd" stroke="#92968c" stroke-width="3" opacity=".83"/>
+ <path d="M-10-65L23 3M-10-65L-43 2" stroke="#c7ad8f" stroke-width="2"/>
+<!-- De vraies voiles cousues et legerement usees, pas des triangles vierges. -->
+ <path d="M-9-62q17 31 19 60M-6-38q18 16 26 33M-39-4q16-10 27-8" fill="none" stroke="#a9a28e" stroke-width="1.8" opacity=".68"/>
+ <path d="M-5-45l9 8-7 9-8-8Z" fill="#b8ac94" opacity=".4"/>
+ <path d="M-2-73v-13" stroke="#453c43" stroke-width="2.5"/>
+ <path d="M-2-87l23 6-20 11Z" fill="#bd6953" stroke="#624d4d" stroke-width="2.3"/>
+ <path d="M-49 23Q-9 48 28 26" fill="none" stroke="#b58c68" stroke-width="2.5" opacity=".67"/>
+ <path d="M-38 26l-3 7m26-3-2 9m25-10 3 7" stroke="#312e3b" stroke-width="2.2" opacity=".51"/>
+  <path d="M-37 25q21 6 39 2m6-1 17-4" stroke="#f0c592" stroke-width="1.8" fill="none" opacity=".64"/>
+  <path d="M-23-27q12 4 20 11m4-31q13 8 17 20" fill="none" stroke="#fff0cc" stroke-width="1.5" opacity=".35"/>
+</g>
+<g transform="translate(774 478) scale(.64)">
+ <path d="M-65 12Q-12 35 61 9L34 38Q-17 53-54 31Z" fill="#9c6a58" stroke="#4f454a" stroke-width="6"/>
+ <path d="M-12 4v-89" stroke="#60434c" stroke-width="5"/>
+ <path d="M-9-83Q28-63 34 4L-9 2Z" fill="#f7deae" stroke="#a69a83" stroke-width="4"/>
+</g>
+<!-- Cordages des barques et fausse perspective de leur reflet sur les vagues. -->
+<path d="M568 483q38 10 74-2M745 508q31 14 60 0" stroke="#caad86" stroke-width="2.6" fill="none" opacity=".26"/>
+<g fill="none" stroke="#e6d6b5" stroke-width="2" stroke-linecap="round" opacity=".29">
+ <path d="M568 497l53-5m-31 12 39-3m129 39 41-2m-86 29 55-4"/>
+</g>
+<g fill="#7b6357" stroke="#4c464b" stroke-width="3">
+ <path d="M279 477l20-4 4 13-23 5Z"/>
+ <path d="M318 469l18-2 3 12-19 4Z"/>
+</g>
+<path d="M285 481l12-3m24-4 12-2" stroke="#e5c494" stroke-width="2.3"/>
+<!-- Ropes, painted posts, hanging lanterns, floating seafoam. -->
+<path d="M156 463q-9-16-7-31m34 22q-11-18-8-33M720 466q9-12 8-26" stroke="#3e3e4a" stroke-width="6" fill="none"/>
+<path d="M147 433q16 10 30 0M723 439q16 7 30 0" stroke="#f6d0a0" stroke-width="3" fill="none"/>
+<g fill="#f0b76d" stroke="#644f4c" stroke-width="3"><path d="M143 425h15v20h-15Z"/><path d="M724 434h14v18h-14Z"/></g>
+<path d="M147 432h8M727 441h9" stroke="#fff1c1" stroke-width="2.5"/>
+<path d="M320 551q37-12 70-6m141-3q42-11 77-4M32 560q30-8 63-6M709 548q52-9 95-1" stroke="#f7e7ca" stroke-width="2.5" fill="none" opacity=".31" stroke-linecap="round"/>
+<path d="M0 0H900V580H0Z" fill="url(#linen)" opacity=".38"/>
+</svg>

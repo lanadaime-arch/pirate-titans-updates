@@ -1,5 +1,5 @@
 {
-  "versionCode": 987,
-  "versionName": "0.9.87",
-  "notes": "Audit des captures 21114/21115/21116 et TT2 21097/21096 : séparation semi-ouverte maintenue au bon niveau, bandes flèche/croix et DPS/or compactées, stage entièrement visible en vue agrandie, toasts sous les fiches."
+  "versionCode": 988,
+  "versionName": "0.9.88",
+  "notes": "Version de test V177 : décors, plateformes et interface en chantier. Validation artistique sur téléphone après mise à jour. Études ennemies non toutes intégrées."
 }

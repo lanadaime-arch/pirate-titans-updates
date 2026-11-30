@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 580" preserveAspectRatio="none" role="img" aria-label="Ruruka cité portuaire et tour de la brume arc-en-ciel">
+<defs><linearGradient id="sky" x2=".1" y2="1"><stop stop-color="#436b93"/><stop offset=".5" stop-color="#a6c9c9"/><stop offset="1" stop-color="#e7dab9"/></linearGradient>
+<linearGradient id="water" x2=".1" y2="1"><stop stop-color="#9ccfc4"/><stop offset=".5" stop-color="#438dad"/><stop offset="1" stop-color="#285b79"/></linearGradient>
+<linearGradient id="mist" x1="0" x2="1" y2=".4"><stop stop-color="#b1c9f9" stop-opacity=".1"/><stop offset=".21" stop-color="#dea9d7" stop-opacity=".8"/><stop offset=".43" stop-color="#f0c9a3" stop-opacity=".8"/><stop offset=".65" stop-color="#e9e9b9" stop-opacity=".75"/><stop offset=".8" stop-color="#9ddacc" stop-opacity=".75"/><stop offset="1" stop-color="#9daee6" stop-opacity=".1"/></linearGradient>
+<linearGradient id="stone" x2=".5" y2="1"><stop stop-color="#ded2bd"/><stop offset=".5" stop-color="#9399a4"/><stop offset="1" stop-color="#455e75"/></linearGradient></defs>
+<!-- PT_RURUKA_SCENE_V63 : création originale pour Ruruka, port, tour, brume et marées -->
+<path d="M0 0H900V580H0Z" fill="url(#sky)"/>
+<g data-ruruka="sky-and-clouds"><path d="M0 167q134-48 234-14t260-8t226-8t180 12v99H0Z" fill="#e9f0e8" opacity=".24"/>
+<path d="M12 119q49-38 91-20q51-39 105 7l40 25q-120-15-236 3Z" fill="#f9e9db" opacity=".61"/>
+<path d="M485 99q46-35 87-13q45-20 80 8l36 18q-120-13-203 2Z" fill="#e8eae5" opacity=".58"/>
+<path d="M292 139l11-9 15 6m36-29 15-9 15 11m360 44 13-9 12 9" stroke="#536d85" stroke-width="3" fill="none"/>
+</g>
+<path d="M0 298q177-5 299 8t253-1t348 0v275H0Z" fill="url(#water)"/>
+<g data-ruruka="rainbow-mist"><path d="M201 214q104-77 219-27t181-13q72-26 133 6q89 45 166 14v112q-147 28-265 11t-224 3q-114-25-210-6Z" fill="url(#mist)" opacity=".87"/>
+<path d="M174 237q95-50 182-20t173-11t176 13t180-17" stroke="#e5b5dc" stroke-width="19" fill="none" opacity=".2"/>
+<path d="M180 269q104-33 191-7t171-15t176 12t175-15" stroke="#f3dfa7" stroke-width="21" fill="none" opacity=".21"/>
+<path d="M208 292q100-21 185 0t159-10t182 15t164-9" stroke="#a9e1d2" stroke-width="20" fill="none" opacity=".22"/>
+<path d="M247 199q99-28 183 8t163-13" stroke="#f9e8e6" stroke-width="10" fill="none" opacity=".18"/>
+</g>
+<g data-ruruka="far-shore"><path d="M0 320l68-48 42 14 43-28 41 24 49-8 48 55v49H0Z" fill="#7898a0" opacity=".59"/>
+<path d="M537 314l51-26 41 14 49-33 54 32 72-32 96 8v94H537Z" fill="#6b8d9b" opacity=".52"/>
+<path d="M0 372q118-14 215-2t215-12t240 8t230-10" stroke="#d2ebdf" stroke-width="8" fill="none" opacity=".29"/>
+</g>
+<g data-ruruka="old-harbor-town"><path d="M0 351l87-31 84 18 56-28 104 35v120H0Z" fill="#848b96" stroke="#55677a" stroke-width="6"/>
+<path d="M10 344l71-40 54 25 35-35 72 34 69-24 54 31" fill="#9c777c" stroke="#665569" stroke-width="7"/>
+<path d="M10 358l48-8v84H10Zm73-9 63 6v89H83Zm99 7 46-11v91h-46Zm77-4 63 3v91h-63Z" fill="#b2aaa5"/>
+<path d="M17 366h25v29H17Zm77 7h27v31H94Zm99-6h22v32h-22Zm79-5h24v30h-24Z" fill="#435f74"/>
+<path d="M17 404h25v26H17Zm77 8h27v26H94Zm99-7h22v27h-22Zm79-6h24v27h-24Z" fill="#536f80"/>
+<path d="M18 356h23m55 6 31 4m66-8 21-4m64 5 26 3" stroke="#e7c8a8" stroke-width="5"/>
+<path d="M0 443q115-19 224-2t155-1l37 140H0Z" fill="#6b7781"/>
+<path d="M0 464q157-9 272 5t132 16" stroke="#dac3b5" stroke-width="8" fill="none"/>
+<path d="M2 488q132-6 251 6t151 16" stroke="#4f6475" stroke-width="9" fill="none"/>
+</g>
+<g data-ruruka="rainbow-tower" transform="translate(648 99)">
+<path d="M-54 272q62-16 123-7l16 35q-74 12-146-2Z" fill="#6c788a" stroke="#506278" stroke-width="6"/>
+<path d="M-17 268 0 40 39 40 53 268Z" fill="url(#stone)" stroke="#4c6980" stroke-width="9"/>
+<path d="M-35 46q32-38 86 0l-8 22H-20Z" fill="#cdd0c6" stroke="#657b8d" stroke-width="6"/>
+<path d="M3 40 16 2l27 37Z" fill="#9eaebb" stroke="#5c7487" stroke-width="5"/>
+<path d="M-13 106h60m-62 54h67m-73 52h76" stroke="#d4c7b9" stroke-width="6"/>
+<path d="M11 82h14v27H11Zm-3 60h19v30H8Zm-3 63h23v30H5Z" fill="#3d5d78"/>
+<path d="M-21 251h79v25h-79Z" fill="#728a9c" stroke="#49657f" stroke-width="6"/>
+<path d="M-16 67q-46 81-60 183m123-178q47 87 51 176" stroke="#b5babc" stroke-width="8" fill="none"/>
+<path d="M-65 200q-23 8-35 43" stroke="#d4b5a7" stroke-width="8" fill="none"/>
+<path d="M83 227h33v34H83Z" fill="#a49c96" stroke="#5c7787" stroke-width="5"/>
+</g>
+<g data-ruruka="harbor-piers-and-clock"><path d="M348 394q99-30 179-2l21 27q-91-12-182 21Z" fill="#a28d85" stroke="#5b6d78" stroke-width="8"/>
+<path d="M379 423v79m40-99 9 90m46-91 10 87m42-81 9 74" stroke="#5d6370" stroke-width="10"/>
+<path d="M355 391q99-26 190 21" stroke="#ecd4b3" stroke-width="7" fill="none"/>
+<path d="M372 373v-43m109 49v-48" stroke="#526a80" stroke-width="6"/>
+<path d="M365 335q57-25 124 2" stroke="#f1dbb7" stroke-width="7" fill="none"/>
+<path d="M773 360l53-10 31 46-14 22-69-11Z" fill="#8c9aa0" stroke="#526b7e" stroke-width="6"/>
+<path d="M790 362v-49m27 49v-48" stroke="#a7afb1" stroke-width="7"/>
+<path d="M777 317q40-25 69 1l-13 11h-48Z" fill="#a47c85" stroke="#586879" stroke-width="5"/>
+<circle cx="811" cy="382" r="17" fill="#eddbb7" stroke="#58738a" stroke-width="5"/>
+<path d="M811 369v12l8 5" stroke="#526c83" stroke-width="3" fill="none"/>
+</g>
+<g data-ruruka="harbor-foreground"><path d="M0 506q113-21 204-3t188 14l19 63H0Z" fill="#496e7c" opacity=".71"/>
+<path d="M518 511q111-31 223-11t159 0v80H514Z" fill="#45697d" opacity=".69"/>
+<path d="M0 544q94-14 183-1m93-7q85-6 175 11m121-6q92-16 175 2" stroke="#b6dfd5" stroke-width="6" fill="none" opacity=".33"/>
+<path d="M36 560q91-10 160 5m112-4q79-8 146 5m134-3q91-10 175 3" stroke="#e3e0c9" stroke-width="4" fill="none" opacity=".25"/>
+</g><path d="M18 320q10-5 22 0" stroke="#d5dbc9" stroke-width="2" fill="none" opacity=".24"/><path d="M65 339q14-5 26 0" stroke="#a4c8c9" stroke-width="3" fill="none" opacity=".24"/><path d="M112 358q18-5 30 0" stroke="#a4c8c9" stroke-width="4" fill="none" opacity=".24"/><path d="M159 377q22-5 34 0" stroke="#d5dbc9" stroke-width="2" fill="none" opacity=".24"/><path d="M206 396q10-5 38 0" stroke="#a4c8c9" stroke-width="3" fill="none" opacity=".24"/><path d="M253 415q14-5 42 0" stroke="#a4c8c9" stroke-width="4" fill="none" opacity=".24"/><path d="M300 434q18-5 22 0" stroke="#d5dbc9" stroke-width="2" fill="none" opacity=".24"/><path d="M347 453q22-5 26 0" stroke="#a4c8c9" stroke-width="3" fill="none" opacity=".24"/><path d="M394 472q10-5 30 0" stroke="#a4c8c9" stroke-width="4" fill="none" opacity=".24"/><path d="M441 491q14-5 34 0" stroke="#d5dbc9" stroke-width="2" fill="none" opacity=".24"/><path d="M488 510q18-5 38 0" stroke="#a4c8c9" stroke-width="3" fill="none" opacity=".24"/><path d="M535 324q22-5 42 0" stroke="#a4c8c9" stroke-width="4" fill="none" opacity=".24"/><path d="M582 343q10-5 22 0" stroke="#d5dbc9" stroke-width="2" fill="none" opacity=".24"/><path d="M629 362q14-5 26 0" stroke="#a4c8c9" stroke-width="3" fill="none" opacity=".24"/><path d="M676 381q18-5 30 0" stroke="#a4c8c9" stroke-width="4" fill="none" opacity=".24"/><path d="M723 400q22-5 34 0" stroke="#d5dbc9" stroke-width="2" fill="none" opacity=".24"/><path d="M770 419q10-5 38 0" stroke="#a4c8c9" stroke-width="3" fill="none" opacity=".24"/><path d="M817 438q14-5 42 0" stroke="#a4c8c9" stroke-width="4" fill="none" opacity=".24"/></svg>

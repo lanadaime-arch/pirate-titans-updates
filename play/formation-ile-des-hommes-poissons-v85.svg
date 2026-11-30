@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650" preserveAspectRatio="none" role="img" aria-label="Île des Hommes-Poissons : huit consoles de corail et de nacre sur les deux rives"><defs><linearGradient id="red" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#f5c8b2"/><stop offset=".47" stop-color="#d092aa"/><stop offset="1" stop-color="#7c739c"/></linearGradient><linearGradient id="blue" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#f7ecd3"/><stop offset=".4" stop-color="#a4cfc2"/><stop offset="1" stop-color="#4d8899"/></linearGradient><linearGradient id="green" x1="0" y1="0" x2=".6" y2="1"><stop stop-color="#c8e9cd"/><stop offset=".5" stop-color="#80bdb7"/><stop offset="1" stop-color="#3c7e9a"/></linearGradient></defs>
+<!-- PT_FISHMAN_ISLAND_FORMATION_V85 : corail gauche, nacre droite, centre transparent -->
+<g data-fishman-bank="left">
+<path d="M-30-20H93L107 67 78 141 114 207 71 277 116 349 86 416 115 498 89 562 114 670H-30Z" fill="url(#red)" stroke="#7d7696" stroke-width="10"/>
+<path d="M16 0l38 87-25 85 42 94-29 87 36 87-24 111M81 3L61 106l38 79-37 84 42 85-36 98 30 99" fill="none" stroke="#f3c8b5" stroke-width="8"/>
+<path d="M0 138l98 22m-94 96 100 29m-95 96 95 20m-94 102 96 24" fill="none" stroke="#9a799e" stroke-width="9"/>
+<path d="M24 105q-7-37 17-58l7-37 14 45-7 36 26-21 19 15-36 37Z" fill="#e9b4b5" stroke="#a17a9d" stroke-width="4"/>
+<path d="M18 338l33-30-16-21 41 14 27 28-39 19Z" fill="#db93ac" stroke="#a2799a" stroke-width="5"/>
+</g>
+<g data-fishman-bank="right">
+<path d="M930-20H802l-7 95 28 72-38 77 29 74-33 69 33 68-30 70 31 62-28 105H930Z" fill="url(#blue)" stroke="#4f8393" stroke-width="10"/>
+<path d="M860 0l-33 89 24 84-38 76 27 88-39 92 25 82-37 92M891 0l-18 116 22 79-42 84 31 83-43 101 41 96" fill="none" stroke="#d9e6d2" stroke-width="8"/>
+<path d="M900 122l-91 26m94 101-95 23m102 99-94 26m95 100-99 29" fill="none" stroke="#77a7ac" stroke-width="9"/>
+<path d="M830 82q9-32 39-44l30-32-9 55-21 42Z" fill="#d8ebd0" stroke="#84b4b0" stroke-width="4"/>
+<path d="M825 352l-27-33 11-22 39 15 28-33 24 17-40 53Z" fill="#b3d8c8" stroke="#79a6ad" stroke-width="4"/>
+</g>
+<g data-fishman-bracket="left-4" transform="translate(0 90)">
+<path d="M75 9L117 6 161 17 211 11 251 33 229 49 186 39 141 53 90 46Z" fill="url(#red)" stroke="#987993" stroke-width="6"/>
+<path d="M79 22l59 17 69-9 35 12" fill="none" stroke="#ffe3c9" stroke-width="5"/>
+<path d="M76 40l60 57 51-53m-91 1 57 62 77-63" fill="none" stroke="#897b9b" stroke-width="11"/>
+<path d="M80 44l57 54 49-50m-32 60 77-60" fill="none" stroke="#f1bfbc" stroke-width="4"/>
+<path d="M90 6l-15-25 19-17 24 38" fill="#e6a5bb" stroke="#94779d" stroke-width="4"/>
+<path d="M196 8l3-27 27-8 22 36" fill="#e2a8bc" stroke="#9d7e9d" stroke-width="4"/>
+<path d="M90 31v17m43-18 1 23m36-21v19m39-22v21" fill="none" stroke="#ebbead" stroke-width="4"/>
+<path d="M78 47l-12 16 17 14m159-28 11 13-10 17" fill="none" stroke="#c594a4" stroke-width="5"/>
+</g>
+<g data-fishman-bracket="right-4" transform="translate(3 90)">
+<path d="M827 7L780 8 749 15 708 11 664 30 678 47 728 42 779 53 838 40Z" fill="url(#green)" stroke="#518b9a" stroke-width="6"/>
+<path d="M823 18l-64 18-69 0" fill="none" stroke="#d3ebdc" stroke-width="5"/>
+<path d="M837 38l-67 60-46-55m89 6-59 60-81-64" fill="none" stroke="#58899a" stroke-width="12"/>
+<path d="M832 40l-66 58-41-53m33 61-84-60" fill="none" stroke="#b5ddd0" stroke-width="4"/>
+<path d="M802 8l-7-32-25-9-15 44" fill="#b3ddce" stroke="#6d9fa9" stroke-width="4"/>
+<path d="M714 12l-12-26-22-7-20 38" fill="#e0e2ca" stroke="#6ca7a4" stroke-width="4"/>
+<path d="M810 30v21m-36-18v20m-39-20v23m-44-20v18" fill="none" stroke="#c7e4d1" stroke-width="4"/>
+<path d="M842 47l12 12-18 15m-169-22-13 12 15 14" fill="none" stroke="#5c909b" stroke-width="5"/>
+</g>
+<g data-fishman-bracket="left-3" transform="translate(4 220)">
+<path d="M75 9L119 7 161 18 211 11 251 33 229 49 186 39 141 53 90 46Z" fill="url(#red)" stroke="#987993" stroke-width="6"/>
+<path d="M79 22l59 17 69-9 35 12" fill="none" stroke="#ffe3c9" stroke-width="5"/>
+<path d="M76 40l60 57 51-53m-91 1 57 62 77-63" fill="none" stroke="#897b9b" stroke-width="11"/>
+<path d="M80 44l57 54 49-50m-32 60 77-60" fill="none" stroke="#f1bfbc" stroke-width="4"/>
+<path d="M90 6l-15-25 19-17 24 38" fill="#e6a5bb" stroke="#94779d" stroke-width="4"/>
+<path d="M196 8l3-27 27-8 22 36" fill="#e2a8bc" stroke="#9d7e9d" stroke-width="4"/>
+<path d="M90 31v17m43-18 1 23m36-21v19m39-22v21" fill="none" stroke="#ebbead" stroke-width="4"/>
+<path d="M78 47l-12 16 17 14m159-28 11 13-10 17" fill="none" stroke="#c594a4" stroke-width="5"/>
+</g>
+<g data-fishman-bracket="right-3" transform="translate(-5 220)">
+<path d="M827 7L778 9 749 15 708 11 664 30 678 47 728 42 779 53 838 40Z" fill="url(#green)" stroke="#518b9a" stroke-width="6"/>
+<path d="M823 18l-64 18-69 0" fill="none" stroke="#d3ebdc" stroke-width="5"/>
+<path d="M837 38l-67 60-46-55m89 6-59 60-81-64" fill="none" stroke="#58899a" stroke-width="12"/>
+<path d="M832 40l-66 58-41-53m33 61-84-60" fill="none" stroke="#b5ddd0" stroke-width="4"/>
+<path d="M802 8l-7-32-25-9-15 44" fill="#b3ddce" stroke="#6d9fa9" stroke-width="4"/>
+<path d="M714 12l-12-26-22-7-20 38" fill="#e0e2ca" stroke="#6ca7a4" stroke-width="4"/>
+<path d="M810 30v21m-36-18v20m-39-20v23m-44-20v18" fill="none" stroke="#c7e4d1" stroke-width="4"/>
+<path d="M842 47l12 12-18 15m-169-22-13 12 15 14" fill="none" stroke="#5c909b" stroke-width="5"/>
+</g>
+<g data-fishman-bracket="left-2" transform="translate(0 350)">
+<path d="M75 9L121 8 161 19 211 11 251 33 229 49 186 39 141 53 90 46Z" fill="url(#red)" stroke="#987993" stroke-width="6"/>
+<path d="M79 22l59 17 69-9 35 12" fill="none" stroke="#ffe3c9" stroke-width="5"/>
+<path d="M76 40l60 57 51-53m-91 1 57 62 77-63" fill="none" stroke="#897b9b" stroke-width="11"/>
+<path d="M80 44l57 54 49-50m-32 60 77-60" fill="none" stroke="#f1bfbc" stroke-width="4"/>
+<path d="M90 6l-15-25 19-17 24 38" fill="#e6a5bb" stroke="#94779d" stroke-width="4"/>
+<path d="M196 8l3-27 27-8 22 36" fill="#e2a8bc" stroke="#9d7e9d" stroke-width="4"/>
+<path d="M90 31v17m43-18 1 23m36-21v19m39-22v21" fill="none" stroke="#ebbead" stroke-width="4"/>
+<path d="M78 47l-12 16 17 14m159-28 11 13-10 17" fill="none" stroke="#c594a4" stroke-width="5"/>
+</g>
+<g data-fishman-bracket="right-2" transform="translate(3 350)">
+<path d="M827 7L776 10 749 15 708 11 664 30 678 47 728 42 779 53 838 40Z" fill="url(#green)" stroke="#518b9a" stroke-width="6"/>
+<path d="M823 18l-64 18-69 0" fill="none" stroke="#d3ebdc" stroke-width="5"/>
+<path d="M837 38l-67 60-46-55m89 6-59 60-81-64" fill="none" stroke="#58899a" stroke-width="12"/>
+<path d="M832 40l-66 58-41-53m33 61-84-60" fill="none" stroke="#b5ddd0" stroke-width="4"/>
+<path d="M802 8l-7-32-25-9-15 44" fill="#b3ddce" stroke="#6d9fa9" stroke-width="4"/>
+<path d="M714 12l-12-26-22-7-20 38" fill="#e0e2ca" stroke="#6ca7a4" stroke-width="4"/>
+<path d="M810 30v21m-36-18v20m-39-20v23m-44-20v18" fill="none" stroke="#c7e4d1" stroke-width="4"/>
+<path d="M842 47l12 12-18 15m-169-22-13 12 15 14" fill="none" stroke="#5c909b" stroke-width="5"/>
+</g>
+<g data-fishman-bracket="left-1" transform="translate(4 480)">
+<path d="M75 9L123 9 161 20 211 11 251 33 229 49 186 39 141 53 90 46Z" fill="url(#red)" stroke="#987993" stroke-width="6"/>
+<path d="M79 22l59 17 69-9 35 12" fill="none" stroke="#ffe3c9" stroke-width="5"/>
+<path d="M76 40l60 57 51-53m-91 1 57 62 77-63" fill="none" stroke="#897b9b" stroke-width="11"/>
+<path d="M80 44l57 54 49-50m-32 60 77-60" fill="none" stroke="#f1bfbc" stroke-width="4"/>
+<path d="M90 6l-15-25 19-17 24 38" fill="#e6a5bb" stroke="#94779d" stroke-width="4"/>
+<path d="M196 8l3-27 27-8 22 36" fill="#e2a8bc" stroke="#9d7e9d" stroke-width="4"/>
+<path d="M90 31v17m43-18 1 23m36-21v19m39-22v21" fill="none" stroke="#ebbead" stroke-width="4"/>
+<path d="M78 47l-12 16 17 14m159-28 11 13-10 17" fill="none" stroke="#c594a4" stroke-width="5"/>
+</g>
+<g data-fishman-bracket="right-1" transform="translate(-5 480)">
+<path d="M827 7L774 11 749 15 708 11 664 30 678 47 728 42 779 53 838 40Z" fill="url(#green)" stroke="#518b9a" stroke-width="6"/>
+<path d="M823 18l-64 18-69 0" fill="none" stroke="#d3ebdc" stroke-width="5"/>
+<path d="M837 38l-67 60-46-55m89 6-59 60-81-64" fill="none" stroke="#58899a" stroke-width="12"/>
+<path d="M832 40l-66 58-41-53m33 61-84-60" fill="none" stroke="#b5ddd0" stroke-width="4"/>
+<path d="M802 8l-7-32-25-9-15 44" fill="#b3ddce" stroke="#6d9fa9" stroke-width="4"/>
+<path d="M714 12l-12-26-22-7-20 38" fill="#e0e2ca" stroke="#6ca7a4" stroke-width="4"/>
+<path d="M810 30v21m-36-18v20m-39-20v23m-44-20v18" fill="none" stroke="#c7e4d1" stroke-width="4"/>
+<path d="M842 47l12 12-18 15m-169-22-13 12 15 14" fill="none" stroke="#5c909b" stroke-width="5"/>
+</g></svg>

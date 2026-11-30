@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650" preserveAspectRatio="none" role="img" aria-label="G-8, deux bastions latéraux supportant huit consoles individuelles sans obstruer le duel">
+<defs><linearGradient id="wall" x2=".3" y2="1"><stop stop-color="#a3ada6"/><stop offset=".4" stop-color="#849493"/><stop offset=".8" stop-color="#516f73"/><stop offset="1" stop-color="#3d5764"/></linearGradient><linearGradient id="pier" x2=".2" y2="1"><stop stop-color="#d0ccb2"/><stop offset=".3" stop-color="#a0a89f"/><stop offset="1" stop-color="#55717b"/></linearGradient></defs>
+<!-- PT_G8_SUPPORTS_V66: huit corniches de bastion ancrées aux deux ouvrages -->
+<g data-g8-bank="left"><path d="M-36-20q63 11 108 66l9 79-20 55 36 59-16 81 29 67-21 68 30 87-25 115H-36Z" fill="url(#wall)" stroke="#405965" stroke-width="12"/>
+<path d="M3 32q51 57 40 111t21 93-13 105 30 107t-2 188" stroke="#c2c6b1" stroke-width="13" opacity=".45" fill="none"/>
+<path d="M4 100l55 12M2 216l68-15M4 349l91-10M3 485l91 12" stroke="#637d80" stroke-width="10"/>
+<path d="M9 55h29v20H9Zm20 238h28v21H29Zm-14 224h35v22H15Z" fill="#a6b0a5" opacity=".55"/>
+<g data-g8-corbel="4" transform="translate(-4 106)"><path d="M54 14Q92-18 142-1q46-14 93 12l-13 19-19 3-13 48-32 22-22-44-34-19-28 21-20-35Z" fill="url(#pier)" stroke="#526873" stroke-width="8"/>
+<path d="M57 13q36-16 76-8 40-15 87 7" fill="none" stroke="#b6b3a4" stroke-width="9"/>
+<path d="M81 45l32 11 32-3 31 10m-53-47 5 28m60-21-11 36" stroke="#5c7380" stroke-width="5" fill="none"/>
+<path d="M94 58l-12 17m107-16 14 27" stroke="#3f5965" stroke-width="6"/>
+<circle cx="100" cy="23" r="4" fill="#dcd6bd"/><circle cx="184" cy="24" r="4" fill="#dcd6bd"/></g>
+<g data-g8-corbel="3" transform="translate(3 234)"><path d="M54 14Q92-18 142-1q46-14 93 12l-13 19-19 3-13 48-32 22-22-44-34-19-28 21-20-35Z" fill="url(#pier)" stroke="#526873" stroke-width="8"/>
+<path d="M57 13q36-16 76-8 40-15 87 7" fill="none" stroke="#b6b3a4" stroke-width="9"/>
+<path d="M81 45l32 11 32-3 31 10m-53-47 5 28m60-21-11 36" stroke="#5c7380" stroke-width="5" fill="none"/>
+<path d="M94 58l-12 17m107-16 14 27" stroke="#3f5965" stroke-width="6"/>
+<circle cx="100" cy="23" r="4" fill="#dcd6bd"/><circle cx="184" cy="24" r="4" fill="#dcd6bd"/></g>
+<g data-g8-corbel="2" transform="translate(-4 362)"><path d="M54 14Q92-18 142-1q46-14 93 12l-13 19-19 3-13 48-32 22-22-44-34-19-28 21-20-35Z" fill="url(#pier)" stroke="#526873" stroke-width="8"/>
+<path d="M57 13q36-16 76-8 40-15 87 7" fill="none" stroke="#b6b3a4" stroke-width="9"/>
+<path d="M81 45l32 11 32-3 31 10m-53-47 5 28m60-21-11 36" stroke="#5c7380" stroke-width="5" fill="none"/>
+<path d="M94 58l-12 17m107-16 14 27" stroke="#3f5965" stroke-width="6"/>
+<circle cx="100" cy="23" r="4" fill="#dcd6bd"/><circle cx="184" cy="24" r="4" fill="#dcd6bd"/></g>
+<g data-g8-corbel="1" transform="translate(3 490)"><path d="M54 14Q92-18 142-1q46-14 93 12l-13 19-19 3-13 48-32 22-22-44-34-19-28 21-20-35Z" fill="url(#pier)" stroke="#526873" stroke-width="8"/>
+<path d="M57 13q36-16 76-8 40-15 87 7" fill="none" stroke="#b6b3a4" stroke-width="9"/>
+<path d="M81 45l32 11 32-3 31 10m-53-47 5 28m60-21-11 36" stroke="#5c7380" stroke-width="5" fill="none"/>
+<path d="M94 58l-12 17m107-16 14 27" stroke="#3f5965" stroke-width="6"/>
+<circle cx="100" cy="23" r="4" fill="#dcd6bd"/><circle cx="184" cy="24" r="4" fill="#dcd6bd"/></g>
+</g><g data-g8-bank="right" transform="translate(900 0) scale(-1 1)"><path d="M-36-20q63 11 108 66l9 79-20 55 36 59-16 81 29 67-21 68 30 87-25 115H-36Z" fill="url(#wall)" stroke="#405965" stroke-width="12"/>
+<path d="M3 32q51 57 40 111t21 93-13 105 30 107t-2 188" stroke="#c2c6b1" stroke-width="13" opacity=".45" fill="none"/>
+<path d="M4 100l55 12M2 216l68-15M4 349l91-10M3 485l91 12" stroke="#637d80" stroke-width="10"/>
+<path d="M9 55h29v20H9Zm20 238h28v21H29Zm-14 224h35v22H15Z" fill="#a6b0a5" opacity=".55"/>
+<g data-g8-corbel="4" transform="translate(-4 106)"><path d="M54 14Q92-18 142-1q46-14 93 12l-13 19-19 3-13 48-32 22-22-44-34-19-28 21-20-35Z" fill="url(#pier)" stroke="#526873" stroke-width="8"/>
+<path d="M57 13q36-16 76-8 40-15 87 7" fill="none" stroke="#c0c5b7" stroke-width="9"/>
+<path d="M81 45l32 11 32-3 31 10m-53-47 5 28m60-21-11 36" stroke="#5c7380" stroke-width="5" fill="none"/>
+<path d="M94 58l-12 17m107-16 14 27" stroke="#3f5965" stroke-width="6"/>
+<circle cx="100" cy="23" r="4" fill="#dcd6bd"/><circle cx="184" cy="24" r="4" fill="#dcd6bd"/></g>
+<g data-g8-corbel="3" transform="translate(3 234)"><path d="M54 14Q92-18 142-1q46-14 93 12l-13 19-19 3-13 48-32 22-22-44-34-19-28 21-20-35Z" fill="url(#pier)" stroke="#526873" stroke-width="8"/>
+<path d="M57 13q36-16 76-8 40-15 87 7" fill="none" stroke="#c0c5b7" stroke-width="9"/>
+<path d="M81 45l32 11 32-3 31 10m-53-47 5 28m60-21-11 36" stroke="#5c7380" stroke-width="5" fill="none"/>
+<path d="M94 58l-12 17m107-16 14 27" stroke="#3f5965" stroke-width="6"/>
+<circle cx="100" cy="23" r="4" fill="#dcd6bd"/><circle cx="184" cy="24" r="4" fill="#dcd6bd"/></g>
+<g data-g8-corbel="2" transform="translate(-4 362)"><path d="M54 14Q92-18 142-1q46-14 93 12l-13 19-19 3-13 48-32 22-22-44-34-19-28 21-20-35Z" fill="url(#pier)" stroke="#526873" stroke-width="8"/>
+<path d="M57 13q36-16 76-8 40-15 87 7" fill="none" stroke="#c0c5b7" stroke-width="9"/>
+<path d="M81 45l32 11 32-3 31 10m-53-47 5 28m60-21-11 36" stroke="#5c7380" stroke-width="5" fill="none"/>
+<path d="M94 58l-12 17m107-16 14 27" stroke="#3f5965" stroke-width="6"/>
+<circle cx="100" cy="23" r="4" fill="#dcd6bd"/><circle cx="184" cy="24" r="4" fill="#dcd6bd"/></g>
+<g data-g8-corbel="1" transform="translate(3 490)"><path d="M54 14Q92-18 142-1q46-14 93 12l-13 19-19 3-13 48-32 22-22-44-34-19-28 21-20-35Z" fill="url(#pier)" stroke="#526873" stroke-width="8"/>
+<path d="M57 13q36-16 76-8 40-15 87 7" fill="none" stroke="#c0c5b7" stroke-width="9"/>
+<path d="M81 45l32 11 32-3 31 10m-53-47 5 28m60-21-11 36" stroke="#5c7380" stroke-width="5" fill="none"/>
+<path d="M94 58l-12 17m107-16 14 27" stroke="#3f5965" stroke-width="6"/>
+<circle cx="100" cy="23" r="4" fill="#dcd6bd"/><circle cx="184" cy="24" r="4" fill="#dcd6bd"/></g>
+</g></svg>

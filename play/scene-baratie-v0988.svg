@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 580" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Baratie, restaurant flottant dans l'East Blue, voiles rayées, coque-poisson et ponts de service">
+<defs>
+ <linearGradient id="sky" x1=".1" y1="0" x2=".65" y2="1"><stop stop-color="#366e96"/><stop offset=".55" stop-color="#87bed1"/><stop offset="1" stop-color="#f3d5a0"/></linearGradient>
+ <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#66b8c4"/><stop offset=".46" stop-color="#397f9f"/><stop offset="1" stop-color="#173f65"/></linearGradient>
+ <linearGradient id="hull" x1=".2" y1="0" x2=".4" y2="1"><stop stop-color="#99cec6"/><stop offset=".55" stop-color="#569a9d"/><stop offset="1" stop-color="#2c5d79"/></linearGradient>
+ <linearGradient id="cream" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff2cf"/><stop offset=".65" stop-color="#d5e3d1"/><stop offset="1" stop-color="#99b8ba"/></linearGradient>
+ <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#eaa874"/><stop offset="1" stop-color="#935c52"/></linearGradient>
+ <linearGradient id="wood" x1="0" y1="0" x2=".4" y2="1"><stop stop-color="#aa775d"/><stop offset="1" stop-color="#4a5364"/></linearGradient>
+ <pattern id="sail-stripes" width="37" height="75" patternUnits="userSpaceOnUse"><rect width="37" height="75" fill="#fff3d8"/><path d="M0 0H16V75H0Z" fill="#e4b96b"/><path d="M16 0h3v75h-3" fill="#c88e5a" opacity=".55"/></pattern>
+ <pattern id="wood-grain" width="42" height="23" patternUnits="userSpaceOnUse"><path d="M2 9q13-5 36-4M0 18q19-6 38-2" stroke="#d5a37b" stroke-width="1.5" opacity=".22" fill="none"/></pattern>
+</defs>
+<!-- PT_BARATIE_SCENE_V51 : premier environnement original en atelier, pas de diffusion. -->
+<rect width="900" height="580" fill="url(#sky)"/>
+<path d="M0 0H900V125Q773 101 704 128T460 118T213 142T0 118Z" fill="#d5eff0" opacity=".15"/>
+<path d="M30 119q45-32 106 0m602 25q38-25 92 0" fill="none" stroke="#f1f7eb" stroke-width="17" opacity=".5" stroke-linecap="round"/>
+<path d="M0 342q121-22 247-2t270 2q184-30 383 0v238H0Z" fill="url(#sea)"/>
+<path d="M0 366Q170 348 292 365T615 358T900 368M0 433q121-22 208-8t162-5m173 17q169-27 357-2" fill="none" stroke="#b0e3df" stroke-width="5" opacity=".42"/>
+<g data-baratie="distant-boats" opacity=".53">
+ <path d="M67 309l52 0-14 14H80Z" fill="#476677"/><path d="M96 307v-58l36 56Z" fill="#f3dcad"/>
+ <path d="M808 303l35 0-9 11h-20Z" fill="#4c6475"/><path d="M826 303v-38l25 37Z" fill="#f0dbbd"/>
+</g>
+<!-- Coque porteuse du restaurant : une forme lisible, sans fausses étagères de héros. -->
+<g data-baratie="floating-restaurant">
+ <path d="M190 396Q224 356 330 353L670 351Q747 366 764 411L750 464Q669 505 483 514Q288 506 218 468Z" fill="url(#hull)" stroke="#334e61" stroke-width="10"/>
+ <path d="M237 426Q452 476 731 425L735 458Q504 512 267 464Z" fill="#346e80" opacity=".75"/>
+ <path d="M270 469Q479 516 718 475" fill="none" stroke="#9bcac5" stroke-width="5" opacity=".53"/>
+ <path d="M237 381Q482 352 723 382L746 405Q485 431 218 408Z" fill="url(#wood)" stroke="#634e53" stroke-width="7"/>
+ <path d="M250 385Q452 370 720 388" fill="none" stroke="#e7c394" stroke-width="4" opacity=".68"/>
+ <path d="M282 356L281 261Q303 232 351 229L631 230Q673 247 692 280L690 359Z" fill="url(#cream)" stroke="#647a7c" stroke-width="8"/>
+ <path d="M295 293Q477 268 680 295L689 329Q494 308 286 326Z" fill="url(#hull)" opacity=".6"/>
+ <path d="M314 239L340 194Q482 170 614 192L648 235Q483 222 314 239Z" fill="url(#tile)" stroke="#6a5b5a" stroke-width="8"/>
+ <path d="M339 208Q473 193 608 206" stroke="#f5c69a" stroke-width="5" fill="none" opacity=".6"/>
+ <path d="M342 225v-56l45-40h185l52 40v59Z" fill="#d4e2d4" stroke="#6b7d7d" stroke-width="7"/>
+ <path d="M333 170L387 119H574L631 172L609 185L566 144H394L354 183Z" fill="url(#tile)" stroke="#7a5d5a" stroke-width="7"/>
+ <path d="M419 142h122l17 22H399Z" fill="#8eb9ba"/>
+ <path d="M414 163L423 145H533L543 163" stroke="#f4e9c6" stroke-width="3" fill="none"/>
+ <path d="M395 237Q491 227 593 238" stroke="#f5f0da" stroke-width="8" fill="none"/>
+ <text x="489" y="259" text-anchor="middle" font-family="serif" font-size="27" font-weight="bold" letter-spacing="5" fill="#476878">BARATIE</text>
+ <path d="M299 271Q480 259 686 272M288 356Q489 338 700 357" fill="none" stroke="#6c4e51" stroke-width="9"/>
+ <path d="M300 276Q492 287 685 277M287 364Q494 377 700 361" fill="none" stroke="#e2c9a3" stroke-width="3"/>
+ <path d="M321 276v69m0-61 15 63m-15-32 28 26" stroke="#77575b" stroke-width="4" opacity=".83" fill="none"/>
+ <path d="M366 276v69m0-61 15 63m-15-32 28 26" stroke="#77575b" stroke-width="4" opacity=".83" fill="none"/>
+ <path d="M412 276v69m0-61 15 63m-15-32 28 26" stroke="#77575b" stroke-width="4" opacity=".83" fill="none"/>
+ <path d="M559 276v69m0-61 15 63m-15-32 28 26" stroke="#77575b" stroke-width="4" opacity=".83" fill="none"/>
+ <path d="M606 276v69m0-61 15 63m-15-32 28 26" stroke="#77575b" stroke-width="4" opacity=".83" fill="none"/>
+ <path d="M651 276v69m0-61 15 63m-15-32 28 26" stroke="#77575b" stroke-width="4" opacity=".83" fill="none"/>
+ <path d="M337 300q0-13 12-13t12 13v35h-24Z" fill="#456d7e" stroke="#bf9d70" stroke-width="5"/><path d="M341 305l16 19m0-19-16 18" stroke="#a7c5ba" stroke-width="2.2" opacity=".65"/>
+ <path d="M387 300q0-13 12-13t12 13v35h-24Z" fill="#456d7e" stroke="#bf9d70" stroke-width="5"/><path d="M391 305l16 19m0-19-16 18" stroke="#a7c5ba" stroke-width="2.2" opacity=".65"/>
+ <path d="M440 300q0-13 12-13t12 13v35h-24Z" fill="#456d7e" stroke="#bf9d70" stroke-width="5"/><path d="M444 305l16 19m0-19-16 18" stroke="#a7c5ba" stroke-width="2.2" opacity=".65"/>
+ <path d="M542 300q0-13 12-13t12 13v35h-24Z" fill="#456d7e" stroke="#bf9d70" stroke-width="5"/><path d="M546 305l16 19m0-19-16 18" stroke="#a7c5ba" stroke-width="2.2" opacity=".65"/>
+ <path d="M593 300q0-13 12-13t12 13v35h-24Z" fill="#456d7e" stroke="#bf9d70" stroke-width="5"/><path d="M597 305l16 19m0-19-16 18" stroke="#a7c5ba" stroke-width="2.2" opacity=".65"/>
+ <path d="M646 300q0-13 12-13t12 13v35h-24Z" fill="#456d7e" stroke="#bf9d70" stroke-width="5"/><path d="M650 305l16 19m0-19-16 18" stroke="#a7c5ba" stroke-width="2.2" opacity=".65"/>
+ <path d="M462 316q26-32 53 0v42h-53Z" fill="#654e52" stroke="#d6b582" stroke-width="7"/>
+ <path d="M483 318v38M466 336h46" stroke="#c8a17a" stroke-width="3"/>
+ <path d="M333 169h292" stroke="#6a4b50" stroke-width="7"/>
+ <path d="M355 169v21m-10-20 22 17m0-18-22 17" fill="none" stroke="#8d5c5c" stroke-width="3"/>
+ <path d="M393 169v21m-10-20 22 17m0-18-22 17" fill="none" stroke="#8d5c5c" stroke-width="3"/>
+ <path d="M431 169v21m-10-20 22 17m0-18-22 17" fill="none" stroke="#8d5c5c" stroke-width="3"/>
+ <path d="M469 169v21m-10-20 22 17m0-18-22 17" fill="none" stroke="#8d5c5c" stroke-width="3"/>
+ <path d="M507 169v21m-10-20 22 17m0-18-22 17" fill="none" stroke="#8d5c5c" stroke-width="3"/>
+ <path d="M545 169v21m-10-20 22 17m0-18-22 17" fill="none" stroke="#8d5c5c" stroke-width="3"/>
+ <path d="M583 169v21m-10-20 22 17m0-18-22 17" fill="none" stroke="#8d5c5c" stroke-width="3"/>
+ <path d="M621 169v21m-10-20 22 17m0-18-22 17" fill="none" stroke="#8d5c5c" stroke-width="3"/>
+ <path d="M230 426Q217 392 174 391Q142 394 139 429Q164 461 215 447Z" fill="#e3bb70" stroke="#8b6260" stroke-width="7"/>
+ <path d="M151 421Q169 405 193 413Q204 434 170 439Z" fill="#40596a"/>
+ <circle cx="189" cy="411" r="7" fill="#314e61" stroke="#f2dfaf" stroke-width="4"/>
+ <path d="M232 438l-39 22 51 5m495-46 40-23-11 43-41 16" fill="#d7aa6e" stroke="#7c6060" stroke-width="6"/>
+ <path d="M224 469q-10 21-32 18m539-16q30 11 49 2" fill="none" stroke="#c4e5df" stroke-width="6" opacity=".65"/>
+</g>
+<g data-baratie="sails-and-masts">
+ <path d="M335 234V50M646 261V77" stroke="#516c70" stroke-width="12" stroke-linecap="round"/>
+ <path d="M338 57Q347 77 357 62L352 52Z" fill="#e7c38e"/>
+ <path d="M649 80Q665 96 686 79L681 71Z" fill="#e2b37b"/>
+ <path d="M260 104L422 100M573 139L739 133" stroke="#84685c" stroke-width="9" stroke-linecap="round"/>
+ <path d="M261 107q41 62 78 9q44 54 83-14Z" fill="url(#sail-stripes)" stroke="#856d63" stroke-width="5"/>
+ <path d="M576 139q42 64 81 6q43 53 82-11Z" fill="url(#sail-stripes)" stroke="#856d63" stroke-width="5"/>
+ <path d="M333 55L206 322m130-216 119 249m191-279-97 263m102-207 91 251" stroke="#b5a28a" stroke-width="2.6" opacity=".78"/>
+ <path d="M333 49l39-4v23l-39-5Z" fill="#bb6157"/><path d="M647 74l33-7v20l-33-4Z" fill="#cf805b"/>
+</g>
+<path d="M0 488Q133 468 215 491T418 493T657 484T900 493M0 538q112-34 230-11t225 0t234-3t211 9" stroke="#d2f2e9" stroke-width="8" opacity=".42" fill="none"/>
+<path d="M0 578V549q106-12 193 4t210-4q151-24 262-7t235 5v31Z" fill="#193d65" opacity=".3"/>
+</svg>

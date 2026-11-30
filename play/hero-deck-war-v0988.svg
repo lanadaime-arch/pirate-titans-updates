@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 86" preserveAspectRatio="none" role="img" aria-label="passerelle cuirassée rivetée">
+<defs>
+ <linearGradient id="top" x1="0" y1="0" x2=".1" y2="1"><stop stop-color="#ffe2ae"/><stop offset=".32" stop-color="#e5d1b0"/><stop offset=".77" stop-color="#8995a0"/><stop offset="1" stop-color="#4e5969"/></linearGradient>
+ <linearGradient id="side" x1=".12" y1="0" x2=".2" y2="1"><stop stop-color="#4e5969"/><stop offset=".62" stop-color="#2c384c"/><stop offset="1" stop-color="#2c384c"/></linearGradient>
+ <linearGradient id="bracket" x1="0" y1="0" x2=".9" y2=".95"><stop stop-color="#ffe2ae"/><stop offset=".3" stop-color="#8995a0"/><stop offset=".8" stop-color="#4e5969"/><stop offset="1" stop-color="#2c384c"/></linearGradient>
+</defs>
+<g data-material="war">
+<path d="M12 48L348 35L344 74L9 83Z" fill="#0e162c" opacity=".23"/>
+<g fill="url(#bracket)" stroke="#2c384c" stroke-width="3" stroke-linejoin="round">
+ <path d="M35 43L48 42L43 84L26 84Z"/><path d="M318 33L333 32L342 80L325 79Z"/>
+ <path d="M37 72L105 39L113 44L39 82Z"/><path d="M327 71L247 34L242 42L333 83Z"/>
+</g>
+<path d="M5 24L349 11L356 39L10 54Z" fill="url(#top)" stroke="#2c384c" stroke-width="4.5" stroke-linejoin="round"/>
+<path d="M10 54L356 39L352 66Q186 83 13 76Z" fill="url(#side)" stroke="#2c384c" stroke-width="4" stroke-linejoin="round"/>
+<path d="M8 24L349 11" stroke="#ffe2ae" stroke-width="3" fill="none"/>
+<path d="M15 53Q180 44 352 38" stroke="#ffe2ae" stroke-opacity=".35" stroke-width="2" fill="none"/>
+<path d="M7 25L349 13M15 44L353 31" stroke="#344a5d" stroke-width="5" fill="none"/><path d="M6 22L349 10" stroke="#e5e8df" stroke-width="2.4" fill="none"/><g fill="#d1bfa3" stroke="#3c4656" stroke-width="2.3"><circle cx="26" cy="29" r="4"/><circle cx="76" cy="28" r="4"/><circle cx="126" cy="26" r="4"/><circle cx="176" cy="24" r="4"/><circle cx="226" cy="22" r="4"/><circle cx="276" cy="20" r="4"/><circle cx="326" cy="17" r="4"/></g><path d="M20 59l17-16 20 13m27 1l21-17 19 12m35 2l22-18 20 12m35 1l22-17 20 12m34 2l23-18 20 10" stroke="#273a50" fill="none" stroke-width="4"/><path d="M12 62l332-15" stroke="#dfb887" stroke-width="2.5" fill="none" opacity=".67"/>
+<path d="M18 69Q111 70 192 62T349 54" stroke="#ffe2ae" stroke-width="2" fill="none" opacity=".3"/>
+</g>
+</svg>

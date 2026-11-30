@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="60 0 240 344" preserveAspectRatio="none" role="img" aria-label="Romance Dawn : quatre plateformes courtes reliées au bord du terrain, sans longues étagères">
+<defs>
+ <linearGradient id="woodTop" x1=".1" y1="0" x2=".8" y2="1"><stop stop-color="#ffe4ab"/><stop offset=".24" stop-color="#cfa077"/><stop offset=".65" stop-color="#88614f"/><stop offset="1" stop-color="#514652"/></linearGradient>
+ <linearGradient id="woodFace" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#b78562"/><stop offset=".5" stop-color="#68534f"/><stop offset="1" stop-color="#33414b"/></linearGradient>
+ <linearGradient id="stoneTop" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#f5e4c3"/><stop offset=".43" stop-color="#c4bda7"/><stop offset="1" stop-color="#809496"/></linearGradient>
+ <linearGradient id="stoneFace" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#c4bda9"/><stop offset=".46" stop-color="#829190"/><stop offset="1" stop-color="#485964"/></linearGradient>
+ <linearGradient id="support" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#cba97c"/><stop offset=".48" stop-color="#856951"/><stop offset="1" stop-color="#3b414d"/></linearGradient>
+ <clipPath id="tierCell"><rect x="0" y="0" width="360" height="86"/></clipPath>
+</defs>
+<!-- PT_ROMANCE_DAWN_EDGE_LIGHT_HIERARCHY_V31 : rythmes clairs asynchrones entre les rives sans toucher aux surfaces de pose. -->
+<!-- PT_ROMANCE_DAWN_ASYMMETRIC_ROOTS_V28 : huit raccords distincts (bois, cordages,
+     brisures de roche), sans palier horizontal, sans bouger les surfaces de pose. -->
+<!-- PT_ROMANCE_DAWN_EDGE_ANCHORS_V23 : chaque plateforme rejoint son bord
+     porteur par un contrefort DIAGONAL court, sans facade ni tablette
+     horizontale continue. Atlas et pieds des heros inchanges. -->
+<!-- PT_ROMANCE_DAWN_PLATFORMS_READABLE_V22 : cadrage des huit appuis elargi
+     horizontalement (ancien 360, visible 240), sans nouveau plancher ni
+     changement de position de personnage. L'atlas reste quatre tranches
+     verticales de 86, une plateforme distincte par tranche. -->
+<!-- PT_ROMANCE_DAWN_INTEGRATED_LANDINGS_V17 : les surfaces de pose ne font plus
+     320px de facade. Le vide du SVG est transparent; les 8 slots / pieds
+     ne sont pas deplaces. V23 les relie au bord dans ce meme atlas. -->
+<g data-romance-landing="stone-4" transform="translate(0 0)"><g clip-path="url(#tierCell)">
+<!-- PT_ROMANCE_DAWN_EDGE_ANCHORS_V23 stone-4 : contrefort du bord terrestre, NON une etagere. -->
+<g data-romance-anchor="stone-4" stroke-linejoin="round">
+<path d="M300 84L300 65L289 56L282 61L268 38L258 35L249 46L237 45L215 59L256 75L272 84Z" fill="url(#stoneFace)" stroke="#40535c" stroke-width="3.6"/>
+<path d="M299 69L284 63L266 39L258 39L251 48L227 55" fill="none" stroke="#e3d4b4" stroke-width="2.7" opacity=".76"/>
+<path d="M264 40L270 56L260 68L269 81M283 63L277 77" fill="none" stroke="#425d62" stroke-width="3.5"/>
+<path d="M217 58L233 53L246 61L256 75L242 72Z" fill="#617879" opacity=".74"/>
+<path d="M288 78l8-6m-18-13 7 7" fill="none" stroke="#b7baa9" stroke-width="2.3"/>
+</g>
+<!-- Corniche haute : un bec de pierre sous la vigie, profil relevé. -->
+<path d="M94 35L149 25L220 31L264 21L277 39L251 54L196 50L149 62L104 55Z" fill="url(#stoneTop)" stroke="#4a5b60" stroke-width="4.3"/>
+<path d="M104 55L151 61L195 50L252 54L270 39L265 62L220 70L174 65L133 76L107 69Z" fill="url(#stoneFace)" stroke="#4a5960" stroke-width="3.6"/>
+<path d="M136 72L157 66L162 83L147 83ZM222 67L240 60L249 83H231Z" fill="#778d88" stroke="#4a5a60" stroke-width="3"/>
+<path d="M98 34L149 27L220 33L263 23M152 44L151 60M205 32L212 52" stroke="#fff0cb" stroke-width="2.9" fill="none" opacity=".52" data-romance-highlight="stone-4"/><path d="M120 44l21-7m36 5 19 1m42-9 15 2" fill="none" stroke="#5f7172" stroke-width="2.6" opacity=".7"/>
+<!-- PT_ROMANCE_DAWN_LOCAL_DRESSING_V30 : cassure et veine de roche hors de la surface de pose. -->
+<g data-romance-dressing="cliff-fracture-v30" opacity=".83" stroke-linecap="round">
+<path d="M255 58L260 67L249 72L254 82M267 63L274 68L269 79" stroke="#374e58" stroke-width="3.1" fill="none"/>
+<path d="M252 62L257 67L247 73M272 70L269 76" stroke="#d6cbb0" stroke-width="1.6" fill="none"/>
+</g>
+</g></g>
+<g data-romance-landing="stone-3" transform="translate(0 86)"><g clip-path="url(#tierCell)">
+<!-- PT_ROMANCE_DAWN_EDGE_ANCHORS_V23 stone-3 : contrefort du bord terrestre, NON une etagere. -->
+<g data-romance-anchor="stone-3" stroke-linejoin="round">
+<path d="M300 84L300 72L284 67L276 55L260 57L254 43L241 48L229 54L208 61L238 78L270 84Z" fill="url(#stoneFace)" stroke="#435961" stroke-width="3.8"/>
+<path d="M299 74L284 70L275 58L263 60L251 47L238 51L217 59" fill="none" stroke="#e1d6b8" stroke-width="2.7" opacity=".72"/>
+<path d="M253 47l5 20-14 11m29-19-2 14 10 11" fill="none" stroke="#405961" stroke-width="3.6"/>
+<path d="M239 78q5-11 13-8t10 14" fill="none" stroke="#334b54" stroke-width="5"/>
+<path d="M292 81l6-4m-70-16 12 3" fill="none" stroke="#b1bdaf" stroke-width="2.5" opacity=".66"/>
+</g>
+<!-- Galerie douanière : baie voûtée dans le mur et saillie interrompue. -->
+<path d="M87 42L141 28L204 37L252 35L265 48L240 61L174 56L129 68L91 59Z" fill="url(#stoneTop)" stroke="#4e5d62" stroke-width="4"/>
+<path d="M92 58L129 67L172 55L238 61L249 74L197 76L167 82L135 80L101 73Z" fill="url(#stoneFace)" stroke="#455962" stroke-width="3.8"/>
+<path d="M165 79V66Q170 57 183 58Q198 61 202 78Z" fill="#425963" stroke="#c2bba4" stroke-width="3.7"/>
+<path d="M92 42L141 30L202 39L251 37M110 60L126 62M221 62L238 64" stroke="#f7e4bf" stroke-width="2.6" fill="none" opacity=".31" data-romance-highlight="stone-3"/>
+<path d="M122 64L127 80M227 62L235 77" stroke="#657f7d" stroke-width="4"/><path d="M135 46l17-4m61 8 19 2m-68 18 13-4" fill="none" stroke="#687c7b" stroke-width="2.8" opacity=".64"/></g></g>
+<g data-romance-landing="stone-2" transform="translate(0 172)"><g clip-path="url(#tierCell)">
+<!-- PT_ROMANCE_DAWN_EDGE_ANCHORS_V23 stone-2 : contrefort du bord terrestre, NON une etagere. -->
+<g data-romance-anchor="stone-2" stroke-linejoin="round">
+<path d="M300 85L300 73L288 72L278 60L266 64L254 45L238 47L234 57L217 61L234 77L257 78L268 85Z" fill="url(#stoneFace)" stroke="#43575d" stroke-width="3.7"/>
+<path d="M300 76L280 65L267 67L252 48L239 50L224 62" fill="none" stroke="#e3d7b7" stroke-width="2.8" opacity=".77"/>
+<path d="M252 49L256 63L246 75M269 65l8 13m-40-19 10 7" fill="none" stroke="#425964" stroke-width="3.7"/>
+<path d="M272 80l9-4 10 8" fill="none" stroke="#677d7a" stroke-width="5.5"/>
+<path d="M288 81l7-7m-60-9 9 5" fill="none" stroke="#c4c5b0" stroke-width="2.3" opacity=".66"/>
+</g>
+<!-- Contrefort bas : escalier de pierre naturel, surface de pose inégale. -->
+<path d="M112 34L155 33L183 25L243 28L256 43L242 54L205 52L176 66L126 59Z" fill="url(#stoneTop)" stroke="#4c5c62" stroke-width="4.6"/>
+<path d="M126 59L175 65L206 51L245 54L253 75L225 78L191 70L157 82L126 75Z" fill="url(#stoneFace)" stroke="#4c5962" stroke-width="4"/>
+<path d="M154 80l7-20 18 5 5 16M214 73l9-19 14 2 7 20" fill="none" stroke="#40565e" stroke-width="7"/>
+<path d="M113 34L155 35L183 27L240 30M130 60L174 66M203 54L239 57" fill="none" stroke="#ffe8c7" stroke-width="3" opacity=".69" data-romance-highlight="stone-2"/><path d="M138 41l17 2m37-8 18 5m-38 28 12-6" fill="none" stroke="#6a8080" stroke-width="2.8" opacity=".63"/>
+<!-- PT_ROMANCE_DAWN_LOCAL_DRESSING_V30 : eboulis en contrebas, aucune bande horizontale. -->
+<g data-romance-dressing="scree-v30" opacity=".86">
+<path d="M252 81l9-11 8 6-2 8Z" fill="#596e72" stroke="#43545b" stroke-width="2.2"/>
+<path d="M276 84l8-9 7 5-2 5Z" fill="#8a9990" stroke="#4b5c61" stroke-width="2"/>
+<path d="M242 83l5-5 6 5Z" fill="#abb19e" stroke="#53686a" stroke-width="1.5"/>
+</g>
+</g></g>
+<g data-romance-landing="stone-1" transform="translate(0 258)"><g clip-path="url(#tierCell)">
+<!-- PT_ROMANCE_DAWN_EDGE_ANCHORS_V23 stone-1 : contrefort du bord terrestre, NON une etagere. -->
+<g data-romance-anchor="stone-1" stroke-linejoin="round">
+<path d="M300 85L300 59L291 56L283 46L267 51L252 40L245 49L225 54L228 67L252 75L273 85Z" fill="url(#stoneFace)" stroke="#42545d" stroke-width="3.9"/>
+<path d="M298 63L287 59L281 49L268 54L252 43L246 52L229 56" fill="none" stroke="#e5d7b4" stroke-width="2.8" opacity=".77"/>
+<path d="M254 44l5 17-10 13m31-22-8 17 10 14" fill="none" stroke="#425b60" stroke-width="4"/>
+<path d="M276 80q10-9 20-3m-55-8 13 8" fill="none" stroke="#5d7474" stroke-width="5"/>
+<path d="M286 82q-3-8 3-16m6 15q1-8 5-11" fill="none" stroke="#9aab8d" stroke-width="2.4" opacity=".76"/>
+</g>
+<!-- Soubassement du quai : un palier relié aux pierres et non une quatrième étagère. -->
+<path d="M70 45L128 32L197 28L258 36L293 48L283 62L239 58L197 70L128 64L78 67Z" fill="url(#stoneTop)" stroke="#47565e" stroke-width="4.5"/>
+<path d="M78 65L126 64L198 69L239 57L281 61L282 82L235 85L182 77L144 84L82 80Z" fill="url(#stoneFace)" stroke="#455962" stroke-width="4"/>
+<path d="M114 79l13-15 23 5 5 16M213 80l17-19 19 2 11 18" fill="none" stroke="#566f72" stroke-width="7"/>
+<path d="M74 46L126 34L197 30L255 38L290 48M91 66l65 3m41 1 79-10" fill="none" stroke="#fff0d1" stroke-width="2.8" opacity=".46" data-romance-highlight="stone-1"/><path d="M99 51l21-5m59 4 16-1m47 0 20 4" fill="none" stroke="#627b7c" stroke-width="2.8" opacity=".7"/></g></g>
+</svg>

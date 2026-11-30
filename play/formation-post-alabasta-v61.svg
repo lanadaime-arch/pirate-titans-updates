@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650" preserveAspectRatio="none" role="img" aria-label="Post-Alabasta : flanc de navire et roc de quai soutenant huit avancées indépendantes">
+<defs>
+ <linearGradient id="hull" x2="1" y2=".24"><stop stop-color="#263e53"/><stop offset=".47" stop-color="#855e52"/><stop offset="1" stop-color="#4e3e47"/></linearGradient>
+ <linearGradient id="wood"><stop stop-color="#ddaa7c"/><stop offset=".44" stop-color="#a47760"/><stop offset="1" stop-color="#533d47"/></linearGradient>
+ <linearGradient id="rock"><stop stop-color="#b69a85"/><stop offset=".5" stop-color="#716f75"/><stop offset="1" stop-color="#3e5364"/></linearGradient>
+ <linearGradient id="coral"><stop stop-color="#e7c5a0"/><stop offset=".5" stop-color="#9d968b"/><stop offset="1" stop-color="#516271"/></linearGradient>
+</defs>
+<!-- PT_POST_ALABASTA_SUPPORTS_V61 : côté bâbord charpente maritime, tribord îlot d'amarrage ; centre transparent ; huit consoles séparées -->
+<g data-post-alabasta-support="left-ship-hull">
+ <path d="M-22 -10H45Q86 41 90 102Q71 172 97 258Q77 350 107 431Q83 519 119 594L137 659H-22Z" fill="url(#hull)" stroke="#2c4355" stroke-width="13"/>
+ <path d="M24 0Q61 54 54 112Q42 188 67 267Q52 342 76 418Q66 532 106 635" stroke="#edb182" fill="none" stroke-width="12" opacity=".74"/>
+ <path d="M0 51Q37 74 80 86M0 164q40 12 88 5M0 272q42 9 94-4M0 384q49 16 100-2M0 500q52 8 117-3M5 610q57 6 126-7" stroke="#422f42" stroke-width="12" fill="none"/>
+ <path d="M18 30Q50 80 38 129Q38 238 62 300Q42 398 65 482" stroke="#b78f76" stroke-width="5" fill="none" opacity=".8"/>
+ <path d="M58 20l-9 88 26 66-4 79 22 68-6 77 18 77" stroke="#d1a07a" stroke-width="6" fill="none"/>
+ <path d="M23 0L48 127 27 293 60 448 42 609" stroke="#d7c8af" stroke-width="3" fill="none" opacity=".53"/>
+ <path d="M-4 138l41 17m-34 104 51 10m-43 126 46 12m-39 118 43 8" fill="none" stroke="#e7b788" stroke-width="5"/>
+</g>
+<g data-post-alabasta-support="right-landing-rock" transform="translate(900 0) scale(-1 1)">
+ <path d="M-28 -8Q45 19 84 92L76 185Q112 253 101 312Q145 400 113 474Q155 564 130 652H-28Z" fill="url(#rock)" stroke="#405567" stroke-width="13"/>
+ <path d="M-10 53L66 100 50 177l44 95-21 111 38 102-6 110" stroke="#d4b096" stroke-width="12" fill="none" opacity=".78"/>
+ <path d="M11 100L57 126l24-14m-70 115 45 28 40-8M17 369l46-33 34 16m-71 148 50-25 42 13" fill="none" stroke="#455767" stroke-width="11"/>
+ <path d="M3 172q40-4 76 17M7 309q41 13 91-2M3 447q56-7 107 10M6 579q62 18 110 2" fill="none" stroke="#e0c3a3" stroke-width="7" opacity=".56"/>
+ <path d="M-8 79l23-13m-12 196 27-14m-25 161 30-13m-20 127 31-9" stroke="#8ab4a7" stroke-width="8"/>
+ <path d="M31 648l11-61m22 54-3-49m37 50-7-34" stroke="#537a73" stroke-width="8"/>
+ <path d="M39 600q-14-30-30-28m32 25q14-30 31-27m-7 41q18-25 35-26" stroke="#719886" stroke-width="9" fill="none"/>
+</g>
+<g data-post-alabasta-corbel-bank="left"><g data-post-alabasta-corbel="4">
+ <path d="M79 132Q139 86 223 100L227 116Q170 123 113 156Z" fill="url(#wood)" stroke="#604752" stroke-width="8"/>
+ <path d="M85 123Q153 89 228 98L216 111Q152 101 87 137Z" fill="#dab08a" stroke="#f5d0a1" stroke-width="4"/>
+ <path d="M110 152L103 175L152 144M169 130l-19 30" stroke="#6e4b4c" fill="none" stroke-width="10"/>
+ <path d="M112 152L116 171M187 116l-10 25" stroke="#f4d6ae" fill="none" stroke-width="3"/>
+ <circle cx="197" cy="109" r="4" fill="#3c5264"/><circle cx="121" cy="124" r="4" fill="#3c5264"/>
+ <path d="M188 99q10 16 24 10" fill="none" stroke="#997a6b" stroke-width="3"/>
+ </g><g data-post-alabasta-corbel="3">
+ <path d="M66 259Q126 213 210 227L214 243Q157 250 100 283Z" fill="url(#wood)" stroke="#604752" stroke-width="8"/>
+ <path d="M72 250Q140 216 215 225L203 238Q139 228 74 264Z" fill="#dab08a" stroke="#f5d0a1" stroke-width="4"/>
+ <path d="M97 279L90 302L139 271M156 257l-19 30" stroke="#6e4b4c" fill="none" stroke-width="10"/>
+ <path d="M99 279L103 298M174 243l-10 25" stroke="#f4d6ae" fill="none" stroke-width="3"/>
+ <circle cx="184" cy="236" r="4" fill="#3c5264"/><circle cx="108" cy="251" r="4" fill="#3c5264"/>
+ <path d="M175 226q-7 16 24 10" fill="none" stroke="#997a6b" stroke-width="3"/>
+ </g><g data-post-alabasta-corbel="2">
+ <path d="M83 387Q143 341 227 355L231 371Q174 378 117 411Z" fill="url(#wood)" stroke="#604752" stroke-width="8"/>
+ <path d="M89 378Q157 344 232 353L220 366Q156 356 91 392Z" fill="#dab08a" stroke="#f5d0a1" stroke-width="4"/>
+ <path d="M114 407L107 430L156 399M173 385l-19 30" stroke="#6e4b4c" fill="none" stroke-width="10"/>
+ <path d="M116 407L120 426M191 371l-10 25" stroke="#f4d6ae" fill="none" stroke-width="3"/>
+ <circle cx="201" cy="364" r="4" fill="#3c5264"/><circle cx="125" cy="379" r="4" fill="#3c5264"/>
+ <path d="M192 354q6 16 24 10" fill="none" stroke="#997a6b" stroke-width="3"/>
+ </g><g data-post-alabasta-corbel="1">
+ <path d="M70 514Q130 468 214 482L218 498Q161 505 104 538Z" fill="url(#wood)" stroke="#604752" stroke-width="8"/>
+ <path d="M76 505Q144 471 219 480L207 493Q143 483 78 519Z" fill="#dab08a" stroke="#f5d0a1" stroke-width="4"/>
+ <path d="M101 534L94 557L143 526M160 512l-19 30" stroke="#6e4b4c" fill="none" stroke-width="10"/>
+ <path d="M103 534L107 553M178 498l-10 25" stroke="#f4d6ae" fill="none" stroke-width="3"/>
+ <circle cx="188" cy="491" r="4" fill="#3c5264"/><circle cx="112" cy="506" r="4" fill="#3c5264"/>
+ <path d="M179 481q-4 16 24 10" fill="none" stroke="#997a6b" stroke-width="3"/>
+ </g></g><g data-post-alabasta-corbel-bank="right" transform="translate(900 0) scale(-1 1)"><g data-post-alabasta-corbel="4">
+ <path d="M82 138Q135 90 225 104Q232 112 218 127L110 159Z" fill="url(#coral)" stroke="#506372" stroke-width="8"/>
+ <path d="M90 126Q138 91 227 101L217 115Q147 105 92 140Z" fill="#d7c6ab" stroke="#fff0cf" stroke-width="4"/>
+ <path d="M118 152L113 176L157 142M174 129l-16 26" fill="none" stroke="#5c6674" stroke-width="10"/>
+ <path d="M117 148L122 165M184 119l-7 24" stroke="#b4bdaf" fill="none" stroke-width="4"/>
+ <path d="M135 122l18-6 14 3m22-11 14 6" fill="none" stroke="#7f8680" stroke-width="4"/>
+ </g><g data-post-alabasta-corbel="3">
+ <path d="M74 265Q127 217 217 231Q224 239 210 254L102 286Z" fill="url(#coral)" stroke="#506372" stroke-width="8"/>
+ <path d="M82 253Q130 218 219 228L209 242Q139 232 84 267Z" fill="#d7c6ab" stroke="#fff0cf" stroke-width="4"/>
+ <path d="M110 279L105 303L149 269M166 256l-16 26" fill="none" stroke="#5c6674" stroke-width="10"/>
+ <path d="M109 275L114 292M176 246l-7 24" stroke="#b4bdaf" fill="none" stroke-width="4"/>
+ <path d="M127 249l18-6 14 3m22-11 14 6" fill="none" stroke="#7f8680" stroke-width="4"/>
+ </g><g data-post-alabasta-corbel="2">
+ <path d="M87 393Q140 345 230 359Q237 367 223 382L115 414Z" fill="url(#coral)" stroke="#506372" stroke-width="8"/>
+ <path d="M95 381Q143 346 232 356L222 370Q152 360 97 395Z" fill="#d7c6ab" stroke="#fff0cf" stroke-width="4"/>
+ <path d="M123 407L118 431L162 397M179 384l-16 26" fill="none" stroke="#5c6674" stroke-width="10"/>
+ <path d="M122 403L127 420M189 374l-7 24" stroke="#b4bdaf" fill="none" stroke-width="4"/>
+ <path d="M140 377l18-6 14 3m22-11 14 6" fill="none" stroke="#7f8680" stroke-width="4"/>
+ </g><g data-post-alabasta-corbel="1">
+ <path d="M76 520Q129 472 219 486Q226 494 212 509L104 541Z" fill="url(#coral)" stroke="#506372" stroke-width="8"/>
+ <path d="M84 508Q132 473 221 483L211 497Q141 487 86 522Z" fill="#d7c6ab" stroke="#fff0cf" stroke-width="4"/>
+ <path d="M112 534L107 558L151 524M168 511l-16 26" fill="none" stroke="#5c6674" stroke-width="10"/>
+ <path d="M111 530L116 547M178 501l-7 24" stroke="#b4bdaf" fill="none" stroke-width="4"/>
+ <path d="M129 504l18-6 14 3m22-11 14 6" fill="none" stroke="#7f8680" stroke-width="4"/>
+ </g></g>
+<g data-post-alabasta="mooring-details">
+ <path d="M40 45Q162 66 188 106M37 274Q178 281 209 313" fill="none" stroke="#e8cda7" stroke-width="3" opacity=".55"/>
+ <path d="M871 28Q755 62 742 113M873 274Q779 289 748 352" stroke="#d6c7ab" stroke-width="3" fill="none" opacity=".6"/>
+ <path d="M51 43L75 67l-24 8-16-10Z" fill="#dc8175" opacity=".87"/>
+ <path d="M847 48L816 74l21 10 19-12Z" fill="#edc47f" opacity=".88"/>
+</g>
+</svg>

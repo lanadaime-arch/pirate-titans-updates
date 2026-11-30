@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="60 0 240 344" preserveAspectRatio="none" role="img" aria-label="Baratie, quatre plateformes indépendantes du pont bâbord en bois et laiton">
+ <defs><linearGradient id="oak" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f0d1a2"/><stop offset=".55" stop-color="#bb9271"/><stop offset="1" stop-color="#6e6470"/></linearGradient>
+ <linearGradient id="face" x1="0" y1="0" x2=".6" y2="1"><stop stop-color="#aa8b78"/><stop offset="1" stop-color="#42546a"/></linearGradient>
+ <linearGradient id="knee" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#92b7b5"/><stop offset="1" stop-color="#3c6575"/></linearGradient>
+ <clipPath id="cell"><rect width="360" height="86"/></clipPath></defs>
+ <!-- PT_BARATIE_LOCAL_LANDINGS_V51 : huit formes non clonées, cellules 86 px, appuis inchangés. -->
+ <g data-baratie-landing="left-4" transform="translate(0 0)"><g clip-path="url(#cell)">
+  <path d="M60 85L60 61 82 55 111 69 126 83Z" fill="url(#knee)" stroke="#506071" stroke-width="4"/>
+  <path d="M102 59L161 53 215 52 255 42 243 67 208 76 171 68 139 83 105 76Z" fill="url(#face)" stroke="#5d5960" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M70 46L123 27 178 33 223 23 256 42 215 52 161 54 102 60Z" fill="url(#oak)" stroke="#535a64" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M70 46L123 27 178 33 223 23 256 42 215 52 161 54 102 60Z" fill="none" stroke="#f7daaa" stroke-width="1.7" opacity="0.45"/>
+  <path d="M62 81L104 52 117 60M62 84l19-9" fill="none" stroke="#d3ab80" stroke-width="4" opacity=".84"/>
+  <path d="M130 43l24-6m24 0 20 2m26 1 15 4" fill="none" stroke="#6f595b" stroke-width="2.3" opacity=".7"/>
+  <path d="M118 70l23-3m28 0 22-5m18 4 17-2" fill="none" stroke="#d7bb8f" stroke-width="2" opacity=".61"/>
+  <path d="M144 54l-9 17m60-20 7 20" fill="none" stroke="#5d6370" stroke-width="3.2"/>
+  </g></g>
+<g data-baratie-landing="left-3" transform="translate(0 86)"><g clip-path="url(#cell)">
+  <path d="M60 85L60 61 82 55 111 69 126 83Z" fill="url(#knee)" stroke="#506071" stroke-width="4"/>
+  <path d="M117 56L168 58 231 55 248 38 240 70 203 77 160 72 131 82 113 71Z" fill="url(#face)" stroke="#5d5960" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M85 42L144 32 193 24 248 38 231 55 168 58 117 56Z" fill="url(#oak)" stroke="#535a64" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M85 42L144 32 193 24 248 38 231 55 168 58 117 56Z" fill="none" stroke="#f7daaa" stroke-width="1.7" opacity="0.525"/>
+  <path d="M62 81L104 52 117 60M62 84l19-9" fill="none" stroke="#d3ab80" stroke-width="4" opacity=".84"/>
+  <path d="M130 43l24-6m24 0 20 2m26 1 15 4" fill="none" stroke="#6f595b" stroke-width="2.3" opacity=".7"/>
+  <path d="M118 70l23-3m28 0 22-5m18 4 17-2" fill="none" stroke="#d7bb8f" stroke-width="2" opacity=".61"/>
+  <path d="M144 54l-9 17m60-20 7 20" fill="none" stroke="#5d6370" stroke-width="3.2"/>
+  </g></g>
+<g data-baratie-landing="left-2" transform="translate(0 172)"><g clip-path="url(#cell)">
+  <path d="M60 85L60 61 82 55 111 69 126 83Z" fill="url(#knee)" stroke="#506071" stroke-width="4"/>
+  <path d="M87 65L149 58 210 60 253 44 241 71 204 82 168 76 128 90 92 81Z" fill="url(#face)" stroke="#5d5960" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M66 48L118 34 172 39 205 25 253 44 210 60 149 58 87 65Z" fill="url(#oak)" stroke="#535a64" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M66 48L118 34 172 39 205 25 253 44 210 60 149 58 87 65Z" fill="none" stroke="#f7daaa" stroke-width="1.7" opacity="0.6"/>
+  <path d="M62 81L104 52 117 60M62 84l19-9" fill="none" stroke="#d3ab80" stroke-width="4" opacity=".84"/>
+  <path d="M130 43l24-6m24 0 20 2m26 1 15 4" fill="none" stroke="#6f595b" stroke-width="2.3" opacity=".7"/>
+  <path d="M118 70l23-3m28 0 22-5m18 4 17-2" fill="none" stroke="#d7bb8f" stroke-width="2" opacity=".61"/>
+  <path d="M144 54l-9 17m60-20 7 20" fill="none" stroke="#5d6370" stroke-width="3.2"/>
+  </g></g>
+<g data-baratie-landing="left-1" transform="translate(0 258)"><g clip-path="url(#cell)">
+  <path d="M60 85L60 61 82 55 111 69 126 83Z" fill="url(#knee)" stroke="#506071" stroke-width="4"/>
+  <path d="M116 63L174 58 225 53 246 39 236 71 188 75 164 85 135 79 116 84Z" fill="url(#face)" stroke="#5d5960" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M89 44L126 31 184 27 246 39 225 53 174 58 116 63Z" fill="url(#oak)" stroke="#535a64" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M89 44L126 31 184 27 246 39 225 53 174 58 116 63Z" fill="none" stroke="#f7daaa" stroke-width="1.7" opacity="0.675"/>
+  <path d="M62 81L104 52 117 60M62 84l19-9" fill="none" stroke="#d3ab80" stroke-width="4" opacity=".84"/>
+  <path d="M130 43l24-6m24 0 20 2m26 1 15 4" fill="none" stroke="#6f595b" stroke-width="2.3" opacity=".7"/>
+  <path d="M118 70l23-3m28 0 22-5m18 4 17-2" fill="none" stroke="#d7bb8f" stroke-width="2" opacity=".61"/>
+  <path d="M144 54l-9 17m60-20 7 20" fill="none" stroke="#5d6370" stroke-width="3.2"/>
+  </g></g>
+ </svg>

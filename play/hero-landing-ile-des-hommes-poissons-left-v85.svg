@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="60 0 240 344" preserveAspectRatio="none" role="img" aria-label="Quatre plateformes corail rose pour les héros de l'Île des Hommes-Poissons"><defs><linearGradient id="red" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#f5c8b2"/><stop offset=".47" stop-color="#d092aa"/><stop offset="1" stop-color="#7c739c"/></linearGradient><linearGradient id="blue" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#f7ecd3"/><stop offset=".4" stop-color="#a4cfc2"/><stop offset="1" stop-color="#4d8899"/></linearGradient><linearGradient id="green" x1="0" y1="0" x2=".6" y2="1"><stop stop-color="#c8e9cd"/><stop offset=".5" stop-color="#80bdb7"/><stop offset="1" stop-color="#3c7e9a"/></linearGradient></defs>
+<!-- PT_FISHMAN_ISLAND_LANDINGS_V85_LEFT -->
+<g data-fishman-landing="left-4" transform="translate(0 0)">
+<path d="M54 44L79 31 110 35 135 19 166 26 198 19 246 41 251 57 221 65 182 60 144 77 108 66 79 75 54 61Z" fill="url(#red)" stroke="#507c95" stroke-width="5"/>
+<path d="M64 40l21-11 26 10 25-12 28 5 28-9 27 13 22-2" fill="none" stroke="#fce3ce" stroke-width="4"/>
+<path d="M70 58l26-9 25 10 31-8 27 7 37-8 24 7" fill="none" stroke="#bc87a4" stroke-width="4"/>
+<path d="M84 33l-10-22 18-15 22 26" fill="url(#red)" stroke="#7493a2" stroke-width="4"/>
+<path d="M197 27l13-27 21 7 13 26" fill="url(#green)" stroke="#78a4ae" stroke-width="4"/>
+<path d="M88 57l-7 19 29-12m24-12 13 24m36-21-4 21m34-22 15 17" fill="none" stroke="#648ca2" stroke-width="5"/>
+<path d="M108 28l8-29 17-8 15 30" fill="none" stroke="#efd5bf" stroke-width="4"/>
+<path d="M75 64l14 9 14-8m79 5 22 9 18-9" fill="none" stroke="#718fa5" stroke-width="5"/>
+<path d="M106 47l18-3 20 8m27-5 18 6m25-5 16-2" fill="none" stroke="#f3e8cf" stroke-width="4"/>
+<path d="M130 29l9-20 22 14 4 12" fill="url(#red)" stroke="#6d9fac" stroke-width="4"/>
+<path d="M101 34l18 33m34-42 14 42m40-35 10 31" fill="none" stroke="#799baa" stroke-width="4"/>
+<path d="M84 48l9-4m67 5 17-3m41-1 16 2" fill="none" stroke="#fff0db" stroke-width="3"/>
+<path d="M101 29l12 7m56-7 13 5m38-5 12 7" fill="none" stroke="#a7dad0" stroke-width="4"/>
+<circle cx="180" cy="35" r="4" fill="#e8f3d7" stroke="#9abcc5" stroke-width="2"/>
+</g>
+<g data-fishman-landing="left-3" transform="translate(4 86)">
+<path d="M56 49L87 29 119 20 155 32 182 16 212 27 247 37 244 59 215 70 175 63 144 75 99 68 70 75Z" fill="url(#red)" stroke="#507c95" stroke-width="5"/>
+<path d="M64 40l21-11 26 10 25-12 28 5 28-9 27 13 22-2" fill="none" stroke="#fce3ce" stroke-width="4"/>
+<path d="M70 58l26-9 25 10 31-8 27 7 37-8 24 7" fill="none" stroke="#bc87a4" stroke-width="4"/>
+<path d="M84 33l-10-22 18-15 22 26" fill="url(#red)" stroke="#7493a2" stroke-width="4"/>
+<path d="M197 27l13-27 21 7 13 26" fill="url(#green)" stroke="#78a4ae" stroke-width="4"/>
+<path d="M88 57l-7 19 29-12m24-12 13 24m36-21-4 21m34-22 15 17" fill="none" stroke="#648ca2" stroke-width="5"/>
+<path d="M108 28l8-29 17-8 15 30" fill="none" stroke="#efd5bf" stroke-width="4"/>
+<path d="M75 64l14 9 14-8m79 5 22 9 18-9" fill="none" stroke="#718fa5" stroke-width="5"/>
+<path d="M106 47l18-3 20 8m27-5 18 6m25-5 16-2" fill="none" stroke="#f3e8cf" stroke-width="4"/>
+<path d="M130 29l9-20 22 14 4 12" fill="url(#red)" stroke="#6d9fac" stroke-width="4"/>
+<path d="M101 34l18 33m34-42 14 42m40-35 10 31" fill="none" stroke="#799baa" stroke-width="4"/>
+<path d="M84 48l9-4m67 5 17-3m41-1 16 2" fill="none" stroke="#fff0db" stroke-width="3"/>
+<path d="M103 29l12 7m56-7 13 5m38-5 12 7" fill="none" stroke="#a7dad0" stroke-width="4"/>
+<circle cx="180" cy="35" r="4" fill="#e8f3d7" stroke="#9abcc5" stroke-width="2"/>
+</g>
+<g data-fishman-landing="left-2" transform="translate(0 172)">
+<path d="M53 42L90 33 114 18 149 26 175 15 217 33 250 42 245 60 218 64 193 57 148 76 114 70 85 78Z" fill="url(#red)" stroke="#507c95" stroke-width="5"/>
+<path d="M64 40l21-11 26 10 25-12 28 5 28-9 27 13 22-2" fill="none" stroke="#fce3ce" stroke-width="4"/>
+<path d="M70 58l26-9 25 10 31-8 27 7 37-8 24 7" fill="none" stroke="#bc87a4" stroke-width="4"/>
+<path d="M84 33l-10-22 18-15 22 26" fill="url(#red)" stroke="#7493a2" stroke-width="4"/>
+<path d="M197 27l13-27 21 7 13 26" fill="url(#green)" stroke="#78a4ae" stroke-width="4"/>
+<path d="M88 57l-7 19 29-12m24-12 13 24m36-21-4 21m34-22 15 17" fill="none" stroke="#648ca2" stroke-width="5"/>
+<path d="M108 28l8-29 17-8 15 30" fill="none" stroke="#efd5bf" stroke-width="4"/>
+<path d="M75 64l14 9 14-8m79 5 22 9 18-9" fill="none" stroke="#718fa5" stroke-width="5"/>
+<path d="M106 47l18-3 20 8m27-5 18 6m25-5 16-2" fill="none" stroke="#f3e8cf" stroke-width="4"/>
+<path d="M130 29l9-20 22 14 4 12" fill="url(#red)" stroke="#6d9fac" stroke-width="4"/>
+<path d="M101 34l18 33m34-42 14 42m40-35 10 31" fill="none" stroke="#799baa" stroke-width="4"/>
+<path d="M84 48l9-4m67 5 17-3m41-1 16 2" fill="none" stroke="#fff0db" stroke-width="3"/>
+<path d="M105 29l12 7m56-7 13 5m38-5 12 7" fill="none" stroke="#a7dad0" stroke-width="4"/>
+<circle cx="180" cy="35" r="4" fill="#e8f3d7" stroke="#9abcc5" stroke-width="2"/>
+</g>
+<g data-fishman-landing="left-1" transform="translate(4 258)">
+<path d="M58 46L82 29 110 32 145 18 180 26 208 20 250 42 249 60 214 66 183 62 145 76 109 64 75 76Z" fill="url(#red)" stroke="#507c95" stroke-width="5"/>
+<path d="M64 40l21-11 26 10 25-12 28 5 28-9 27 13 22-2" fill="none" stroke="#fce3ce" stroke-width="4"/>
+<path d="M70 58l26-9 25 10 31-8 27 7 37-8 24 7" fill="none" stroke="#bc87a4" stroke-width="4"/>
+<path d="M84 33l-10-22 18-15 22 26" fill="url(#red)" stroke="#7493a2" stroke-width="4"/>
+<path d="M197 27l13-27 21 7 13 26" fill="url(#green)" stroke="#78a4ae" stroke-width="4"/>
+<path d="M88 57l-7 19 29-12m24-12 13 24m36-21-4 21m34-22 15 17" fill="none" stroke="#648ca2" stroke-width="5"/>
+<path d="M108 28l8-29 17-8 15 30" fill="none" stroke="#efd5bf" stroke-width="4"/>
+<path d="M75 64l14 9 14-8m79 5 22 9 18-9" fill="none" stroke="#718fa5" stroke-width="5"/>
+<path d="M106 47l18-3 20 8m27-5 18 6m25-5 16-2" fill="none" stroke="#f3e8cf" stroke-width="4"/>
+<path d="M130 29l9-20 22 14 4 12" fill="url(#red)" stroke="#6d9fac" stroke-width="4"/>
+<path d="M101 34l18 33m34-42 14 42m40-35 10 31" fill="none" stroke="#799baa" stroke-width="4"/>
+<path d="M84 48l9-4m67 5 17-3m41-1 16 2" fill="none" stroke="#fff0db" stroke-width="3"/>
+<path d="M107 29l12 7m56-7 13 5m38-5 12 7" fill="none" stroke="#a7dad0" stroke-width="4"/>
+<circle cx="180" cy="35" r="4" fill="#e8f3d7" stroke="#9abcc5" stroke-width="2"/>
+</g></svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="60 0 240 344" preserveAspectRatio="none" role="img" aria-label="Post-Marineford : quatre plateformes de roche et mousse à droite"><defs><linearGradient id="wood" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#ddc09b"/><stop offset=".45" stop-color="#9a7c69"/><stop offset="1" stop-color="#5a5c61"/></linearGradient><linearGradient id="stone" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#d5c2a4"/><stop offset=".45" stop-color="#869489"/><stop offset="1" stop-color="#3b666d"/></linearGradient><linearGradient id="moss" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#a0a97c"/><stop offset=".5" stop-color="#6a9074"/><stop offset="1" stop-color="#3d615f"/></linearGradient></defs>
+<!-- PT_POST_MARINEFORD_LANDINGS_V81_RIGHT -->
+<g data-dawn-landing="right-4" transform="translate(0 0)">
+<path d="M56 40L85 35 106 19 138 29 173 18 205 26 249 33 254 51 222 61 183 58 147 75 111 66 82 71 54 54Z" fill="url(#stone)" stroke="#536463" stroke-width="5"/>
+<path d="M59 39L87 28 112 32 149 24 175 28 209 29 247 38" fill="none" stroke="#e5d3af" stroke-width="4"/>
+<path d="M65 50l27-7 22 9 37-6 26 5 40-8 23 7" fill="none" stroke="#a5ae85" stroke-width="4"/>
+<path d="M79 58l18 7 30-8 29 12 32-12 33 7" fill="none" stroke="#4b6768" stroke-width="4"/>
+<path d="M85 30l-9-17 23-9 13 22" fill="url(#moss)" stroke="#597567" stroke-width="3"/>
+<path d="M193 25l18-23 17 4 10 29" fill="url(#moss)" stroke="#5e7a6b" stroke-width="3"/>
+<path d="M87 55l-5 20 28-12m29-9 8 19m44-20v23m30-24 9 15" fill="none" stroke="#60605c" stroke-width="4"/>
+<path d="M115 32l-5-21 17-13 15 22" fill="url(#moss)" stroke="#686961" stroke-width="3"/>
+<path d="M57 53l-8 14 27 6m162-16 10 10-24 12" fill="none" stroke="#b49d80" stroke-width="4"/>
+<path d="M114 49l19-4 13 7m35-5 21-1" fill="none" stroke="#e1d2b1" stroke-width="4"/>
+<path d="M105 34l11 24m26-30 15 30m32-33-7 40" fill="none" stroke="#648a75" stroke-width="4"/>
+<path d="M75 44l10 2m59-6 17 1m56 0 11-3" fill="none" stroke="#f2debc" stroke-width="3"/>
+</g>
+<g data-dawn-landing="right-3" transform="translate(4 86)">
+<path d="M59 42L87 25 122 30 152 16 178 23 222 29 251 41 245 62 217 66 183 61 154 70 107 69 78 65Z" fill="url(#stone)" stroke="#536463" stroke-width="5"/>
+<path d="M59 40L87 28 112 32 149 24 175 28 209 29 247 38" fill="none" stroke="#e5d3af" stroke-width="4"/>
+<path d="M65 50l27-7 22 9 37-6 26 5 40-8 23 7" fill="none" stroke="#a5ae85" stroke-width="4"/>
+<path d="M79 58l18 7 30-8 29 12 32-12 33 7" fill="none" stroke="#4b6768" stroke-width="4"/>
+<path d="M85 30l-9-17 23-9 13 22" fill="url(#moss)" stroke="#597567" stroke-width="3"/>
+<path d="M193 25l18-23 17 4 10 29" fill="url(#moss)" stroke="#5e7a6b" stroke-width="3"/>
+<path d="M87 55l-5 20 28-12m29-9 8 19m44-20v23m30-24 9 15" fill="none" stroke="#60605c" stroke-width="4"/>
+<path d="M115 32l-5-21 17-13 15 22" fill="url(#moss)" stroke="#686961" stroke-width="3"/>
+<path d="M57 53l-8 14 27 6m162-16 10 10-24 12" fill="none" stroke="#b49d80" stroke-width="4"/>
+<path d="M114 49l19-4 13 7m35-5 21-1" fill="none" stroke="#e1d2b1" stroke-width="4"/>
+<path d="M105 34l11 24m26-30 15 30m32-33-7 40" fill="none" stroke="#648a75" stroke-width="4"/>
+<path d="M75 44l10 2m59-6 17 1m56 0 11-3" fill="none" stroke="#f2debc" stroke-width="3"/>
+</g>
+<g data-dawn-landing="right-2" transform="translate(0 172)">
+<path d="M57 48L84 31 113 21 153 27 174 15 208 24 246 40 249 56 213 64 177 69 144 63 113 77 70 64Z" fill="url(#stone)" stroke="#536463" stroke-width="5"/>
+<path d="M59 41L87 28 112 32 149 24 175 28 209 29 247 38" fill="none" stroke="#e5d3af" stroke-width="4"/>
+<path d="M65 50l27-7 22 9 37-6 26 5 40-8 23 7" fill="none" stroke="#a5ae85" stroke-width="4"/>
+<path d="M79 58l18 7 30-8 29 12 32-12 33 7" fill="none" stroke="#4b6768" stroke-width="4"/>
+<path d="M85 30l-9-17 23-9 13 22" fill="url(#moss)" stroke="#597567" stroke-width="3"/>
+<path d="M193 25l18-23 17 4 10 29" fill="url(#moss)" stroke="#5e7a6b" stroke-width="3"/>
+<path d="M87 55l-5 20 28-12m29-9 8 19m44-20v23m30-24 9 15" fill="none" stroke="#60605c" stroke-width="4"/>
+<path d="M115 32l-5-21 17-13 15 22" fill="url(#moss)" stroke="#686961" stroke-width="3"/>
+<path d="M57 53l-8 14 27 6m162-16 10 10-24 12" fill="none" stroke="#b49d80" stroke-width="4"/>
+<path d="M114 49l19-4 13 7m35-5 21-1" fill="none" stroke="#e1d2b1" stroke-width="4"/>
+<path d="M105 34l11 24m26-30 15 30m32-33-7 40" fill="none" stroke="#648a75" stroke-width="4"/>
+<path d="M75 44l10 2m59-6 17 1m56 0 11-3" fill="none" stroke="#f2debc" stroke-width="3"/>
+</g>
+<g data-dawn-landing="right-1" transform="translate(4 258)">
+<path d="M54 40L91 32 121 16 146 26 190 20 218 34 254 38 245 60 208 67 175 59 151 77 105 69 73 63Z" fill="url(#stone)" stroke="#536463" stroke-width="5"/>
+<path d="M59 39L87 28 112 32 149 24 175 28 209 29 247 38" fill="none" stroke="#e5d3af" stroke-width="4"/>
+<path d="M65 50l27-7 22 9 37-6 26 5 40-8 23 7" fill="none" stroke="#a5ae85" stroke-width="4"/>
+<path d="M79 58l18 7 30-8 29 12 32-12 33 7" fill="none" stroke="#4b6768" stroke-width="4"/>
+<path d="M85 30l-9-17 23-9 13 22" fill="url(#moss)" stroke="#597567" stroke-width="3"/>
+<path d="M193 25l18-23 17 4 10 29" fill="url(#moss)" stroke="#5e7a6b" stroke-width="3"/>
+<path d="M87 55l-5 20 28-12m29-9 8 19m44-20v23m30-24 9 15" fill="none" stroke="#60605c" stroke-width="4"/>
+<path d="M115 32l-5-21 17-13 15 22" fill="url(#moss)" stroke="#686961" stroke-width="3"/>
+<path d="M57 53l-8 14 27 6m162-16 10 10-24 12" fill="none" stroke="#b49d80" stroke-width="4"/>
+<path d="M114 49l19-4 13 7m35-5 21-1" fill="none" stroke="#e1d2b1" stroke-width="4"/>
+<path d="M105 34l11 24m26-30 15 30m32-33-7 40" fill="none" stroke="#648a75" stroke-width="4"/>
+<path d="M75 44l10 2m59-6 17 1m56 0 11-3" fill="none" stroke="#f2debc" stroke-width="3"/>
+</g></svg>

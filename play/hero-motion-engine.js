@@ -30,6 +30,9 @@
  function validate(id,input){
   if(!validId.test(id))throw Error('Identifiant de héros invalide');
   if(!input||!validAsset.test(input.asset))throw Error(id+': atlas invalide');
+  // Les profils historiques restent crew par défaut. Aucun profil capitaine actif sans atlas.
+  const target=input.target===undefined?'crew':input.target;
+  if(target!=='crew'&&target!=='captain')throw Error(id+': cible de mouvement invalide');
   const c=input.columns,r=input.rows;
   if(!Number.isInteger(c)||!Number.isInteger(r)||c<1||r<1||c*r>256)
    throw Error(id+': dimensions de grille invalides');
@@ -44,7 +47,7 @@
    throw Error(id+': le mouvement serait relancé avant sa fin');
   if(attack.every(x=>x.frame===attack[0].frame)||special.every(x=>x.frame===special[0].frame))
    throw Error(id+': attaque sans déplacement visible');
-  return {id,asset:input.asset,columns:c,rows:r,normalMs:input.normalMs,
+  return {id,target,asset:input.asset,columns:c,rows:r,normalMs:input.normalMs,
    specialMs:input.specialMs,intervalMs:input.intervalMs,
    idleMs:input.idleMs||2600,scale:input.scale||1.35,frameAspectRatio:ratio,
    attack,special,idle};
@@ -64,16 +67,20 @@
   return '@keyframes '+key+'-'+name+'{'+blocks.join('')+'}';
  }
  function cssFor(p){
-  const cl='.v08-formation .crew-slot.motion-'+p.id;
+  const captain=p.target==='captain';
+  const cl='.v08-formation '+(captain?'.hero':'.crew-slot')+'.motion-'+p.id;
   const key='pirate-motion-'+p.id;
   return cl+' .hero-motion-actor{position:absolute;inset:0;pointer-events:none}\n'+
-   cl+' .hero-motion-sprite{position:absolute;left:50%;bottom:-2%;height:'+(p.scale*100)+'%;width:auto;max-width:none;aspect-ratio:'+p.frameAspectRatio+';'+
+   cl+' .hero-motion-sprite{position:absolute;left:50%;bottom:'+(captain?'0':'-2%')+';height:'+(p.scale*100)+'%;width:auto;max-width:none;aspect-ratio:'+p.frameAspectRatio+';'+
    'transform:translateX(-50%);background-image:url("'+p.asset+'");background-repeat:no-repeat;'+
    'background-size:'+(p.columns*100)+'% '+(p.rows*100)+'%;image-rendering:auto;animation:'+key+'-idle '+p.idleMs+'ms step-end infinite}\n'+
    cl+'.strike{animation:none}\n'+
+   (captain?cl+'.attack{animation:none}\n':'')+
    cl+'.strike:not(.special) .hero-motion-sprite{animation:'+key+'-attack '+p.normalMs+'ms step-end 1 both}\n'+
    cl+'.strike.special .hero-motion-sprite{animation:'+key+'-special '+p.specialMs+'ms step-end 1 both}\n'+
-   frames(key,'idle',p.idle,p)+frames(key,'attack',p.attack,p)+frames(key,'special',p.special,p);
+   frames(key,'idle',p.idle,p)+frames(key,'attack',p.attack,p)+frames(key,'special',p.special,p)+
+   (captain?'@media(prefers-reduced-motion:reduce){'+cl+' .hero-motion-sprite{animation:none!important;background-position:'+coordinates(p.idle[0].frame,p.columns,p.rows)+'}}\n'+
+    '.app.reduce-motion '+cl+' .hero-motion-sprite{animation:none!important;background-position:'+coordinates(p.idle[0].frame,p.columns,p.rows)+'}\n':'');
  }
  function register(id,profile){
   const p=validate(id,profile);

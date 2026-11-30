@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 344" preserveAspectRatio="none" role="img" aria-label="Romance Dawn : quatre terrasses en pierre de formes différentes adossées à la maison du maître de port">
+<defs>
+ <linearGradient id="flagstone" x1=".1" y1="0" x2=".65" y2="1"><stop stop-color="#fff0c7"/><stop offset=".3" stop-color="#ded0a9"/><stop offset=".73" stop-color="#a7a597"/><stop offset="1" stop-color="#5c7780"/></linearGradient>
+ <linearGradient id="limestone" x1=".1" y1="0" x2=".7" y2="1"><stop stop-color="#efddba"/><stop offset=".33" stop-color="#b2b4a2"/><stop offset=".72" stop-color="#738b8a"/><stop offset="1" stop-color="#354b5a"/></linearGradient>
+ <linearGradient id="vault" x1=".1" y1="0" x2=".7" y2="1"><stop stop-color="#596768"/><stop offset=".47" stop-color="#314b53"/><stop offset="1" stop-color="#263341"/></linearGradient>
+ <linearGradient id="timber" x1="0" y1="0" x2=".6" y2="1"><stop stop-color="#f1c38d"/><stop offset=".5" stop-color="#98765e"/><stop offset="1" stop-color="#4d4650"/></linearGradient>
+ <clipPath id="clip4"><rect width="360" height="86"/></clipPath>
+ <clipPath id="clip3"><rect width="360" height="86"/></clipPath>
+ <clipPath id="clip2"><rect width="360" height="86"/></clipPath>
+ <clipPath id="clip1"><rect width="360" height="86"/></clipPath>
+</defs>
+<!-- PT_ROMANCE_DAWN_STONE_TERRACES_V14 : 4 vraies silhouettes de maçonnerie, non recoloration des pontons de bois.
+     Chaque case est découpée à 360x86 ; le plan de pose central reste sur la même ligne que les pontons V11.
+     Les héros, leurs CSS, leurs hitboxes et leur z-index sont hors de ce dessin. -->
+<g data-romance-tier="4" clip-path="url(#clip4)">
+ <!-- Belvédère : tablette de vigie mince avec retombées sculptées séparées. -->
+ <path d="M28 45L338 37L341 72L309 74L279 66L254 79L231 62L148 69L115 81L93 66L55 77L24 69Z" fill="url(#limestone)" stroke="#43545b" stroke-width="4"/>
+ <path d="M23 31L74 28L125 30L179 21L242 22L297 17L338 19L347 44L30 54Z" fill="url(#flagstone)" stroke="#485660" stroke-width="4.5" stroke-linejoin="round"/>
+ <path d="M30 55L347 44L337 60L299 65L270 60L250 74L230 60L149 66L117 76L93 62L55 72L25 65Z" fill="url(#limestone)" stroke="#45515a" stroke-width="3.8"/>
+ <path d="M25 29L75 26L125 28L180 19L243 20L297 15L338 17" fill="none" stroke="#ffefcb" stroke-width="3.1"/>
+ <path d="M38 48L336 39M33 61l52-4m64-3 59-5m61-4 57-3" fill="none" stroke="#f9ddb0" stroke-width="2.7" opacity=".72"/>
+ <path d="M103 58Q121 67 118 76M240 51Q255 61 250 73M286 48l13 16" fill="none" stroke="#354b53" stroke-width="6"/>
+ <path d="M66 26l5 26m74-29 5 26m85-29 5 26m74-27 4 24" fill="none" stroke="#61716e" stroke-width="3" opacity=".59"/>
+ <g fill="#e9cf9f" stroke="#53616a" stroke-width="1.8"><circle cx="48" cy="36" r="3"/><circle cx="183" cy="27" r="3"/><circle cx="311" cy="25" r="3"/></g>
+</g>
+<g data-romance-tier="3" transform="translate(0 86)" clip-path="url(#clip3)">
+ <!-- Galerie de douane : façade de pierre avec deux arcades en retrait. -->
+ <path d="M22 34L99 27L166 23L232 25L288 15L343 21L343 65L309 66L287 77L244 73L220 82L169 79L135 84L93 76L55 82L24 71Z" fill="url(#limestone)" stroke="#45555e" stroke-width="4"/>
+ <path d="M29 49L339 38L335 70L310 71L283 79L239 76L216 85L165 79L129 84L94 76L59 81L29 71Z" fill="url(#limestone)"/>
+ <path d="M68 74V59Q70 48 91 48T117 60V73M214 78V55Q218 46 241 45T272 57V77" fill="url(#vault)" stroke="#e2cfa9" stroke-width="4.7"/>
+ <path d="M80 69V59Q87 49 104 60V70M229 70V57Q243 47 261 62V73" stroke="#7d9a91" fill="none" stroke-width="2.5" opacity=".72"/>
+ <path d="M24 31L96 24L167 20L233 22L288 12L341 18L349 44L27 54Z" fill="url(#flagstone)" stroke="#44535a" stroke-width="5" stroke-linejoin="round"/>
+ <path d="M25 30L96 22L167 18L232 20L289 10L340 16" fill="none" stroke="#fff1c8" stroke-width="3.2"/>
+ <path d="M29 56L344 44" stroke="#e9d6b2" stroke-width="3.5" opacity=".77"/>
+ <path d="M37 63l30-4m51-2 81-3m78-4 58-4M136 63l11 18m42-30 14 25" stroke="#566c70" stroke-width="3.2" fill="none"/>
+ <path d="M64 24l7 29m83-32 4 27m95-27 6 22m56-28 4 28" stroke="#7b8e86" stroke-width="2.4" opacity=".56"/>
+</g>
+<g data-romance-tier="2" transform="translate(0 172)" clip-path="url(#clip2)">
+ <!-- Terrasse de l'atelier : une saillie courte, une grande voûte, un contrefort. -->
+ <path d="M18 42L100 29L157 32L212 20L267 23L342 17L344 70L309 73L286 84L238 75L198 81L146 69L101 83L57 77L22 78Z" fill="url(#limestone)" stroke="#43535b" stroke-width="4.5"/>
+ <path d="M108 76L112 57Q138 39 168 52Q181 58 182 80Z" fill="url(#vault)" stroke="#c5bda4" stroke-width="5"/>
+ <path d="M119 68Q140 50 164 57M132 63L140 77m18-21-5 25" stroke="#819f97" stroke-width="2.6" fill="none"/>
+ <path d="M264 57L288 51L301 76L285 81L269 75Z" fill="#5b797b" stroke="#49616a" stroke-width="4"/>
+ <path d="M20 35L100 22L159 25L213 14L267 18L340 13L348 40L25 55Z" fill="url(#flagstone)" stroke="#45555d" stroke-width="4.6" stroke-linejoin="round"/>
+ <path d="M20 34L99 20L158 23L213 12L267 16L339 11" fill="none" stroke="#fff0c9" stroke-width="3.4"/>
+ <path d="M27 54L344 39M32 67l69-11m99-12 71-4m35-3 34-2" fill="none" stroke="#f0d9ad" stroke-width="2.6" opacity=".8"/>
+ <path d="M60 27l7 27M192 17l3 28m101-30 5 26" fill="none" stroke="#647d7c" stroke-width="3"/>
+ <path d="M32 75l42-5 11 6m98-12 23 10m86-8 31-7" fill="none" stroke="#354d55" stroke-width="3"/>
+</g>
+<g data-romance-tier="1" transform="translate(0 258)" clip-path="url(#clip1)">
+ <!-- Quai bas : blocs irréguliers de soutènement et marche marine ancrée au pied du port. -->
+ <path d="M24 40L92 32L151 28L218 19L279 20L342 23L350 74L318 77L300 85L240 83L217 86L162 78L129 85L76 79L25 82Z" fill="url(#limestone)" stroke="#45575c" stroke-width="4.8"/>
+ <path d="M28 55L348 43L342 66L322 68L301 83L264 79L244 86L205 82L159 76L126 86L84 76L41 80L29 72Z" fill="url(#limestone)"/>
+ <path d="M23 32L92 25L151 21L218 12L280 13L342 16L350 43L28 55Z" fill="url(#flagstone)" stroke="#41555d" stroke-width="5" stroke-linejoin="round"/>
+ <path d="M25 30L92 23L151 19L217 10L281 11L341 14" fill="none" stroke="#fff0c6" stroke-width="3.3"/>
+ <path d="M34 57l57-3m42-2 65-5m56-5 80-4" fill="none" stroke="#f3dbb3" stroke-width="3.1" opacity=".79"/>
+ <path d="M103 54L103 82M220 48L223 84M302 46L301 82" stroke="#455b63" stroke-width="4.5" opacity=".84"/>
+ <path d="M98 56l20 2m95-7 21 0m62-6 14 2" stroke="#f2d6a9" stroke-width="2.3"/>
+ <path d="M47 72l32-7m57 12 24-9m87 7 30-7m37 1 24-9" stroke="#527d7f" stroke-width="3.2" opacity=".72"/>
+</g>
+</svg>

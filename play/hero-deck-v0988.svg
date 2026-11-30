@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 86" preserveAspectRatio="none" role="img" aria-label="Plateforme de pont de navire sculptée">
+<defs>
+ <linearGradient id="top" x1="0" y1="0" x2="0.1" y2="1"><stop stop-color="#fff2c4"/><stop offset=".24" stop-color="#ecc28a"/><stop offset=".68" stop-color="#bd815a"/><stop offset="1" stop-color="#794b3f"/></linearGradient>
+ <linearGradient id="front" x1=".1" y1="0" x2=".2" y2="1"><stop stop-color="#ad7252"/><stop offset=".29" stop-color="#73483e"/><stop offset=".72" stop-color="#4b3541"/><stop offset="1" stop-color="#2b2c3c"/></linearGradient>
+ <linearGradient id="edge" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f5da9f"/><stop offset=".4" stop-color="#ae734c"/><stop offset="1" stop-color="#5a3835"/></linearGradient>
+ <linearGradient id="brass" x1="0" x2=".8" y1="0" y2="1"><stop stop-color="#ffecae"/><stop offset=".25" stop-color="#d19b49"/><stop offset=".7" stop-color="#956434"/><stop offset="1" stop-color="#f2c772"/></linearGradient>
+ <linearGradient id="brace" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8c6250"/><stop offset=".5" stop-color="#4e3a3b"/><stop offset="1" stop-color="#2d2c37"/></linearGradient>
+ <filter id="shadow" x="-15%" y="-30%" width="130%" height="160%"><feGaussianBlur stdDeviation="3"/></filter>
+</defs>
+<path d="M10 45L346 34L342 67L8 76Z" fill="#172a3b" opacity=".38" filter="url(#shadow)"/>
+<g fill="url(#brace)" stroke="#292d36" stroke-width="2.1" stroke-linejoin="round">
+ <path d="M44 35L54 36L51 74L39 76Z"/>
+ <path d="M42 65L95 40L100 46L46 78Z"/>
+ <path d="M298 37L312 34L320 72L309 70Z"/>
+ <path d="M313 66L256 43L252 49L317 80Z"/>
+</g>
+<path d="M4 24L351 12L356 38L10 52Z" fill="url(#top)" stroke="#4d3940" stroke-width="4" stroke-linejoin="round"/>
+<path d="M10 52L356 38L354 58Q193 74 13 70Z" fill="url(#front)" stroke="#392f3a" stroke-width="3"/>
+<path d="M8 21L349 10L352 18L8 31Z" fill="#ffe1a1" opacity=".9"/>
+<path d="M10 32L354 20" stroke="#a66946" stroke-width="3" opacity=".8"/>
+<path d="M11 44L356 31" stroke="#603e3a" stroke-width="2.5" opacity=".8"/>
+<path d="M12 57Q190 54 353 44" stroke="#dfae73" stroke-opacity=".38" stroke-width="2.8" fill="none"/>
+<g stroke="#69433d" fill="none" stroke-width="1.7" opacity=".52" stroke-linecap="round">
+ <path d="M26 27Q50 24 79 26M98 24Q143 22 181 21M201 19Q238 16 269 18M285 15Q311 14 338 15"/>
+ <path d="M19 37Q43 37 65 35M78 33Q101 29 128 31M151 30Q193 27 233 26M248 25Q287 23 339 22"/>
+ <path d="M20 48Q75 45 106 45M127 43Q169 42 212 39M233 39Q283 37 338 35"/>
+ <path d="M20 61Q69 59 105 58M146 60Q209 55 251 52M288 52Q315 50 341 49"/>
+</g>
+<g stroke="#6c5143" opacity=".7" stroke-width="2.5">
+ <path d="M91 24L95 47M172 21L176 43M269 18L273 40"/>
+</g>
+<g fill="url(#brass)" stroke="#4a3d3b" stroke-width="2">
+ <path d="M44 21L57 20L62 49L49 50Z"/>
+ <path d="M295 13L309 12L314 39L300 40Z"/>
+ <path d="M47 53L61 53L60 65L48 66Z"/>
+ <path d="M299 43L312 42L311 55L299 56Z"/>
+</g>
+<g fill="#fff2c3" stroke="#4f3e37" stroke-width="1.5">
+ <circle cx="51" cy="30" r="2.6"/><circle cx="55" cy="42" r="2.3"/>
+ <circle cx="302" cy="21" r="2.5"/><circle cx="306" cy="32" r="2.3"/>
+ <circle cx="53" cy="59" r="2.1"/><circle cx="305" cy="48" r="2.1"/>
+</g>
+<g opacity=".4" fill="none" stroke="#ffe4b6" stroke-width="2"><path d="M107 33l12-2M189 29l21-2M226 44l13-1"/></g>
+<path d="M4 24L352 11" stroke="#ffedc6" stroke-width="2.4" fill="none"/>
+<g data-art-pass="finish-v2">
+ <path d="M17 31l319-11M16 41l321-13" stroke="#fff1c9" stroke-width="1.5" opacity=".45"/>
+ <path d="M83 27l6 19m75-21l5 18m81-23l6 19" stroke="#503842" stroke-width="2.5" opacity=".62"/>
+ <path d="M89 28l-1 12m79-15l-1 12m84-16l-1 11" stroke="#ffe2a9" stroke-width="1.5" opacity=".65"/>
+ <path d="M24 67q79 12 149 0t167-8" fill="none" stroke="#231f2d" stroke-width="4" opacity=".45"/>
+ <path d="M20 24q16-10 29-2m259-10q16-9 31-2" stroke="#f4d39c" stroke-width="5" fill="none"/>
+ <path d="M22 24q19 3 24 18m259-28q17 5 22 17" stroke="#73584b" stroke-width="2.3" fill="none"/>
+ <circle cx="106" cy="54" r="2.2" fill="#e1bd7a"/><circle cx="236" cy="50" r="2.2" fill="#e1bd7a"/>
+</g>
+</svg>

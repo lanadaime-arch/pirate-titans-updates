@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="60 0 240 344" preserveAspectRatio="none" role="img" aria-label="Post-Alabasta : quatre plates-formes de bordages marins aux pieds des héros">
+<defs><linearGradient id="top"><stop stop-color="#f4d6a3"/><stop offset=".5" stop-color="#cb9b73"/><stop offset="1" stop-color="#9f7260"/></linearGradient><linearGradient id="base"><stop stop-color="#9c715f"/><stop offset="1" stop-color="#493e4e"/></linearGradient><clipPath id="cell"><rect width="360" height="86"/></clipPath></defs>
+<!-- PT_POST_ALABASTA_LANDINGS_V61 : atlas 4x1 ; consoles visuellement différentes, aucun déplacement de personnage --><g data-post-alabasta-landing="left-4" transform="translate(0 0)"><g clip-path="url(#cell)">
+<path d="M62 68Q134 78 238 67L224 86H80Z" fill="url(#base)" stroke="#534552" stroke-width="5"/>
+<path d="M59 60L93 42Q161 35 203 47L246 57L229 73Q159 61 51 71Z" fill="url(#top)" stroke="#6d5154" stroke-width="5"/>
+<path d="M70 61L98 49Q160 42 204 54L236 62" fill="none" stroke="#ffeac2" stroke-width="5"/>
+<path d="M75 77l20 7m64 -12l-11 12M198 72l15 11" fill="none" stroke="#564656" stroke-width="4"/>
+<path d="M104 56l18 -3m33 7l16-4" fill="none" stroke="#a77b68" stroke-width="3"/><path d="M82 58q19-10 39-7M160 55q15-6 32-2" fill="none" stroke="#8e7365" stroke-width="4"/>
+ <path d="M126 69q8-7 15 0m-5 0v12" stroke="#e0c49f" stroke-width="4" fill="none"/>
+ <circle cx="94" cy="67" r="3" fill="#435a68"/><circle cx="202" cy="65" r="3" fill="#435a68"/>
+ <path d="M212 52q16-7 22 3" stroke="#e8d1a9" stroke-width="3" fill="none"/></g></g><g data-post-alabasta-landing="left-3" transform="translate(0 86)"><g clip-path="url(#cell)">
+<path d="M77 68Q149 70 253 67L239 86H95Z" fill="url(#base)" stroke="#534552" stroke-width="5"/>
+<path d="M74 60L108 46Q176 38 218 47L261 57L244 73Q174 63 66 71Z" fill="url(#top)" stroke="#6d5154" stroke-width="5"/>
+<path d="M85 61L113 49Q175 44 219 54L251 62" fill="none" stroke="#ffeac2" stroke-width="5"/>
+<path d="M90 77l22 7m60 -12l-12 12M213 72l15 11" fill="none" stroke="#564656" stroke-width="4"/>
+<path d="M119 56l20 -3m30 7l16-4" fill="none" stroke="#a77b68" stroke-width="3"/><path d="M97 58q19-10 39-7M175 55q15-6 32-2" fill="none" stroke="#8e7365" stroke-width="4"/>
+ <path d="M141 69q8-7 15 0m-5 0v12" stroke="#e0c49f" stroke-width="4" fill="none"/>
+ <circle cx="112" cy="67" r="3" fill="#435a68"/><circle cx="215" cy="65" r="3" fill="#435a68"/>
+ <path d="M227 52q16-7 22 3" stroke="#e8d1a9" stroke-width="3" fill="none"/></g></g><g data-post-alabasta-landing="left-2" transform="translate(0 172)"><g clip-path="url(#cell)">
+<path d="M54 68Q126 79 230 67L216 86H72Z" fill="url(#base)" stroke="#534552" stroke-width="5"/>
+<path d="M51 60L85 42Q153 41 195 47L238 57L221 73Q151 65 43 71Z" fill="url(#top)" stroke="#6d5154" stroke-width="5"/>
+<path d="M62 61L90 49Q152 46 196 54L228 62" fill="none" stroke="#ffeac2" stroke-width="5"/>
+<path d="M67 77l24 7m56 -12l-13 12M190 72l15 11" fill="none" stroke="#564656" stroke-width="4"/>
+<path d="M96 56l22 -3m27 7l16-4" fill="none" stroke="#a77b68" stroke-width="3"/><path d="M74 58q19-10 39-7M152 55q15-6 32-2" fill="none" stroke="#8e7365" stroke-width="4"/>
+ <path d="M118 69q8-7 15 0m-5 0v12" stroke="#e0c49f" stroke-width="4" fill="none"/>
+ <circle cx="92" cy="67" r="3" fill="#435a68"/><circle cx="190" cy="65" r="3" fill="#435a68"/>
+ <path d="M204 52q16-7 22 3" stroke="#e8d1a9" stroke-width="3" fill="none"/></g></g><g data-post-alabasta-landing="left-1" transform="translate(0 258)"><g clip-path="url(#cell)">
+<path d="M71 68Q143 69 247 67L233 86H89Z" fill="url(#base)" stroke="#534552" stroke-width="5"/>
+<path d="M68 60L102 46Q170 35 212 47L255 57L238 73Q168 67 60 71Z" fill="url(#top)" stroke="#6d5154" stroke-width="5"/>
+<path d="M79 61L107 49Q169 48 213 54L245 62" fill="none" stroke="#ffeac2" stroke-width="5"/>
+<path d="M84 77l26 7m52 -12l-14 12M207 72l15 11" fill="none" stroke="#564656" stroke-width="4"/>
+<path d="M113 56l24 -3m24 7l16-4" fill="none" stroke="#a77b68" stroke-width="3"/><path d="M91 58q19-10 39-7M169 55q15-6 32-2" fill="none" stroke="#8e7365" stroke-width="4"/>
+ <path d="M135 69q8-7 15 0m-5 0v12" stroke="#e0c49f" stroke-width="4" fill="none"/>
+ <circle cx="112" cy="67" r="3" fill="#435a68"/><circle cx="205" cy="65" r="3" fill="#435a68"/>
+ <path d="M221 52q16-7 22 3" stroke="#e8d1a9" stroke-width="3" fill="none"/></g></g></svg>

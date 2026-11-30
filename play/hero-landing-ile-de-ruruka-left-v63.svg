@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="60 0 240 344" preserveAspectRatio="none" role="img" aria-label="Ruruka quatre plateformes independantes left"><defs><linearGradient id="top" x2=".2" y2="1"><stop stop-color="#dfd3c2"/><stop offset=".55" stop-color="#9f9a9e"/><stop offset="1" stop-color="#5c7385"/></linearGradient><clipPath id="cell"><rect width="360" height="86"/></clipPath></defs><!-- PT_RURUKA_LANDINGS_V63 --><g data-ruruka-landing="left-4" transform="translate(0 0)"><g clip-path="url(#cell)">
+<path d="M67 64q89 18 196 2l-21 20H94Z" fill="#53687a" stroke="#3b566c" stroke-width="5"/>
+<path d="M57 58l35-16q76-11 201 6l43 11-25 15q-111-12-260-2Z" fill="url(#top)" stroke="#60778a" stroke-width="5"/>
+<path d="M74 59l39-10q71-7 121 10" stroke="#eaddc9" stroke-width="5" fill="none"/>
+<path d="M87 73l16 10m60-11 11 11m38-11-5 10" stroke="#40586f" stroke-width="4"/>
+<path d="M115 53l28-4m23 8 31-4m-111 12 38-6" stroke="#9b9593" stroke-width="4"/>
+<path d="M111 70l15 5 20-7m27 0 17 7 15-6" stroke="#7e8892" fill="none" stroke-width="4"/>
+<path d="M89 62q25-10 42-3m20-8q32-8 46 3" stroke="#c9b8aa" fill="none" stroke-width="3"/>
+<path d="M100 82l17-5m72 1 16-4" fill="none" stroke="#b7afab" stroke-width="3"/>
+<circle cx="99" cy="68" r="3" fill="#40596e"/><circle cx="214" cy="68" r="3" fill="#40596e"/>
+</g></g><g data-ruruka-landing="left-3" transform="translate(0 86)"><g clip-path="url(#cell)">
+<path d="M78 64q89 18 196 2l-21 20H105Z" fill="#53687a" stroke="#3b566c" stroke-width="5"/>
+<path d="M68 58l35-16q76-11 201 6l43 11-25 15q-111-12-260-2Z" fill="url(#top)" stroke="#60778a" stroke-width="5"/>
+<path d="M85 59l39-10q71-7 121 10" stroke="#eaddc9" stroke-width="5" fill="none"/>
+<path d="M98 73l16 10m60-11 11 11m38-11-5 10" stroke="#40586f" stroke-width="4"/>
+<path d="M126 53l28-4m23 8 31-4m-111 12 38-6" stroke="#9b9593" stroke-width="4"/>
+<path d="M122 70l15 5 20-7m27 0 17 7 15-6" stroke="#7e8892" fill="none" stroke-width="4"/>
+<path d="M100 62q25-10 42-3m20-8q32-8 46 3" stroke="#c9b8aa" fill="none" stroke-width="3"/>
+<path d="M111 82l17-5m72 1 16-4" fill="none" stroke="#b7afab" stroke-width="3"/>
+<circle cx="110" cy="68" r="3" fill="#40596e"/><circle cx="225" cy="68" r="3" fill="#40596e"/>
+</g></g><g data-ruruka-landing="left-2" transform="translate(0 172)"><g clip-path="url(#cell)">
+<path d="M58 64q89 18 196 2l-21 20H85Z" fill="#53687a" stroke="#3b566c" stroke-width="5"/>
+<path d="M48 58l35-16q76-11 201 6l43 11-25 15q-111-12-260-2Z" fill="url(#top)" stroke="#60778a" stroke-width="5"/>
+<path d="M65 59l39-10q71-7 121 10" stroke="#eaddc9" stroke-width="5" fill="none"/>
+<path d="M78 73l16 10m60-11 11 11m38-11-5 10" stroke="#40586f" stroke-width="4"/>
+<path d="M106 53l28-4m23 8 31-4m-111 12 38-6" stroke="#9b9593" stroke-width="4"/>
+<path d="M102 70l15 5 20-7m27 0 17 7 15-6" stroke="#7e8892" fill="none" stroke-width="4"/>
+<path d="M80 62q25-10 42-3m20-8q32-8 46 3" stroke="#c9b8aa" fill="none" stroke-width="3"/>
+<path d="M91 82l17-5m72 1 16-4" fill="none" stroke="#b7afab" stroke-width="3"/>
+<circle cx="90" cy="68" r="3" fill="#40596e"/><circle cx="205" cy="68" r="3" fill="#40596e"/>
+</g></g><g data-ruruka-landing="left-1" transform="translate(0 258)"><g clip-path="url(#cell)">
+<path d="M81 64q89 18 196 2l-21 20H108Z" fill="#53687a" stroke="#3b566c" stroke-width="5"/>
+<path d="M71 58l35-16q76-11 201 6l43 11-25 15q-111-12-260-2Z" fill="url(#top)" stroke="#60778a" stroke-width="5"/>
+<path d="M88 59l39-10q71-7 121 10" stroke="#eaddc9" stroke-width="5" fill="none"/>
+<path d="M101 73l16 10m60-11 11 11m38-11-5 10" stroke="#40586f" stroke-width="4"/>
+<path d="M129 53l28-4m23 8 31-4m-111 12 38-6" stroke="#9b9593" stroke-width="4"/>
+<path d="M125 70l15 5 20-7m27 0 17 7 15-6" stroke="#7e8892" fill="none" stroke-width="4"/>
+<path d="M103 62q25-10 42-3m20-8q32-8 46 3" stroke="#c9b8aa" fill="none" stroke-width="3"/>
+<path d="M114 82l17-5m72 1 16-4" fill="none" stroke="#b7afab" stroke-width="3"/>
+<circle cx="113" cy="68" r="3" fill="#40596e"/><circle cx="228" cy="68" r="3" fill="#40596e"/>
+</g></g></svg>

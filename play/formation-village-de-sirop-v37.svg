@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650" preserveAspectRatio="none" role="img" aria-label="Village de Sirop : deux talus vegetaux latéraux laissant libre le combat">
+<defs><linearGradient id="soil" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#c7bb91"/><stop offset=".53" stop-color="#87836b"/><stop offset="1" stop-color="#51685b"/></linearGradient><linearGradient id="leaf" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#c6d196"/><stop offset=".5" stop-color="#8eac7a"/><stop offset="1" stop-color="#527865"/></linearGradient><linearGradient id="stone" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b7b9a9"/><stop offset="1" stop-color="#5d7975"/></linearGradient><pattern id="roots" width="47" height="65" patternUnits="userSpaceOnUse"><path d="M2 9q17 9 11 24m15-14q-9 12 1 27m13 7-8 9" fill="none" stroke="#4d5b50" stroke-width="2.5" opacity=".4"/></pattern></defs>
+<!-- PT_SYRUP_VILLAGE_LOCAL_SUPPORTS_V37: talus naturels, aucun étage horizontal ni personnage. -->
+<!-- PT_SYRUP_VILLAGE_BANKS_INTEGRATED_V49 : huit racines naturelles solidaires des talus, sans tablettes paralleles. Le sol est derriere les huit appuis et ne change aucune hitbox. -->
+<g data-syrup-support="left-orchard-bank">
+<!-- Une seule rive continue, au profil sinueux ; aucun escalier horizontal. -->
+<path d="M-18 102C46 100 88 128 118 166Q144 192 129 230Q119 247 145 278Q166 302 145 340Q133 365 156 398Q172 422 144 451Q160 485 166 506Q182 540 154 564L179 650H-18Z" fill="url(#soil)" stroke="#536d5e" stroke-width="8"/>
+<path d="M-18 102C46 100 88 128 118 166Q144 192 129 230Q119 247 145 278Q166 302 145 340Q133 365 156 398Q172 422 144 451Q160 485 166 506Q182 540 154 564L179 650H-18Z" fill="url(#roots)" opacity=".68"/>
+<!-- PT_SYRUP_VILLAGE_ROCKROOTS_V50 : racines et cassures en diagonale, pas de bandeaux paralleles. -->
+<!-- Quatre contreforts irreguliers naissent DANS la rive et disparaissent sous les plateformes. -->
+<path data-syrup-join="left-4" d="M65 138Q88 132 109 151L139 163Q174 159 217 184L203 198Q174 181 153 200L125 181Q103 184 89 171L61 176Z" fill="url(#leaf)" stroke="#587764" stroke-width="4" stroke-linejoin="round"/>
+<path data-syrup-join="left-3" d="M74 242Q103 253 124 265Q145 259 171 282L234 294 208 313 174 303 153 314Q122 289 95 290L68 302Z" fill="#829b73" stroke="#577662" stroke-width="4" stroke-linejoin="round"/>
+<path data-syrup-join="left-2" d="M59 364Q91 355 114 374L147 385Q175 378 229 407L210 429Q182 406 161 420L132 400Q97 405 60 422Z" fill="#688c71" stroke="#567463" stroke-width="4" stroke-linejoin="round"/>
+<path data-syrup-join="left-1" d="M79 485Q109 484 131 500Q155 512 180 518L247 537Q222 546 217 566L182 550Q158 564 136 539Q106 538 66 560Z" fill="#819779" stroke="#4d7061" stroke-width="4" stroke-linejoin="round"/>
+<!-- Ruptures rocheuses sous les appuis, plutot que 4 bandes claires equidistantes. -->
+<path d="M135 182L171 195L201 187L189 216L155 223L127 208Z" fill="url(#soil)" stroke="#566a5f" stroke-width="3"/>
+<path d="M149 300L174 311L204 305L184 339L147 349L133 326Z" fill="url(#stone)" stroke="#536d61" stroke-width="3"/>
+<path d="M150 413L185 424L211 420L183 453L157 459L137 438Z" fill="#7d8d7c" stroke="#536d64" stroke-width="3"/>
+<path d="M159 548L193 562L230 555L204 591L169 596L148 574Z" fill="url(#soil)" stroke="#506e5f" stroke-width="3"/>
+<path d="M24 162Q42 180 37 210M85 205Q102 223 93 244M35 306Q54 323 45 355M104 343Q121 357 113 378M54 454Q74 471 58 495M113 562Q129 581 120 613" stroke="#566f5e" stroke-width="6" fill="none" opacity=".65"/>
+<path d="M145 190l14 13 23-1m-17 107 13 12m-4 113 12 11m-8 122 24 7" stroke="#c6bc94" stroke-width="3" fill="none" opacity=".68"/>
+<path d="M17 133l7-16m6 18 8-18m75 71 9-16m-22 129 9-15m-70 108 11-20m78 132 12-16" stroke="#c1cb91" stroke-width="4" stroke-linecap="round" fill="none" opacity=".72"/>
+<path d="M21 232l18-11 22 17-16 15Zm33 169 27-13 25 20-21 21ZM89 598l28-18 29 24-35 24Z" fill="url(#stone)" stroke="#536f63" stroke-width="3" opacity=".85"/>
+</g>
+<g data-syrup-support="right-stone-garden">
+<!-- Rive rocheuse differente du verger : les ressauts ne forment jamais un escalier. -->
+<path d="M918 101Q854 103 820 157Q786 186 801 227Q813 248 776 282Q743 312 771 345Q786 369 750 411Q726 447 756 471Q732 507 741 538Q722 565 737 603L724 650H918Z" fill="url(#stone)" stroke="#506d69" stroke-width="8"/>
+<path d="M918 101Q854 103 820 157Q786 186 801 227Q813 248 776 282Q743 312 771 345Q786 369 750 411Q726 447 756 471Q732 507 741 538Q722 565 737 603L724 650H918Z" fill="url(#roots)" opacity=".6"/>
+<path data-syrup-join="right-4" d="M837 141Q812 124 785 150L750 165Q717 158 681 184L694 204Q722 183 749 199L773 181Q810 184 848 177Z" fill="url(#leaf)" stroke="#527568" stroke-width="4" stroke-linejoin="round"/>
+<path data-syrup-join="right-3" d="M831 248Q804 259 778 251L746 275Q711 266 677 290L709 314Q736 292 763 311L784 289Q809 303 840 287Z" fill="#8ba58b" stroke="#537768" stroke-width="4" stroke-linejoin="round"/>
+<path data-syrup-join="right-2" d="M843 369Q809 366 788 386L760 381Q724 395 664 409L688 433Q716 406 747 429Q773 403 803 417L842 428Z" fill="#779b84" stroke="#527468" stroke-width="4" stroke-linejoin="round"/>
+<path data-syrup-join="right-1" d="M831 494Q797 484 772 505L748 498Q716 519 656 535L681 558Q723 540 753 565L777 537Q804 542 842 568Z" fill="#769289" stroke="#4e7068" stroke-width="4" stroke-linejoin="round"/>
+<!-- Socles de roche casses et racines, fondus dans la masse. -->
+<path d="M761 187L729 200L693 192L708 223L747 225L780 205Z" fill="url(#stone)" stroke="#56746d" stroke-width="3"/>
+<path d="M763 302L731 317L699 310L717 345L747 350L775 329Z" fill="#7f9c92" stroke="#506f6a" stroke-width="3"/>
+<path d="M752 416L720 432L681 423L700 462L740 466L765 442Z" fill="url(#stone)" stroke="#536f6a" stroke-width="3"/>
+<path d="M749 547L711 561L681 554L702 598L743 603L769 576Z" fill="#7b968a" stroke="#4f6d69" stroke-width="3"/>
+<path d="M870 157Q859 182 864 208M815 214Q802 233 815 253M864 332Q844 350 849 378M799 380Q787 397 795 415M854 474Q831 496 846 515M797 549Q782 570 794 597" fill="none" stroke="#526f6a" stroke-width="6" opacity=".64"/>
+<path d="M750 195l-20 13-18-1m38 111-24 14m12 110-19 13m5 122-25 14" stroke="#d1cbb1" stroke-width="3" opacity=".64" fill="none"/>
+<path d="M886 132l-13-19m-13 20-8-17m-69 83-10-20m35 130-13-19m-3 132-12-18m46 148-13-22" stroke="#b4cc9d" stroke-width="4" stroke-linecap="round" fill="none" opacity=".7"/>
+<path d="M873 280l-29-17-29 24 19 23Zm-21 169-34-20-29 25 38 24Zm-36 163-41-20-32 27 43 23Z" fill="#aec0ae" stroke="#536f69" stroke-width="3" opacity=".85"/>
+</g>
+</svg>

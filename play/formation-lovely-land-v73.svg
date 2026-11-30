@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650" preserveAspectRatio="none" role="img" aria-label="Lovely Land, huit consoles de glace indépendantes portées par deux falaises">
+<defs>
+<linearGradient id="llCliff" x1="0" y1="0" x2="1" y2=".7"><stop stop-color="#eff9ef"/><stop offset=".23" stop-color="#b3dae5"/><stop offset=".62" stop-color="#5e98b1"/><stop offset="1" stop-color="#264b6c"/></linearGradient>
+<linearGradient id="llLedge" x1=".2" y1="0" x2=".7" y2="1"><stop stop-color="#fff8ed"/><stop offset=".32" stop-color="#c5e4e5"/><stop offset="1" stop-color="#508aa5"/></linearGradient>
+</defs>
+<!-- PT_LOVELY_LAND_SUPPORTS_V73 : centre de combat transparent; 8 supports de banquise individuels -->
+<g data-lovely-bank="left" >
+<path d="M-28-10H89L76 59 95 111 74 191 109 254 76 329 103 400 81 474 114 540 74 661H-28Z" fill="url(#llCliff)" stroke="#467d97" stroke-width="9"/>
+<path d="M18-8Q42 36 22 91L54 150 23 229 56 301 30 383 65 459 28 526 49 653" fill="none" stroke="#e9f9ef" opacity=".65" stroke-width="11"/>
+<path d="M80 41l-36 49 38 44-40 71 35 53-36 68 39 68-44 70 39 62-29 88" fill="none" stroke="#306b8a" stroke-width="6"/>
+<path d="M-8 83l48-24 30 19-31 26-47 8m12 181 38-22 41 31-49 29-43-6m4 203 41-29 46 26-53 31-34-5" fill="#d9ede8" stroke="#8bb9c6" stroke-width="4"/>
+<g data-lovely-bracket="4" transform="translate(0 100)">
+<path d="M55 5L98-18 187-21 234-5 246 17 214 33 83 35 49 19Z" fill="url(#llLedge)" stroke="#477c96" stroke-width="7"/>
+<path d="M56 5l44-24 93-1 44 18" stroke="#f5fcf6" stroke-width="9" fill="none"/>
+<path d="M90 29L40 100 102 68 131 108 168 33 199 106 217 28" stroke="#4b8199" stroke-width="11" fill="none"/>
+<path d="M63 23l44 10 26-13 43 15 36-12" stroke="#a4ced5" stroke-width="4" fill="none"/>
+<path d="M91 33l-9 24 20-8-6 25 20-31m69-9-9 22 18-7 1 25 14-27" fill="#d8f1eb" stroke="#5c9bae" stroke-width="2"/>
+<path d="M61 10l15-14 21 7 25-9 21 8 29-10 18 9 25-4" stroke="#f6f9e9" stroke-width="4" fill="none"/>
+</g>
+<g data-lovely-bracket="3" transform="translate(3 228)">
+<path d="M55 5L98-18 187-21 234-5 246 17 214 33 83 35 49 19Z" fill="url(#llLedge)" stroke="#477c96" stroke-width="7"/>
+<path d="M56 5l44-24 93-1 44 18" stroke="#f5fcf6" stroke-width="9" fill="none"/>
+<path d="M90 29L40 100 102 68 131 108 168 33 199 106 217 28" stroke="#4b8199" stroke-width="11" fill="none"/>
+<path d="M63 23l44 10 26-13 43 15 36-12" stroke="#a4ced5" stroke-width="4" fill="none"/>
+<path d="M91 33l-9 24 20-8-6 25 20-31m69-9-9 22 18-7 1 25 14-27" fill="#d8f1eb" stroke="#5c9bae" stroke-width="2"/>
+<path d="M61 10l15-14 21 7 25-9 21 8 29-10 18 9 25-4" stroke="#f6f9e9" stroke-width="4" fill="none"/>
+</g>
+<g data-lovely-bracket="2" transform="translate(6 356)">
+<path d="M55 5L98-18 187-21 234-5 246 17 214 33 83 35 49 19Z" fill="url(#llLedge)" stroke="#477c96" stroke-width="7"/>
+<path d="M56 5l44-24 93-1 44 18" stroke="#f5fcf6" stroke-width="9" fill="none"/>
+<path d="M90 29L40 100 102 68 131 108 168 33 199 106 217 28" stroke="#4b8199" stroke-width="11" fill="none"/>
+<path d="M63 23l44 10 26-13 43 15 36-12" stroke="#a4ced5" stroke-width="4" fill="none"/>
+<path d="M91 33l-9 24 20-8-6 25 20-31m69-9-9 22 18-7 1 25 14-27" fill="#d8f1eb" stroke="#5c9bae" stroke-width="2"/>
+<path d="M61 10l15-14 21 7 25-9 21 8 29-10 18 9 25-4" stroke="#f6f9e9" stroke-width="4" fill="none"/>
+</g>
+<g data-lovely-bracket="1" transform="translate(9 484)">
+<path d="M55 5L98-18 187-21 234-5 246 17 214 33 83 35 49 19Z" fill="url(#llLedge)" stroke="#477c96" stroke-width="7"/>
+<path d="M56 5l44-24 93-1 44 18" stroke="#f5fcf6" stroke-width="9" fill="none"/>
+<path d="M90 29L40 100 102 68 131 108 168 33 199 106 217 28" stroke="#4b8199" stroke-width="11" fill="none"/>
+<path d="M63 23l44 10 26-13 43 15 36-12" stroke="#a4ced5" stroke-width="4" fill="none"/>
+<path d="M91 33l-9 24 20-8-6 25 20-31m69-9-9 22 18-7 1 25 14-27" fill="#d8f1eb" stroke="#5c9bae" stroke-width="2"/>
+<path d="M61 10l15-14 21 7 25-9 21 8 29-10 18 9 25-4" stroke="#f6f9e9" stroke-width="4" fill="none"/>
+</g>
+</g>
+<g data-lovely-bank="right" transform="translate(900 0) scale(-1 1)">
+<path d="M-28-10H89L76 59 95 111 74 191 109 254 76 329 103 400 81 474 114 540 74 661H-28Z" fill="url(#llCliff)" stroke="#467d97" stroke-width="9"/>
+<path d="M18-8Q42 36 22 91L54 150 23 229 56 301 30 383 65 459 28 526 49 653" fill="none" stroke="#e9f9ef" opacity=".65" stroke-width="11"/>
+<path d="M80 41l-36 49 38 44-40 71 35 53-36 68 39 68-44 70 39 62-29 88" fill="none" stroke="#306b8a" stroke-width="6"/>
+<path d="M-8 83l48-24 30 19-31 26-47 8m12 181 38-22 41 31-49 29-43-6m4 203 41-29 46 26-53 31-34-5" fill="#d9ede8" stroke="#8bb9c6" stroke-width="4"/>
+<g data-lovely-bracket="4" transform="translate(0 100)">
+<path d="M55 5L98-18 187-21 234-5 246 17 214 33 83 35 49 19Z" fill="url(#llLedge)" stroke="#477c96" stroke-width="7"/>
+<path d="M56 5l44-24 93-1 44 18" stroke="#f5fcf6" stroke-width="9" fill="none"/>
+<path d="M90 29L40 100 102 68 131 108 168 33 199 106 217 28" stroke="#4b8199" stroke-width="11" fill="none"/>
+<path d="M63 23l44 10 26-13 43 15 36-12" stroke="#a4ced5" stroke-width="4" fill="none"/>
+<path d="M91 33l-9 24 20-8-6 25 20-31m69-9-9 22 18-7 1 25 14-27" fill="#d8f1eb" stroke="#5c9bae" stroke-width="2"/>
+<path d="M61 10l15-14 21 7 25-9 21 8 29-10 18 9 25-4" stroke="#f6f9e9" stroke-width="4" fill="none"/>
+</g>
+<g data-lovely-bracket="3" transform="translate(3 228)">
+<path d="M55 5L98-18 187-21 234-5 246 17 214 33 83 35 49 19Z" fill="url(#llLedge)" stroke="#477c96" stroke-width="7"/>
+<path d="M56 5l44-24 93-1 44 18" stroke="#f5fcf6" stroke-width="9" fill="none"/>
+<path d="M90 29L40 100 102 68 131 108 168 33 199 106 217 28" stroke="#4b8199" stroke-width="11" fill="none"/>
+<path d="M63 23l44 10 26-13 43 15 36-12" stroke="#a4ced5" stroke-width="4" fill="none"/>
+<path d="M91 33l-9 24 20-8-6 25 20-31m69-9-9 22 18-7 1 25 14-27" fill="#d8f1eb" stroke="#5c9bae" stroke-width="2"/>
+<path d="M61 10l15-14 21 7 25-9 21 8 29-10 18 9 25-4" stroke="#f6f9e9" stroke-width="4" fill="none"/>
+</g>
+<g data-lovely-bracket="2" transform="translate(6 356)">
+<path d="M55 5L98-18 187-21 234-5 246 17 214 33 83 35 49 19Z" fill="url(#llLedge)" stroke="#477c96" stroke-width="7"/>
+<path d="M56 5l44-24 93-1 44 18" stroke="#f5fcf6" stroke-width="9" fill="none"/>
+<path d="M90 29L40 100 102 68 131 108 168 33 199 106 217 28" stroke="#4b8199" stroke-width="11" fill="none"/>
+<path d="M63 23l44 10 26-13 43 15 36-12" stroke="#a4ced5" stroke-width="4" fill="none"/>
+<path d="M91 33l-9 24 20-8-6 25 20-31m69-9-9 22 18-7 1 25 14-27" fill="#d8f1eb" stroke="#5c9bae" stroke-width="2"/>
+<path d="M61 10l15-14 21 7 25-9 21 8 29-10 18 9 25-4" stroke="#f6f9e9" stroke-width="4" fill="none"/>
+</g>
+<g data-lovely-bracket="1" transform="translate(9 484)">
+<path d="M55 5L98-18 187-21 234-5 246 17 214 33 83 35 49 19Z" fill="url(#llLedge)" stroke="#477c96" stroke-width="7"/>
+<path d="M56 5l44-24 93-1 44 18" stroke="#f5fcf6" stroke-width="9" fill="none"/>
+<path d="M90 29L40 100 102 68 131 108 168 33 199 106 217 28" stroke="#4b8199" stroke-width="11" fill="none"/>
+<path d="M63 23l44 10 26-13 43 15 36-12" stroke="#a4ced5" stroke-width="4" fill="none"/>
+<path d="M91 33l-9 24 20-8-6 25 20-31m69-9-9 22 18-7 1 25 14-27" fill="#d8f1eb" stroke="#5c9bae" stroke-width="2"/>
+<path d="M61 10l15-14 21 7 25-9 21 8 29-10 18 9 25-4" stroke="#f6f9e9" stroke-width="4" fill="none"/>
+</g>
+</g>
+</svg>

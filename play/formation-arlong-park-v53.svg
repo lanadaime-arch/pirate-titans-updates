@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650" preserveAspectRatio="none" role="img" aria-label="Arlong Park, deux falaises coralliennes soutenant huit plateformes séparées">
+<defs><linearGradient id="cliff" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#efd0a2"/><stop offset=".37" stop-color="#b48c86"/><stop offset="1" stop-color="#536e7f"/></linearGradient>
+<linearGradient id="shade" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#508c8d"/><stop offset="1" stop-color="#28495e"/></linearGradient>
+<linearGradient id="coral" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#ffd2a8"/><stop offset="1" stop-color="#c97b89"/></linearGradient></defs>
+<!-- PT_ARLONG_REEFS_V53 : raccords latéraux aux huit appuis, centre x=300..650 transparent. -->
+<g data-arlong-support="left">
+<path d="M-25 103Q49 98 107 130L153 188 145 253 177 313 164 396 205 478 159 555 204 670H-25Z" fill="url(#cliff)" stroke="#596a7c" stroke-width="9"/>
+<path d="M-25 159Q45 131 106 197L120 260 139 336 134 413 175 493 134 652H-25Z" fill="url(#shade)" opacity=".42"/>
+<path d="M6 163Q73 138 143 207M-7 310Q61 291 144 360M-4 455Q77 420 162 496" fill="none" stroke="#f5cbaa" stroke-width="8" opacity=".5"/>
+<path d="M40 161l54 108-51 116 106 133M137 226L21 374l124 113" stroke="#7e7076" stroke-width="8" fill="none" opacity=".6"/>
+<path d="M-15 256q69-24 106 10M5 409q88-29 123 10M-12 580q79-40 124-16" stroke="#dfad99" stroke-width="6" fill="none" opacity=".63"/>
+</g>
+<g data-arlong-support="right">
+<path d="M925 118Q854 104 798 147L764 222 748 289 711 365 744 437 701 536 745 668H925Z" fill="url(#cliff)" stroke="#596e7d" stroke-width="9"/>
+<path d="M923 175Q854 153 821 220L781 300 774 378 761 455 733 538 760 650H925Z" fill="url(#shade)" opacity=".46"/>
+<path d="M908 168Q821 143 779 234M920 315Q844 280 765 355M918 462Q839 433 754 499" stroke="#f5c9aa" stroke-width="8" fill="none" opacity=".52"/>
+<path d="M875 159l-62 119 68 117-125 124M781 235l116 134-130 117" stroke="#806e78" stroke-width="8" fill="none" opacity=".57"/>
+<path d="M908 260q-69-29-104 5m87 140q-65-31-117 7m133 161q-71-34-121-13" stroke="#ddac9c" stroke-width="6" fill="none" opacity=".62"/>
+</g>
+<g data-arlong-ribs="left">
+<path data-arlong-rib="4" d="M151 163Q190 139 241 148L226 169Q190 170 166 202Q177 174 151 163Z" fill="url(#cliff)" stroke="#5d6677" stroke-width="6" stroke-linejoin="round"/>
+<path d="M159 165Q205 143 226 153" fill="none" stroke="#f7d5a6" stroke-width="4" opacity=".85"/>
+<path d="M167 191Q181 175 200 165" fill="none" stroke="#577a82" stroke-width="6"/>
+<path data-arlong-rib="3" d="M151 284Q190 260 230 269L214 290Q190 291 166 323Q177 295 151 284Z" fill="url(#cliff)" stroke="#5d6677" stroke-width="6" stroke-linejoin="round"/>
+<path d="M159 286Q205 264 214 274" fill="none" stroke="#f7d5a6" stroke-width="4" opacity=".85"/>
+<path d="M167 312Q181 296 200 286" fill="none" stroke="#577a82" stroke-width="6"/>
+<path data-arlong-rib="2" d="M151 411Q190 387 241 396L226 417Q190 418 166 450Q177 422 151 411Z" fill="url(#cliff)" stroke="#5d6677" stroke-width="6" stroke-linejoin="round"/>
+<path d="M159 413Q205 391 226 401" fill="none" stroke="#f7d5a6" stroke-width="4" opacity=".85"/>
+<path d="M167 439Q181 423 200 413" fill="none" stroke="#577a82" stroke-width="6"/>
+<path data-arlong-rib="1" d="M151 534Q190 510 230 519L214 540Q190 541 166 573Q177 545 151 534Z" fill="url(#cliff)" stroke="#5d6677" stroke-width="6" stroke-linejoin="round"/>
+<path d="M159 536Q205 514 214 524" fill="none" stroke="#f7d5a6" stroke-width="4" opacity=".85"/>
+<path d="M167 562Q181 546 200 536" fill="none" stroke="#577a82" stroke-width="6"/>
+</g>
+<g data-arlong-ribs="right">
+<path data-arlong-rib="4" d="M748 163Q709 139 658 148L673 169Q709 170 733 202Q722 174 748 163Z" fill="url(#cliff)" stroke="#5d6677" stroke-width="6" stroke-linejoin="round"/>
+<path d="M740 165Q694 143 673 153" fill="none" stroke="#f7d5a6" stroke-width="4" opacity=".85"/>
+<path d="M732 191Q718 175 699 165" fill="none" stroke="#577a82" stroke-width="6"/>
+<path data-arlong-rib="3" d="M748 284Q709 260 669 269L685 290Q709 291 733 323Q722 295 748 284Z" fill="url(#cliff)" stroke="#5d6677" stroke-width="6" stroke-linejoin="round"/>
+<path d="M740 286Q694 264 685 274" fill="none" stroke="#f7d5a6" stroke-width="4" opacity=".85"/>
+<path d="M732 312Q718 296 699 286" fill="none" stroke="#577a82" stroke-width="6"/>
+<path data-arlong-rib="2" d="M748 411Q709 387 658 396L673 417Q709 418 733 450Q722 422 748 411Z" fill="url(#cliff)" stroke="#5d6677" stroke-width="6" stroke-linejoin="round"/>
+<path d="M740 413Q694 391 673 401" fill="none" stroke="#f7d5a6" stroke-width="4" opacity=".85"/>
+<path d="M732 439Q718 423 699 413" fill="none" stroke="#577a82" stroke-width="6"/>
+<path data-arlong-rib="1" d="M748 534Q709 510 669 519L685 540Q709 541 733 573Q722 545 748 534Z" fill="url(#cliff)" stroke="#5d6677" stroke-width="6" stroke-linejoin="round"/>
+<path d="M740 536Q694 514 685 524" fill="none" stroke="#f7d5a6" stroke-width="4" opacity=".85"/>
+<path d="M732 562Q718 546 699 536" fill="none" stroke="#577a82" stroke-width="6"/>
+</g>
+<g data-arlong-corals="left" fill="none" stroke-linecap="round">
+<path d="M65 294q19 -34 7 -62m-1 43q29 -29 42 -17m-37 44q-31 -22 -33 -44" stroke="url(#coral)" stroke-width="9"/>
+<path d="M65 433q19 -34 7 -62m-1 43q29 -29 42 -17m-37 44q-31 -22 -33 -44" stroke="url(#coral)" stroke-width="11"/>
+<path d="M65 572q19 -34 7 -62m-1 43q29 -29 42 -17m-37 44q-31 -22 -33 -44" stroke="url(#coral)" stroke-width="13"/>
+</g>
+<g data-arlong-corals="right" fill="none" stroke-linecap="round">
+<path d="M836 294q-19 -34 -7 -62m1 43q-29 -29 -42 -17m37 44q31 -22 33 -44" stroke="url(#coral)" stroke-width="9"/>
+<path d="M836 433q-19 -34 -7 -62m1 43q-29 -29 -42 -17m37 44q31 -22 33 -44" stroke="url(#coral)" stroke-width="11"/>
+<path d="M836 572q-19 -34 -7 -62m1 43q-29 -29 -42 -17m37 44q31 -22 33 -44" stroke="url(#coral)" stroke-width="13"/>
+</g>
+</svg>

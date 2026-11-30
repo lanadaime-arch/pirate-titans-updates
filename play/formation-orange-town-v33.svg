@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650" preserveAspectRatio="none" role="img" aria-label="Orange Town, ruines de halle en plâtre à gauche et tour de ville fissurée à droite, centre libre">
+<defs>
+<linearGradient id="plaster" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#e9cba8"/><stop offset=".46" stop-color="#b99380"/><stop offset="1" stop-color="#735f68"/></linearGradient>
+<linearGradient id="brick" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#d9ae87"/><stop offset=".52" stop-color="#98747a"/><stop offset="1" stop-color="#435767"/></linearGradient>
+<linearGradient id="roof" x1=".1" y1="0" x2=".7" y2="1"><stop stop-color="#efbe83"/><stop offset=".5" stop-color="#ba6f61"/><stop offset="1" stop-color="#6e5362"/></linearGradient>
+<linearGradient id="rubble" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b3a18c"/><stop offset=".5" stop-color="#778287"/><stop offset="1" stop-color="#3c515e"/></linearGradient>
+<pattern id="stone" width="52" height="46" patternUnits="userSpaceOnUse"><path d="M0 20h52M0 42h52M18 0v20M37 20v22" stroke="#4a5159" stroke-width="2" opacity=".29" fill="none"/></pattern>
+<pattern id="wear" width="41" height="57" patternUnits="userSpaceOnUse"><path d="M6 8l14 7m8 15-12 9m16 15-8-3" stroke="#564e58" stroke-width="2.3" opacity=".28" fill="none"/></pattern>
+</defs>
+<!-- PT_ORANGE_TOWN_LOCAL_SUPPORTS_V33. Uniquement l'arc Orange Town, jamais l'arrière-plan East Blue. -->
+<!-- Deux volumes latéraux discontinus: façades accidentées et portiques, aucun étage horizontal servant de tablette. -->
+<g data-orange-support="left-broken-market-hall">
+ <path d="M-18 156L15 133L44 144L69 104L107 119L131 91L171 134L199 162L188 234L202 336L175 428L183 528L165 650H-18Z" fill="url(#brick)" stroke="#435260" stroke-width="8" stroke-linejoin="round"/>
+ <path d="M-7 185L26 160L56 169L75 132L112 145L131 125L165 154L173 231L152 297L168 379L146 460L152 650H-7Z" fill="url(#plaster)" opacity=".94"/>
+ <path d="M-7 185L26 160L56 169L75 132L112 145L131 125L165 154L173 231L152 297L168 379L146 460L152 650H-7Z" fill="url(#wear)" opacity=".9"/>
+ <path d="M-19 145L37 103L76 114L112 79L151 100L200 151L180 169L146 127L113 112L77 145L44 133L-18 177Z" fill="url(#roof)" stroke="#5c4c59" stroke-width="7" stroke-linejoin="round"/>
+ <path d="M-8 149L37 115L76 127L113 91L151 111" fill="none" stroke="#f4c998" stroke-width="5" opacity=".75"/>
+ <path d="M34 212L68 197L90 211L93 291L31 305Z" fill="#43535d" stroke="#aa897a" stroke-width="6"/>
+ <path d="M40 216L65 205L82 215L84 284L39 290Z" fill="#63707a"/>
+ <path d="M37 214L38 289M62 207L64 293M85 215L84 287" stroke="#d9b995" stroke-width="5" opacity=".7"/>
+ <path d="M110 345Q121 325 138 331L147 347L146 421L102 433Z" fill="#495766" stroke="#cfab8b" stroke-width="7"/>
+ <path d="M114 361L135 347M114 381L137 366M114 401L139 387" stroke="#d4b39d" stroke-width="4" opacity=".6"/>
+ <path d="M19 486L45 458L87 468L101 501L89 650H7Z" fill="#826d6a" stroke="#554f56" stroke-width="6"/>
+ <path d="M6 482L33 458L75 467L94 496" fill="none" stroke="#e8c3a0" stroke-width="4" opacity=".72"/>
+ <path d="M155 173l-25 42 15 24-21 50 12 28-21 35m42 63-17 21 9 28-23 46" stroke="#6f5f65" stroke-width="7" fill="none" opacity=".74"/>
+ <path d="M153 174l-23 39 15 24M153 416l-16 21" stroke="#edd5aa" stroke-width="2.4" fill="none"/>
+ <path d="M-14 570L34 551L69 576L90 568L121 601L112 650H-14Z" fill="url(#rubble)" stroke="#4d565c" stroke-width="5"/>
+ <path d="M6 579l30-18 24 22m25 0 22 23m-37-32-14 28" fill="none" stroke="#d8c4a4" stroke-width="4" opacity=".68"/>
+</g>
+<g data-orange-support="right-cracked-clockhouse">
+ <path d="M693 181L706 135L737 128L745 102L799 81L850 105L866 145L896 157L919 207V650H707L699 559L715 468L699 376L720 285Z" fill="url(#brick)" stroke="#405463" stroke-width="9" stroke-linejoin="round"/>
+ <path d="M716 172L738 145L751 119L798 104L836 124L852 165L879 182L905 207V650H738L721 574L741 462L723 395L745 288Z" fill="url(#plaster)" opacity=".85"/>
+ <path d="M716 172L738 145L751 119L798 104L836 124L852 165L879 182L905 207V650H738L721 574L741 462L723 395L745 288Z" fill="url(#stone)" opacity=".46"/>
+ <path d="M691 168L737 120L756 87L804 57L855 99L904 144L914 173L879 165L849 128L801 92L770 122L743 159Z" fill="url(#roof)" stroke="#5d5261" stroke-width="7" stroke-linejoin="round"/>
+ <path d="M755 94L806 66L850 105" fill="none" stroke="#f5c592" stroke-width="4" opacity=".7"/>
+ <circle cx="795" cy="182" r="36" fill="#364f5c" stroke="#d9b991" stroke-width="9"/>
+ <circle cx="795" cy="182" r="26" fill="#e1cdaf" stroke="#6d6468" stroke-width="4"/>
+ <path d="M795 163v19l15 10" fill="none" stroke="#536272" stroke-width="5" stroke-linecap="round"/>
+ <path d="M770 178h5m40 0h5m-25-21v5m0 40v5" stroke="#716b67" stroke-width="3"/>
+ <path d="M746 265L771 250L799 263L799 345L736 353Z" fill="#405968" stroke="#b29c8e" stroke-width="7"/>
+ <path d="M756 273L768 261L787 270M768 264v84M743 304l50-6" fill="none" stroke="#e3c29d" stroke-width="4" opacity=".56"/>
+ <path d="M826 373l31-23 20 16v87l-52 11Z" fill="#405361" stroke="#bfaaa0" stroke-width="7"/>
+ <path d="M833 382l29-19m-26 30 28-19m-28 44 29-18" fill="none" stroke="#a5aca6" stroke-width="4" opacity=".57"/>
+ <path d="M730 462l25-43-6-36 21-35m73-122-21 30 14 30-28 48 20 37-13 29m39 94-19 28 11 31" fill="none" stroke="#5f5d66" stroke-width="7"/>
+ <path d="M734 466l24-43m85-196-20 28" fill="none" stroke="#ead1a9" stroke-width="2.3"/>
+ <path d="M710 567L745 545L764 566L808 555L837 575L884 561L918 590V650H702Z" fill="url(#rubble)" stroke="#455766" stroke-width="6"/>
+ <path d="M729 583l18-25 21 19m40-15 26 22 27-12m26 4 22 25" fill="none" stroke="#dcc5ab" stroke-width="3.4" opacity=".6"/>
+</g>
+<!-- La bande centrale x=290..670 reste totalement transparente et sans interaction. -->
+</svg>

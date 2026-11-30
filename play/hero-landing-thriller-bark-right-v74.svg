@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="60 0 240 344" preserveAspectRatio="none" role="img" aria-label="Thriller Bark quatre plateformes right">
+<defs><linearGradient id="tbPlank" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#c3ad9b"/><stop offset=".4" stop-color="#81717a"/><stop offset="1" stop-color="#343f52"/></linearGradient></defs>
+<!-- PT_THRILLER_BARK_LANDINGS_V74 : huit petites formes non uniformes -->
+<g data-thriller-landing="right-4" transform="translate(3 0)">
+  <path d="M57 45L95 24 164 20 209 29 246 41 251 53 218 70 101 73 57 60Z" fill="url(#tbPlank)" stroke="#303544" stroke-width="6"/>
+  <path d="M60 43l39-19 67-1 44 8" fill="none" stroke="#d2b69e" stroke-width="8" opacity=".68"/>
+  <path d="M69 61l25 6 28-9 22 12 28-8 19 8 38-8" fill="none" stroke="#473e4c" stroke-width="4"/>
+  <path d="M89 68l-4 13 20-6 9 9 14-11m51-3 8 15 19-10 16 4 10-12" fill="#35384a" stroke="#807783" stroke-width="2"/>
+  <path d="M106 36l-3 29m39-36 2 38m40-29 4 29" stroke="#c8aa9d" stroke-width="2" opacity=".55"/>
+  <path d="M216 35V16l-14-8m14 8 15-10" stroke="#9b9392" stroke-width="4" fill="none"/>
+  </g>
+<g data-thriller-landing="right-3" transform="translate(3 86)">
+  <path d="M56 45L102 20 161 22 200 25 247 39 251 56 219 72 97 71 57 60Z" fill="url(#tbPlank)" stroke="#303544" stroke-width="6"/>
+  <path d="M60 43l39-19 67-1 44 8" fill="none" stroke="#d2b69e" stroke-width="8" opacity=".68"/>
+  <path d="M69 61l25 6 28-9 22 12 28-8 19 8 38-8" fill="none" stroke="#473e4c" stroke-width="4"/>
+  <path d="M89 68l-4 13 20-6 9 9 14-11m51-3 8 15 19-10 16 4 10-12" fill="#35384a" stroke="#807783" stroke-width="2"/>
+  <path d="M106 36l-3 29m39-36 2 38m40-29 4 29" stroke="#c8aa9d" stroke-width="2" opacity=".55"/>
+  <path d="M91 26q14-13 34-4m68 32 20-12" stroke="#59535d" stroke-width="4" fill="none"/>
+  </g>
+<g data-thriller-landing="right-2" transform="translate(3 172)">
+  <path d="M56 47L96 24 159 18 212 32 242 42 250 54 217 74 99 75 56 64Z" fill="url(#tbPlank)" stroke="#303544" stroke-width="6"/>
+  <path d="M60 43l39-19 67-1 44 8" fill="none" stroke="#d2b69e" stroke-width="8" opacity=".68"/>
+  <path d="M69 61l25 6 28-9 22 12 28-8 19 8 38-8" fill="none" stroke="#473e4c" stroke-width="4"/>
+  <path d="M89 68l-4 13 20-6 9 9 14-11m51-3 8 15 19-10 16 4 10-12" fill="#35384a" stroke="#807783" stroke-width="2"/>
+  <path d="M106 36l-3 29m39-36 2 38m40-29 4 29" stroke="#c8aa9d" stroke-width="2" opacity=".55"/>
+  <path d="M201 28l10-17 12 22M86 44l-11-12" stroke="#817988" stroke-width="4" fill="none"/>
+  </g>
+<g data-thriller-landing="right-1" transform="translate(3 258)">
+  <path d="M58 42L98 22 171 22 199 29 249 42 252 58 219 69 93 76 56 61Z" fill="url(#tbPlank)" stroke="#303544" stroke-width="6"/>
+  <path d="M60 43l39-19 67-1 44 8" fill="none" stroke="#d2b69e" stroke-width="8" opacity=".68"/>
+  <path d="M69 61l25 6 28-9 22 12 28-8 19 8 38-8" fill="none" stroke="#473e4c" stroke-width="4"/>
+  <path d="M89 68l-4 13 20-6 9 9 14-11m51-3 8 15 19-10 16 4 10-12" fill="#35384a" stroke="#807783" stroke-width="2"/>
+  <path d="M106 36l-3 29m39-36 2 38m40-29 4 29" stroke="#c8aa9d" stroke-width="2" opacity=".55"/>
+  <path d="M94 24l14-12 17 11m70 32 16 9" stroke="#9e9490" stroke-width="4" fill="none"/>
+  </g>
+</svg>

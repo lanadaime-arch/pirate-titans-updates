@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="Pièce de berry">
+<defs><radialGradient id="gold" cx=".3" cy=".18" r=".9"><stop stop-color="#fff5ba"/><stop offset=".35" stop-color="#ffd578"/><stop offset=".72" stop-color="#d5913f"/><stop offset="1" stop-color="#89512e"/></radialGradient><linearGradient id="rim" x2=".85" y2="1"><stop stop-color="#ffe8a1"/><stop offset=".4" stop-color="#bd7d39"/><stop offset="1" stop-color="#f6c873"/></linearGradient></defs>
+<ellipse cx="24" cy="42" rx="17" ry="3.5" fill="#1b1a2d" opacity=".2"/>
+<circle cx="24" cy="23" r="20" fill="#56342b"/><circle cx="24" cy="22" r="19" fill="url(#rim)" stroke="#6f3d2a" stroke-width="2"/>
+<circle cx="24" cy="22" r="14.5" fill="url(#gold)" stroke="#fff1bb" stroke-width="1.7"/>
+<path d="M24 9l2.9 7.6l8.1 1l-6.2 5.4l2 8l-6.8-4.2l-6.8 4.2l2-8l-6.2-5.4l8.1-1Z" fill="#9c5d37" stroke="#fce6a2" stroke-width="1.8" stroke-linejoin="round"/>
+<circle cx="24" cy="22" r="3.6" fill="#ffedaf"/><path d="M12 13q10-8 20-3" fill="none" stroke="#fff9d4" stroke-width="2.2" stroke-linecap="round" opacity=".83"/></svg>

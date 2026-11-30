@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650" preserveAspectRatio="none" role="img" aria-label="Île des chèvres : falaise enracinée et cale sèche, huit appuis indépendants">
+<defs><linearGradient id="rock" x2=".5" y2="1"><stop stop-color="#d5c391"/><stop offset=".5" stop-color="#8f8974"/><stop offset="1" stop-color="#49696e"/></linearGradient>
+<linearGradient id="grass" x2=".2" y2="1"><stop stop-color="#b4bf81"/><stop offset="1" stop-color="#4f8367"/></linearGradient>
+<linearGradient id="wood" x2=".4" y2="1"><stop stop-color="#dfb487"/><stop offset=".55" stop-color="#a58058"/><stop offset="1" stop-color="#5c4b44"/></linearGradient></defs>
+<!-- PT_GOAT_ISLAND_SUPPORTS_V62 : centre du duel transparent, huit consoles ancrées -->
+<g data-goat-support="left-rooted-cliff">
+<path d="M-20-10Q65 15 96 83l-17 77q48 65 20 132t12 152q32 100 6 215H-20Z" fill="url(#rock)" stroke="#536e6b" stroke-width="12"/>
+<path d="M0 66q54-40 92 26l-23 39Q26 111 0 133Z" fill="url(#grass)"/>
+<path d="M0 185q44-33 86 1l6 45Q32 209 0 242Z" fill="#789c72"/>
+<path d="M2 344q42-31 106 4l4 39Q50 372 2 394Z" fill="#80a37b"/>
+<path d="M2 510q50-32 110 4l10 38Q48 531 0 564Z" fill="#709a77"/>
+<path d="M14 82l42 36-31 42 49 65-45 84 56 66-21 68 41 66-22 95" fill="none" stroke="#dbcb9e" stroke-width="11"/>
+<path d="M3 216l60-15 30 25m-88 127 59 15 38-19M6 492l65-22 34 29" stroke="#526e68" fill="none" stroke-width="9"/>
+<path d="M14 605q23-28 44-26t52 26M25 292l21-32m27 173 26-21" stroke="#8eb078" fill="none" stroke-width="7"/>
+</g>
+<g data-goat-support="right-timber-drydock" transform="translate(900 0) scale(-1 1)">
+<path d="M-20-7q57 13 91 80l28 159 19 145 8 127 19 155H-20Z" fill="url(#rock)" stroke="#4a6466" stroke-width="11"/>
+<path d="M14 0l30 650M70 0l34 650M5 103l76-5M0 228l104-13M4 353l116-9M7 486l123-9M13 591l120-9" stroke="url(#wood)" fill="none" stroke-width="16"/>
+<path d="M11 61l68 110L5 291l110 146-90 163M65 36 6 161l97 146L21 469l107 132" stroke="#745847" stroke-width="8" fill="none"/>
+<path d="M3 53q42-23 83 8l7 25Q35 60 0 92Z" fill="url(#grass)"/>
+<path d="M2 284q51-19 96 12l7 30Q57 312 0 338Z" fill="#719a75"/>
+<path d="M10 533q52-25 117 4l9 36Q66 550 9 578Z" fill="#799f74"/>
+<path d="M20 109l46-10m-42 124 58-7M28 349l69-9m-62 139 83-3m-75 115 83-8" stroke="#e2c392" stroke-width="5" fill="none"/>
+</g>
+<g data-goat-corbel-bank="left">
+<g data-goat-corbel="4">
+<path d="M72 135Q135 75 213 101l15 20q-81-2-132 42Z" fill="url(#rock)" stroke="#5e7971" stroke-width="8"/>
+<path d="M78 120Q152 83 217 101l-4 13Q142 105 82 135Z" fill="#bbc49a" stroke="#eee0b3" stroke-width="4"/>
+<path d="M102 149l4 22 56-42m14-12-17 26" fill="none" stroke="#607e75" stroke-width="9"/>
+<path d="M116 134l17-8 16 5m20-10 22 4m-103 14q22-10 42-7" fill="none" stroke="#e1d5a8" stroke-width="4"/>
+<circle cx="187" cy="118" r="4" fill="#466066"/></g>
+<g data-goat-corbel="3">
+<path d="M85 263Q148 203 226 229l15 20q-81-2-132 42Z" fill="url(#rock)" stroke="#5e7971" stroke-width="8"/>
+<path d="M91 248Q165 211 230 229l-4 13Q155 233 95 263Z" fill="#bbc49a" stroke="#eee0b3" stroke-width="4"/>
+<path d="M115 277l4 22 56-42m14-12-17 26" fill="none" stroke="#607e75" stroke-width="9"/>
+<path d="M129 262l17-8 16 5m20-10 22 4m-103 14q22-10 42-7" fill="none" stroke="#e1d5a8" stroke-width="4"/>
+<circle cx="200" cy="246" r="4" fill="#466066"/></g>
+<g data-goat-corbel="2">
+<path d="M67 391Q130 331 208 357l15 20q-81-2-132 42Z" fill="url(#rock)" stroke="#5e7971" stroke-width="8"/>
+<path d="M73 376Q147 339 212 357l-4 13Q137 361 77 391Z" fill="#bbc49a" stroke="#eee0b3" stroke-width="4"/>
+<path d="M97 405l4 22 56-42m14-12-17 26" fill="none" stroke="#607e75" stroke-width="9"/>
+<path d="M111 390l17-8 16 5m20-10 22 4m-103 14q22-10 42-7" fill="none" stroke="#e1d5a8" stroke-width="4"/>
+<circle cx="182" cy="374" r="4" fill="#466066"/></g>
+<g data-goat-corbel="1">
+<path d="M80 519Q143 459 221 485l15 20q-81-2-132 42Z" fill="url(#rock)" stroke="#5e7971" stroke-width="8"/>
+<path d="M86 504Q160 467 225 485l-4 13Q150 489 90 519Z" fill="#bbc49a" stroke="#eee0b3" stroke-width="4"/>
+<path d="M110 533l4 22 56-42m14-12-17 26" fill="none" stroke="#607e75" stroke-width="9"/>
+<path d="M124 518l17-8 16 5m20-10 22 4m-103 14q22-10 42-7" fill="none" stroke="#e1d5a8" stroke-width="4"/>
+<circle cx="195" cy="502" r="4" fill="#466066"/></g>
+</g>
+<g data-goat-corbel-bank="right" transform="translate(900 0) scale(-1 1)">
+<g data-goat-corbel="4">
+<path d="M72 135Q135 75 213 101l15 20q-81-2-132 42Z" fill="url(#wood)" stroke="#745a49" stroke-width="8"/>
+<path d="M78 120Q152 83 217 101l-4 13Q142 105 82 135Z" fill="#e1ba8a" stroke="#eee0b3" stroke-width="4"/>
+<path d="M102 149l4 22 56-42m14-12-17 26" fill="none" stroke="#7f654f" stroke-width="9"/>
+<path d="M116 134l17-8 16 5m20-10 22 4m-103 14q22-10 42-7" fill="none" stroke="#e1d5a8" stroke-width="4"/>
+<circle cx="187" cy="118" r="4" fill="#466066"/></g>
+<g data-goat-corbel="3">
+<path d="M85 263Q148 203 226 229l15 20q-81-2-132 42Z" fill="url(#wood)" stroke="#745a49" stroke-width="8"/>
+<path d="M91 248Q165 211 230 229l-4 13Q155 233 95 263Z" fill="#e1ba8a" stroke="#eee0b3" stroke-width="4"/>
+<path d="M115 277l4 22 56-42m14-12-17 26" fill="none" stroke="#7f654f" stroke-width="9"/>
+<path d="M129 262l17-8 16 5m20-10 22 4m-103 14q22-10 42-7" fill="none" stroke="#e1d5a8" stroke-width="4"/>
+<circle cx="200" cy="246" r="4" fill="#466066"/></g>
+<g data-goat-corbel="2">
+<path d="M67 391Q130 331 208 357l15 20q-81-2-132 42Z" fill="url(#wood)" stroke="#745a49" stroke-width="8"/>
+<path d="M73 376Q147 339 212 357l-4 13Q137 361 77 391Z" fill="#e1ba8a" stroke="#eee0b3" stroke-width="4"/>
+<path d="M97 405l4 22 56-42m14-12-17 26" fill="none" stroke="#7f654f" stroke-width="9"/>
+<path d="M111 390l17-8 16 5m20-10 22 4m-103 14q22-10 42-7" fill="none" stroke="#e1d5a8" stroke-width="4"/>
+<circle cx="182" cy="374" r="4" fill="#466066"/></g>
+<g data-goat-corbel="1">
+<path d="M80 519Q143 459 221 485l15 20q-81-2-132 42Z" fill="url(#wood)" stroke="#745a49" stroke-width="8"/>
+<path d="M86 504Q160 467 225 485l-4 13Q150 489 90 519Z" fill="#e1ba8a" stroke="#eee0b3" stroke-width="4"/>
+<path d="M110 533l4 22 56-42m14-12-17 26" fill="none" stroke="#7f654f" stroke-width="9"/>
+<path d="M124 518l17-8 16 5m20-10 22 4m-103 14q22-10 42-7" fill="none" stroke="#e1d5a8" stroke-width="4"/>
+<circle cx="195" cy="502" r="4" fill="#466066"/></g>
+</g>
+</svg>

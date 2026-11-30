@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="60 0 240 344" preserveAspectRatio="none" role="img" aria-label="Village de Sirop, quatre appuis individuels de terre et herbe">
+ <defs><linearGradient id="upper" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#d5dea1"/><stop offset=".55" stop-color="#94b779"/><stop offset="1" stop-color="#627f66"/></linearGradient>
+ <linearGradient id="earth" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a49a78"/><stop offset="1" stop-color="#506c5c"/></linearGradient>
+ <clipPath id="cell"><rect x="0" y="0" width="360" height="86"/></clipPath></defs>
+ <!-- PT_SYRUP_VILLAGE_LANDINGS_V37 : quatre tranches indépendantes, memes positions et pieds que le moteur existant. -->
+ <!-- PT_SYRUP_VILLAGE_ERODED_LEDGE_V50 : couronnes irregulieres et sous-faces fracturées, sans copier quatre tablettes. -->
+ <g data-syrup-landing="left-4" transform="translate(0 0)"><g clip-path="url(#cell)">
+   <path d="M62 88L90 67L104 79L86 103Z" fill="url(#earth)" stroke="#5b7166" stroke-width="3.5"/>
+   <path d="M63 51Q87 37 116 32L145 25 172 31Q197 30 224 35L239 46 215 52Q195 58 166 55L127 65Q91 65 66 61Z" fill="url(#upper)" stroke="#526e67" stroke-width="4" stroke-linejoin="round"/>
+   <path d="M66 60Q96 71 121 66L158 69Q198 68 231 57L225 78 196 87Q162 82 140 95L109 87 79 89Z" fill="url(#earth)" stroke="#4b6765" stroke-width="3.7"/>
+   <path d="M86 40l27-4m29 0 23-2m25 3 17-2" stroke="#e6e0ac" stroke-width="3" opacity=".67" fill="none"/>
+   <path d="M89 89l17 3m36 2 22-4m33-5 18-3" stroke="#c1c395" stroke-width="2.4" opacity=".5" fill="none"/>
+   <path d="M99 64l-4 22m55-19 8 18m49-25-5 22" stroke="#60785d" stroke-width="3.4" fill="none"/>
+   <path d="M96 36l-4-10m9 11 7-12m93 16 5-14m-11 12-5-6" stroke="#d8d99e" stroke-width="3" stroke-linecap="round" fill="none"/>
+  </g></g>
+<g data-syrup-landing="left-3" transform="translate(0 86)"><g clip-path="url(#cell)">
+   <path d="M71 93L99 72L113 84L95 108Z" fill="url(#earth)" stroke="#5b7166" stroke-width="3.5"/>
+   <path d="M72 55Q99 42 120 39L151 31 179 38Q215 34 230 41L247 51 219 61 188 62 158 68Q119 72 76 67Z" fill="url(#upper)" stroke="#526e67" stroke-width="4" stroke-linejoin="round"/>
+   <path d="M75 66Q118 75 142 68L184 70Q213 63 244 60L236 86 212 93 178 89Q139 105 113 94L87 94Z" fill="url(#earth)" stroke="#4b6765" stroke-width="3.7"/>
+   <path d="M95 45l27-4m29 0 23-2m25 3 17-2" stroke="#e6e0ac" stroke-width="3" opacity=".67" fill="none"/>
+   <path d="M98 94l17 3m36 2 22-4m33-5 18-3" stroke="#c1c395" stroke-width="2.4" opacity=".5" fill="none"/>
+   <path d="M108 69l-4 22m55-19 8 18m49-25-5 22" stroke="#60785d" stroke-width="3.4" fill="none"/>
+   <path d="M105 41l-4-10m9 11 7-12m93 16 5-14m-11 12-5-6" stroke="#d8d99e" stroke-width="3" stroke-linecap="round" fill="none"/>
+  </g></g>
+<g data-syrup-landing="left-2" transform="translate(0 172)"><g clip-path="url(#cell)">
+   <path d="M54 86L82 65L96 77L78 101Z" fill="url(#earth)" stroke="#5b7166" stroke-width="3.5"/>
+   <path d="M55 48Q81 34 106 31L146 24Q180 27 205 32L231 43 215 52Q186 52 164 59L126 63Q91 67 58 60Z" fill="url(#upper)" stroke="#526e67" stroke-width="4" stroke-linejoin="round"/>
+   <path d="M59 59Q84 65 116 62L150 66 183 58 225 56L218 76Q197 88 174 88L145 99 111 86 71 85Z" fill="url(#earth)" stroke="#4b6765" stroke-width="3.7"/>
+   <path d="M78 38l27-4m29 0 23-2m25 3 17-2" stroke="#e6e0ac" stroke-width="3" opacity=".67" fill="none"/>
+   <path d="M81 87l17 3m36 2 22-4m33-5 18-3" stroke="#c1c395" stroke-width="2.4" opacity=".5" fill="none"/>
+   <path d="M91 62l-4 22m55-19 8 18m49-25-5 22" stroke="#60785d" stroke-width="3.4" fill="none"/>
+   <path d="M88 34l-4-10m9 11 7-12m93 16 5-14m-11 12-5-6" stroke="#d8d99e" stroke-width="3" stroke-linecap="round" fill="none"/>
+  </g></g>
+<g data-syrup-landing="left-1" transform="translate(0 258)"><g clip-path="url(#cell)">
+   <path d="M67 91L95 70L109 82L91 106Z" fill="url(#earth)" stroke="#5b7166" stroke-width="3.5"/>
+   <path d="M68 53Q93 37 119 36L157 28 183 34Q218 32 244 47L212 60 179 61Q146 70 114 66L72 65Z" fill="url(#upper)" stroke="#526e67" stroke-width="4" stroke-linejoin="round"/>
+   <path d="M72 64Q113 72 132 68L172 71Q204 68 239 60L231 85 209 94Q174 87 160 103L130 89 102 95 83 92Z" fill="url(#earth)" stroke="#4b6765" stroke-width="3.7"/>
+   <path d="M91 43l27-4m29 0 23-2m25 3 17-2" stroke="#e6e0ac" stroke-width="3" opacity=".67" fill="none"/>
+   <path d="M94 92l17 3m36 2 22-4m33-5 18-3" stroke="#c1c395" stroke-width="2.4" opacity=".5" fill="none"/>
+   <path d="M104 67l-4 22m55-19 8 18m49-25-5 22" stroke="#60785d" stroke-width="3.4" fill="none"/>
+   <path d="M101 39l-4-10m9 11 7-12m93 16 5-14m-11 12-5-6" stroke="#d8d99e" stroke-width="3" stroke-linecap="round" fill="none"/>
+  </g></g>
+ </svg>

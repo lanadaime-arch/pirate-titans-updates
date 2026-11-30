@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650" preserveAspectRatio="none" role="img" aria-label="Retour de Foxy, deux falaises et huit petits pontons ancrés">
+<defs><linearGradient id="wood" x1=".1" y1="0" x2=".85" y2="1"><stop stop-color="#e0be8c"/><stop offset=".48" stop-color="#a27457"/><stop offset="1" stop-color="#563c48"/></linearGradient><linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#a7b5b6"/><stop offset=".38" stop-color="#568b9c"/><stop offset="1" stop-color="#244d63"/></linearGradient><linearGradient id="stone" x1=".1" y1="0" x2=".8" y2="1"><stop stop-color="#839d9a"/><stop offset=".5" stop-color="#537784"/><stop offset="1" stop-color="#2b475e"/></linearGradient></defs>
+<!-- PT_FOXY_RETURN_SUPPORTS_V69 -->
+<g data-foxy-bank="left" >
+<path d="M-25-18Q56 30 62 124L47 203 70 276 58 359 72 423 54 524 93 668H-25Z" fill="url(#stone)" stroke="#344c59" stroke-width="10"/>
+<path d="M8 18q35 79 14 132t21 120q-29 67 2 139t4 114q13 66 25 109" stroke="#9eb2a8" stroke-width="11" opacity=".5" fill="none"/>
+<g data-foxy-pier="4" transform="translate(0 98)">
+<path d="M48 8q62-17 104-10l75 7-8 24q-88 5-166 9Z" fill="url(#wood)" stroke="#654346" stroke-width="7"/>
+<path d="M49 8q67-15 105-7l61 3" stroke="#e8c495" stroke-width="6" fill="none"/>
+<path d="M53 33L24 100m112-65L50 105m146-70-87 101" stroke="#503c42" stroke-width="9" fill="none"/>
+<path d="M29 99l46-18m-35 14 38 25" stroke="#9b7660" stroke-width="5" fill="none"/>
+<path d="M75 5l-2 24" stroke="#5a4949" stroke-width="3"/>
+<path d="M113 5l3 24" stroke="#5a4949" stroke-width="3"/>
+<path d="M151 5l-2 24" stroke="#5a4949" stroke-width="3"/>
+<path d="M189 5l3 24" stroke="#5a4949" stroke-width="3"/>
+<circle cx="76" cy="17" r="4" fill="#d9c092"/><circle cx="188" cy="17" r="4" fill="#d9c092"/></g>
+<g data-foxy-pier="3" transform="translate(1 226)">
+<path d="M48 8q62-17 104-10l75 7-8 24q-88 5-166 9Z" fill="url(#wood)" stroke="#654346" stroke-width="7"/>
+<path d="M49 8q67-15 105-7l61 3" stroke="#e8c495" stroke-width="6" fill="none"/>
+<path d="M53 33L24 100m112-65L50 105m146-70-87 101" stroke="#503c42" stroke-width="9" fill="none"/>
+<path d="M29 99l46-18m-35 14 38 25" stroke="#9b7660" stroke-width="5" fill="none"/>
+<path d="M75 5l-2 24" stroke="#5a4949" stroke-width="3"/>
+<path d="M113 5l3 24" stroke="#5a4949" stroke-width="3"/>
+<path d="M151 5l-2 24" stroke="#5a4949" stroke-width="3"/>
+<path d="M189 5l3 24" stroke="#5a4949" stroke-width="3"/>
+<circle cx="76" cy="17" r="4" fill="#d9c092"/><circle cx="188" cy="17" r="4" fill="#d9c092"/></g>
+<g data-foxy-pier="2" transform="translate(0 354)">
+<path d="M48 8q62-17 104-10l75 7-8 24q-88 5-166 9Z" fill="url(#wood)" stroke="#654346" stroke-width="7"/>
+<path d="M49 8q67-15 105-7l61 3" stroke="#e8c495" stroke-width="6" fill="none"/>
+<path d="M53 33L24 100m112-65L50 105m146-70-87 101" stroke="#503c42" stroke-width="9" fill="none"/>
+<path d="M29 99l46-18m-35 14 38 25" stroke="#9b7660" stroke-width="5" fill="none"/>
+<path d="M75 5l-2 24" stroke="#5a4949" stroke-width="3"/>
+<path d="M113 5l3 24" stroke="#5a4949" stroke-width="3"/>
+<path d="M151 5l-2 24" stroke="#5a4949" stroke-width="3"/>
+<path d="M189 5l3 24" stroke="#5a4949" stroke-width="3"/>
+<circle cx="76" cy="17" r="4" fill="#d9c092"/><circle cx="188" cy="17" r="4" fill="#d9c092"/></g>
+<g data-foxy-pier="1" transform="translate(1 482)">
+<path d="M48 8q62-17 104-10l75 7-8 24q-88 5-166 9Z" fill="url(#wood)" stroke="#654346" stroke-width="7"/>
+<path d="M49 8q67-15 105-7l61 3" stroke="#e8c495" stroke-width="6" fill="none"/>
+<path d="M53 33L24 100m112-65L50 105m146-70-87 101" stroke="#503c42" stroke-width="9" fill="none"/>
+<path d="M29 99l46-18m-35 14 38 25" stroke="#9b7660" stroke-width="5" fill="none"/>
+<path d="M75 5l-2 24" stroke="#5a4949" stroke-width="3"/>
+<path d="M113 5l3 24" stroke="#5a4949" stroke-width="3"/>
+<path d="M151 5l-2 24" stroke="#5a4949" stroke-width="3"/>
+<path d="M189 5l3 24" stroke="#5a4949" stroke-width="3"/>
+<circle cx="76" cy="17" r="4" fill="#d9c092"/><circle cx="188" cy="17" r="4" fill="#d9c092"/></g>
+</g>
+<g data-foxy-bank="right" transform="translate(900 0) scale(-1 1)">
+<path d="M-25-18Q56 30 62 124L47 203 70 276 58 359 72 423 54 524 93 668H-25Z" fill="url(#stone)" stroke="#344c59" stroke-width="10"/>
+<path d="M8 18q35 79 14 132t21 120q-29 67 2 139t4 114q13 66 25 109" stroke="#9eb2a8" stroke-width="11" opacity=".5" fill="none"/>
+<g data-foxy-pier="4" transform="translate(0 98)">
+<path d="M48 8q62-17 104-10l75 7-8 24q-88 5-166 9Z" fill="url(#wood)" stroke="#654346" stroke-width="7"/>
+<path d="M49 8q67-15 105-7l61 3" stroke="#e8c495" stroke-width="6" fill="none"/>
+<path d="M53 33L24 100m112-65L50 105m146-70-87 101" stroke="#503c42" stroke-width="9" fill="none"/>
+<path d="M29 99l46-18m-35 14 38 25" stroke="#9b7660" stroke-width="5" fill="none"/>
+<path d="M75 5l-2 24" stroke="#5a4949" stroke-width="3"/>
+<path d="M113 5l3 24" stroke="#5a4949" stroke-width="3"/>
+<path d="M151 5l-2 24" stroke="#5a4949" stroke-width="3"/>
+<path d="M189 5l3 24" stroke="#5a4949" stroke-width="3"/>
+<circle cx="76" cy="17" r="4" fill="#d9c092"/><circle cx="188" cy="17" r="4" fill="#d9c092"/></g>
+<g data-foxy-pier="3" transform="translate(1 226)">
+<path d="M48 8q62-17 104-10l75 7-8 24q-88 5-166 9Z" fill="url(#wood)" stroke="#654346" stroke-width="7"/>
+<path d="M49 8q67-15 105-7l61 3" stroke="#e8c495" stroke-width="6" fill="none"/>
+<path d="M53 33L24 100m112-65L50 105m146-70-87 101" stroke="#503c42" stroke-width="9" fill="none"/>
+<path d="M29 99l46-18m-35 14 38 25" stroke="#9b7660" stroke-width="5" fill="none"/>
+<path d="M75 5l-2 24" stroke="#5a4949" stroke-width="3"/>
+<path d="M113 5l3 24" stroke="#5a4949" stroke-width="3"/>
+<path d="M151 5l-2 24" stroke="#5a4949" stroke-width="3"/>
+<path d="M189 5l3 24" stroke="#5a4949" stroke-width="3"/>
+<circle cx="76" cy="17" r="4" fill="#d9c092"/><circle cx="188" cy="17" r="4" fill="#d9c092"/></g>
+<g data-foxy-pier="2" transform="translate(0 354)">
+<path d="M48 8q62-17 104-10l75 7-8 24q-88 5-166 9Z" fill="url(#wood)" stroke="#654346" stroke-width="7"/>
+<path d="M49 8q67-15 105-7l61 3" stroke="#e8c495" stroke-width="6" fill="none"/>
+<path d="M53 33L24 100m112-65L50 105m146-70-87 101" stroke="#503c42" stroke-width="9" fill="none"/>
+<path d="M29 99l46-18m-35 14 38 25" stroke="#9b7660" stroke-width="5" fill="none"/>
+<path d="M75 5l-2 24" stroke="#5a4949" stroke-width="3"/>
+<path d="M113 5l3 24" stroke="#5a4949" stroke-width="3"/>
+<path d="M151 5l-2 24" stroke="#5a4949" stroke-width="3"/>
+<path d="M189 5l3 24" stroke="#5a4949" stroke-width="3"/>
+<circle cx="76" cy="17" r="4" fill="#d9c092"/><circle cx="188" cy="17" r="4" fill="#d9c092"/></g>
+<g data-foxy-pier="1" transform="translate(1 482)">
+<path d="M48 8q62-17 104-10l75 7-8 24q-88 5-166 9Z" fill="url(#wood)" stroke="#654346" stroke-width="7"/>
+<path d="M49 8q67-15 105-7l61 3" stroke="#e8c495" stroke-width="6" fill="none"/>
+<path d="M53 33L24 100m112-65L50 105m146-70-87 101" stroke="#503c42" stroke-width="9" fill="none"/>
+<path d="M29 99l46-18m-35 14 38 25" stroke="#9b7660" stroke-width="5" fill="none"/>
+<path d="M75 5l-2 24" stroke="#5a4949" stroke-width="3"/>
+<path d="M113 5l3 24" stroke="#5a4949" stroke-width="3"/>
+<path d="M151 5l-2 24" stroke="#5a4949" stroke-width="3"/>
+<path d="M189 5l3 24" stroke="#5a4949" stroke-width="3"/>
+<circle cx="76" cy="17" r="4" fill="#d9c092"/><circle cx="188" cy="17" r="4" fill="#d9c092"/></g>
+</g>
+</svg>

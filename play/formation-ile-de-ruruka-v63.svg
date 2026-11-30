@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650" preserveAspectRatio="none" role="img" aria-label="Ruruka vieil aqueduc portuaire et colonne de pierre, huit appuis">
+<defs><linearGradient id="wall" x2=".4" y2="1"><stop stop-color="#d9c5b3"/><stop offset=".48" stop-color="#878f9c"/><stop offset="1" stop-color="#3a5c74"/></linearGradient><linearGradient id="pier" x2=".2" y2="1"><stop stop-color="#e9d5b6"/><stop offset=".62" stop-color="#9d9295"/><stop offset="1" stop-color="#566f81"/></linearGradient></defs>
+<!-- PT_RURUKA_SUPPORTS_V63 : huit appuis indépendants et arène centrale transparente -->
+<g data-ruruka-support="left-quay-arc"><path d="M-25-8Q39-1 91 63l-18 108 32 137-11 109 22 109-11 124H-25Z" fill="url(#wall)" stroke="#455d70" stroke-width="11"/>
+<path d="M0 107h72m-71 97 83 2M0 307l94 5M0 409h104M0 524h111M0 600h102" stroke="#c9b3a2" stroke-width="9"/>
+<path d="M5 44q47 19 71 59M4 252q65-9 89 40M0 451q66-28 106 8" stroke="#e4cdb3" stroke-width="8" fill="none"/>
+<path d="M23 121h29v35H23Zm21 221h26v35H44Zm-12 215h31v32H32Z" fill="#365a73"/>
+<path d="M0 206l42 24 42-25M1 406l47 23 47-19M13 516l52 29 42-27" stroke="#566e7e" stroke-width="7" fill="none"/></g>
+<g data-ruruka-support="right-watch-wall" transform="translate(900 0) scale(-1 1)">
+<path d="M-26-6Q55-6 87 76l14 118-13 123 29 108-9 113 18 112H-26Z" fill="url(#wall)" stroke="#455e73" stroke-width="12"/>
+<path d="M12 43 81 86 68 175 103 298l-20 100 28 113-5 106" stroke="#e1cbbb" stroke-width="10" fill="none"/>
+<path d="M0 144h94m-94 116h103M1 378h110M0 495h114M0 592h117" stroke="#7b8f9a" stroke-width="9"/>
+<path d="M4 118q43-24 82 2M2 321q58-28 104 13M0 545q60-27 118 8" stroke="#c5a8a4" stroke-width="8" fill="none"/>
+<path d="M20 197h25v36H20Zm24 229h28v38H44Z" fill="#395e78"/>
+<path d="M0 263 59 291l35-29M18 470l57 28 30-23" stroke="#d9bdaf" stroke-width="8" fill="none"/></g>
+<g data-ruruka-bank="left"><g data-ruruka-corbel="4" transform="translate(0 106)">
+<path d="M68 10Q127-27 212-10l18 26q-86-3-129 45L79 58Z" fill="url(#pier)" stroke="#5b7080" stroke-width="8"/>
+<path d="M77 3q67-25 130-11" stroke="#e9d9c1" stroke-width="8" fill="none"/>
+<path d="M95 39l2 31 76-70m0-6-16 35" stroke="#5a7184" stroke-width="10" fill="none"/>
+<path d="M103 16q54-19 91-11m-96 38 30-12" stroke="#b1a6a2" stroke-width="4" fill="none"/>
+</g><g data-ruruka-corbel="3" transform="translate(10 234)">
+<path d="M68 10Q127-27 212-10l18 26q-86-3-129 45L79 58Z" fill="url(#pier)" stroke="#5b7080" stroke-width="8"/>
+<path d="M77 3q67-25 130-11" stroke="#e9d9c1" stroke-width="8" fill="none"/>
+<path d="M95 39l2 31 76-70m0-6-16 35" stroke="#5a7184" stroke-width="10" fill="none"/>
+<path d="M103 16q54-19 91-11m-96 38 30-12" stroke="#b1a6a2" stroke-width="4" fill="none"/>
+</g><g data-ruruka-corbel="2" transform="translate(-5 362)">
+<path d="M68 10Q127-27 212-10l18 26q-86-3-129 45L79 58Z" fill="url(#pier)" stroke="#5b7080" stroke-width="8"/>
+<path d="M77 3q67-25 130-11" stroke="#e9d9c1" stroke-width="8" fill="none"/>
+<path d="M95 39l2 31 76-70m0-6-16 35" stroke="#5a7184" stroke-width="10" fill="none"/>
+<path d="M103 16q54-19 91-11m-96 38 30-12" stroke="#b1a6a2" stroke-width="4" fill="none"/>
+</g><g data-ruruka-corbel="1" transform="translate(14 490)">
+<path d="M68 10Q127-27 212-10l18 26q-86-3-129 45L79 58Z" fill="url(#pier)" stroke="#5b7080" stroke-width="8"/>
+<path d="M77 3q67-25 130-11" stroke="#e9d9c1" stroke-width="8" fill="none"/>
+<path d="M95 39l2 31 76-70m0-6-16 35" stroke="#5a7184" stroke-width="10" fill="none"/>
+<path d="M103 16q54-19 91-11m-96 38 30-12" stroke="#b1a6a2" stroke-width="4" fill="none"/>
+</g></g><g data-ruruka-bank="right"><g data-ruruka-corbel="4" transform="translate(900 106) scale(-1 1)">
+<path d="M68 10Q127-27 212-10l18 26q-86-3-129 45L79 58Z" fill="url(#pier)" stroke="#58758a" stroke-width="8"/>
+<path d="M77 3q67-25 130-11" stroke="#e7d7c8" stroke-width="8" fill="none"/>
+<path d="M95 39l2 31 76-70m0-6-16 35" stroke="#627b8d" stroke-width="10" fill="none"/>
+<path d="M103 16q54-19 91-11m-96 38 30-12" stroke="#b6a8a4" stroke-width="4" fill="none"/>
+</g><g data-ruruka-corbel="3" transform="translate(912 234) scale(-1 1)">
+<path d="M68 10Q127-27 212-10l18 26q-86-3-129 45L79 58Z" fill="url(#pier)" stroke="#58758a" stroke-width="8"/>
+<path d="M77 3q67-25 130-11" stroke="#e7d7c8" stroke-width="8" fill="none"/>
+<path d="M95 39l2 31 76-70m0-6-16 35" stroke="#627b8d" stroke-width="10" fill="none"/>
+<path d="M103 16q54-19 91-11m-96 38 30-12" stroke="#b6a8a4" stroke-width="4" fill="none"/>
+</g><g data-ruruka-corbel="2" transform="translate(892 362) scale(-1 1)">
+<path d="M68 10Q127-27 212-10l18 26q-86-3-129 45L79 58Z" fill="url(#pier)" stroke="#58758a" stroke-width="8"/>
+<path d="M77 3q67-25 130-11" stroke="#e7d7c8" stroke-width="8" fill="none"/>
+<path d="M95 39l2 31 76-70m0-6-16 35" stroke="#627b8d" stroke-width="10" fill="none"/>
+<path d="M103 16q54-19 91-11m-96 38 30-12" stroke="#b6a8a4" stroke-width="4" fill="none"/>
+</g><g data-ruruka-corbel="1" transform="translate(914 490) scale(-1 1)">
+<path d="M68 10Q127-27 212-10l18 26q-86-3-129 45L79 58Z" fill="url(#pier)" stroke="#58758a" stroke-width="8"/>
+<path d="M77 3q67-25 130-11" stroke="#e7d7c8" stroke-width="8" fill="none"/>
+<path d="M95 39l2 31 76-70m0-6-16 35" stroke="#627b8d" stroke-width="10" fill="none"/>
+<path d="M103 16q54-19 91-11m-96 38 30-12" stroke="#b6a8a4" stroke-width="4" fill="none"/>
+</g></g></svg>
