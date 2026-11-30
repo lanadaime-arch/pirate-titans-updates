@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "versionCode": 987,
+  "versionName": "0.9.87",
+  "minShellVersion": 1,
+  "packageUrl": "https://lanadaime-arch.github.io/pirate-titans-updates/pirate-titans-game-987.zip",
+  "packageSha256": "62a56ea975187355a28dd2a5b2d7498c8ae30250bec0c4df3f720312d93dbbb3",
+  "packageBytes": 3794808,
+  "notes": "Audit des captures 21114/21115/21116 et TT2 21097/21096 : séparation semi-ouverte maintenue au bon niveau, bandes flèche/croix et DPS/or compactées, stage entièrement visible en vue agrandie, toasts sous les fiches.",
+  "signature": "EE+DflewWOg2q0DFC0X3Zi5ByUj7s27p5UIdIaYi1pvDvyQkt0QV2HbwnzTV51D85BLzck+tq0HSX6A3Nb36pbegvkpspm5VZjxktmYa7C3zKXzMeJfpUcI3ywd97bmPfMGKaI/tQ+v76UfN6BGsbgS6vtnLYI89o2MJxJ3UOfLOzIRzSt9r/weTUAFYpLVDOkoxNafPegO+pqd4dxgFuhlRhbXGhOwO7rJ+7oR3Y3HdABWYUbAeAxj8ooHhzPUi9Dnd1Gnelm7of/t+2t4oOalFC5MPoJqfG/9xHTx/EOJmtaFwKn9Hm9A3UTiG13Rkokgqs4fkkCJojoRUZZFnckHMB1a2Y0IuncUaE7NdQSOMwd+G6pF6bgVJvaQhLUzvKxsVhVZRnGwOgrbHjhBjcjhXtFYuDAxAi+wiiT4t35gvW2zWxBn4a9hB78uRzmceP16BLDBIz+RSYgEL/zzn95zFD5NrU8xw0cY90rzq6wUNMQ4O6DkCv1xwJVDMmjcb"
+}
